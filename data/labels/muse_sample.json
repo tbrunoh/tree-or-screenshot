@@ -1,0 +1,402 @@
+[
+ {
+  "n": 1,
+  "run": "l026_shot_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 2,
+  "run": "ck02_routed_desktop_gpt-6-luna-flex"
+ },
+ {
+  "n": 3,
+  "run": "l117_routed_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 4,
+  "run": "l005_shot_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 5,
+  "run": "ck02_routed_phone_gpt-6-luna-flex"
+ },
+ {
+  "n": 6,
+  "run": "l070_shot_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 7,
+  "run": "l068_vtree_phone_gpt-6-luna-flex"
+ },
+ {
+  "n": 8,
+  "run": "ck03_shot_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 9,
+  "run": "l117_shot_phone_gpt-6-luna-flex"
+ },
+ {
+  "n": 10,
+  "run": "ck02_vtree_desktop_gpt-6-luna-flex"
+ },
+ {
+  "n": 11,
+  "run": "l128_tree_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 12,
+  "run": "ce09_vtree_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 13,
+  "run": "l064_routed_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 14,
+  "run": "l008_shot_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 15,
+  "run": "l021_shot_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 16,
+  "run": "ck02_routed_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 17,
+  "run": "cg09_vtree_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 18,
+  "run": "l060_shot_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 19,
+  "run": "cg01_tree_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 20,
+  "run": "l105_vtree_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 21,
+  "run": "ce07_routed_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 22,
+  "run": "l003_vtree_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 23,
+  "run": "l137_routed_phone_gpt-6-luna-flex"
+ },
+ {
+  "n": 24,
+  "run": "l069_vtree_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 25,
+  "run": "l064_tree_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 26,
+  "run": "l137_vtree_desktop_gpt-6-luna-flex"
+ },
+ {
+  "n": 27,
+  "run": "l070_vtree_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 28,
+  "run": "l030_vtree_desktop_gpt-6-luna-flex"
+ },
+ {
+  "n": 29,
+  "run": "l071_shot_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 30,
+  "run": "l004_tree_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 31,
+  "run": "ce09_shot_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 32,
+  "run": "l116_shot_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 33,
+  "run": "l091_shot_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 34,
+  "run": "l114_vtree_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 35,
+  "run": "ck02_routed_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 36,
+  "run": "l036_routed_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 37,
+  "run": "l113_vtree_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 38,
+  "run": "l021_shot_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 39,
+  "run": "l049_tree_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 40,
+  "run": "l059_vtree_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 41,
+  "run": "l069_vtree_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 42,
+  "run": "l129_routed_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 43,
+  "run": "l016_shot_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 44,
+  "run": "l097_routed_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 45,
+  "run": "l012_shot_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 46,
+  "run": "l112_vtree_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 47,
+  "run": "l027_shot_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 48,
+  "run": "l064_shot_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 49,
+  "run": "l097_routed_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 50,
+  "run": "l019_vtree_desktop_gpt-6-luna-flex"
+ },
+ {
+  "n": 51,
+  "run": "l128_vtree_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 52,
+  "run": "l116_shot_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 53,
+  "run": "l015_shot_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 54,
+  "run": "l008_routed_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 55,
+  "run": "l093_shot_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 56,
+  "run": "ce01_shot_phone_gpt-6-luna-flex"
+ },
+ {
+  "n": 57,
+  "run": "l069_vtree_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 58,
+  "run": "ce03_vtree_desktop_gpt-6-luna-flex"
+ },
+ {
+  "n": 59,
+  "run": "l065_shot_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 60,
+  "run": "l028_shot_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 61,
+  "run": "l064_vtree_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 62,
+  "run": "cg09_shot_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 63,
+  "run": "l071_shot_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 64,
+  "run": "ce07_shot_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 65,
+  "run": "l127_vtree_phone_gpt-6-luna-flex"
+ },
+ {
+  "n": 66,
+  "run": "ck02_shot_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 67,
+  "run": "cg01_shot_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 68,
+  "run": "l040_vtree_phone_gpt-6-luna-flex"
+ },
+ {
+  "n": 69,
+  "run": "l085_shot_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 70,
+  "run": "l068_shot_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 71,
+  "run": "l137_routed_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 72,
+  "run": "cg09_vtree_desktop_gpt-6-luna-flex"
+ },
+ {
+  "n": 73,
+  "run": "l022_routed_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 74,
+  "run": "l138_shot_phone_gpt-6-luna-flex"
+ },
+ {
+  "n": 75,
+  "run": "l001_vtree_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 76,
+  "run": "ck07_shot_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 77,
+  "run": "l018_vtree_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 78,
+  "run": "l034_shot_desktop_gpt-6-luna-flex"
+ },
+ {
+  "n": 79,
+  "run": "ce07_vtree_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 80,
+  "run": "l035_vtree_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 81,
+  "run": "l011_vtree_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 82,
+  "run": "l049_routed_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 83,
+  "run": "l097_vtree_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 84,
+  "run": "l065_vtree_phone_gpt-6-luna-flex"
+ },
+ {
+  "n": 85,
+  "run": "ck09_shot_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 86,
+  "run": "l012_vtree_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 87,
+  "run": "ce09_vtree_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 88,
+  "run": "l113_vtree_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 89,
+  "run": "l008_shot_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 90,
+  "run": "l128_shot_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 91,
+  "run": "l138_routed_desktop_claude-haiku-5-5"
+ },
+ {
+  "n": 92,
+  "run": "l128_routed_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 93,
+  "run": "l138_vtree_phone_claude-haiku-5-5"
+ },
+ {
+  "n": 94,
+  "run": "l010_shot_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 95,
+  "run": "l104_vtree_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 96,
+  "run": "ck02_shot_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 97,
+  "run": "l137_routed_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 98,
+  "run": "l138_shot_phone_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 99,
+  "run": "l030_vtree_desktop_gemini-3.5-flash-lite"
+ },
+ {
+  "n": 100,
+  "run": "l129_tree_desktop_gpt-6-luna-flex"
+ }
+]

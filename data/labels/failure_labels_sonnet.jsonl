@@ -1,0 +1,701 @@
+{"run": "ce01_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated the same clicks and key presses without progress and hit the 20-request limit."}
+{"run": "ce01_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent repeated the same dropdown clicks without progress and hit the 20-request limit with no booking."}
+{"run": "ce01_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated the same two clicks with no progress and hit the 20-request limit."}
+{"run": "ce01_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent alternated between the same two click coordinates for 20 requests, making no progress, and hit the request limit."}
+{"run": "ce01_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent alternated near-identical clicks without progress and hit the 20-request limit with no booking."}
+{"run": "ce01_vtree_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent repeatedly failed to set the date picker month/year, hit the 20-request limit without booking."}
+{"run": "ce02_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated the same clicks on dropdowns without progress and hit the 20-request limit."}
+{"run": "ce02_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent alternated clicks at two identical coordinates for 20 requests with no progress, hitting the request limit."}
+{"run": "ce02_shot_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "ce02_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Repeated the same click pairs without progress and hit the 20-request limit."}
+{"run": "ce02_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent alternated clicks at (300,481) and (300,555) for 20 requests with no progress, hitting the limit."}
+{"run": "ce02_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Used all 20 requests repeating clicks, scrolls and key presses without completing the booking."}
+{"run": "ce02_vtree_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Repeated clicks, scrolls and failed month selects exhausted the 20-request limit with no booking made."}
+{"run": "ce02_vtree_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Hit the 20-request limit after repeated failed selects and scrolls, never completing the booking."}
+{"run": "ce02_vtree_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent exhausted its 20-request limit while still filling the form, after several failed date and select attempts."}
+{"run": "ce02_vtree_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Used all 20 requests; the failed month select cost steps, and the run ended right at the confirmation page."}
+{"run": "ce02_vtree_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "ce03_routed_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "ce03_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Repeated the same click pairs and arrow keys, hit the 20-request limit without booking."}
+{"run": "ce03_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent alternated between the same two clicks for 20 requests with no progress; hit request limit."}
+{"run": "ce03_shot_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "ce03_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "ce03_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent alternated the same two clicks for 20 requests without progress, hitting the request limit."}
+{"run": "ce03_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent repeated near-identical clicks at the same coordinates and hit the 20-request limit without booking."}
+{"run": "ce03_vtree_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "ce03_vtree_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Ran out of 20 requests mid-form; many wasted steps on date picker and failed actions."}
+{"run": "ce03_vtree_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent repeated the same booking flow three times and hit the 20-request limit without booking."}
+{"run": "ce03_vtree_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent struggled with the date picker, repeated failed select attempts, and hit the 20-request limit before submitting."}
+{"run": "ce04_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent alternated between the same two clicks for 20 requests, never progressing or answering."}
+{"run": "ce04_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated the same click pairs without progress and hit the 20-request limit with no answer."}
+{"run": "ce04_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent alternated the same two clicks for 20 requests, never progressing, and hit the request limit."}
+{"run": "ce05_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent repeated the same two clicks for 20 requests, never progressing or answering."}
+{"run": "ce05_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent alternated between the same two click coordinates for 20 requests, never progressing or answering."}
+{"run": "ce06_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated the same clicks and key presses without progress and hit the 20-request limit with no answer."}
+{"run": "ce06_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent alternated the same two clicks until the 20-request limit, with no progress or answer."}
+{"run": "ce06_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent kept clicking near the same coordinates and pressing keys without progress, then hit the 20-request limit."}
+{"run": "ce06_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Repeated the same clicks and key sequences without progress until the 20-request limit."}
+{"run": "ce06_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent alternated between the same two click coordinates for 20 requests with no progress, hit request limit."}
+{"run": "ce06_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent repeated similar clicks and key presses without progress and hit the 20-request limit with no answer."}
+{"run": "ce07_routed_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "ce07_routed_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "ce07_shot_desktop_claude-haiku-5-5", "label": "other", "reason": "Agent saw the required Phone Number error and stopped to ask the user instead of saving."}
+{"run": "ce07_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "ce07_tree_desktop_claude-haiku-5-5", "label": "other", "reason": "Agent filled the form but stopped to ask for a required phone number, so nothing was saved."}
+{"run": "ce07_tree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "ce07_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": "Save failed: required Phone Number field unspecified in task; agent reported this accurately and stopped."}
+{"run": "ce07_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "ce08_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent repeatedly clicked the same coordinates (300,292) on services page without progress until the 20-request limit."}
+{"run": "ce09_routed_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "ce09_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated the same clicks and key presses without progress and hit the 20-request limit."}
+{"run": "ce09_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent alternated the same two clicks for 20 requests, never progressing, and hit the request limit."}
+{"run": "ce09_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent repeated near-identical clicks at the same coordinates for 20 requests with no progress, hitting the request limit."}
+{"run": "ce09_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated the same clicks and key presses without progress and hit the 20-request limit."}
+{"run": "ce09_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent alternated between two identical clicks for 20 requests with no progress and hit the request limit."}
+{"run": "ce09_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent repeated near-identical clicks and key presses without progress, hitting the 20-request limit with no booking."}
+{"run": "ce09_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "ce09_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "ce09_vtree_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "ce09_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "ce09_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "ce09_vtree_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent exhausted the 20-request limit while still filling the form; never submitted the booking."}
+{"run": "cg01_routed_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "cg01_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent clicked the same coordinates (235,298) repeatedly from step 5 to 20 without progress, hitting the request limit."}
+{"run": "cg01_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent wandered through form fields, retyping values without saving, and hit the 20-request limit with no result."}
+{"run": "cg01_tree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "cg01_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "cg01_tree_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent wandered across many pages, repeated failed select attempts, and hit the 20-request limit without submitting."}
+{"run": "cg01_vtree_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent flailed with repeated searches and failed actions, hitting the 20-request limit without submitting the purchase."}
+{"run": "cg01_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "cg01_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "cg03_vtree_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent kept retyping 'Basmati rice' in the same shopping list form without progress, hitting the 20-request limit."}
+{"run": "cg04_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent reached the product edit page but wandered repeatedly without saving the change, hitting the 20-request limit."}
+{"run": "cg05_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated the same dropdown click, select, Escape cycle until hitting the 20-request limit."}
+{"run": "cg05_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent kept clicking the same coordinates on the product form without progress and hit the 20-request limit."}
+{"run": "cg05_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent repeatedly clicked near the form's bottom and restarted the form, hitting the 20-request limit without saving."}
+{"run": "cg05_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated the same click-click-Escape cycle on the location dropdown until the 20-request limit."}
+{"run": "cg05_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Repeated the same dropdown click and scroll cycle until the 20-request limit, never saving."}
+{"run": "cg05_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent wandered through menus for 12 steps, reached the form late, and hit the 20-request limit before saving."}
+{"run": "cg05_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "cg05_vtree_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated the same create-product sequence three times without confirming success and hit the 20-request limit."}
+{"run": "cg05_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "cg05_vtree_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "cg07_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "cg07_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent kept clicking similar coordinates repeatedly without progress, hit the 20-request limit, gave no answer."}
+{"run": "cg08_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "cg09_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated the same clicks at (419,434) and (296,518) without progress until the 20-request limit."}
+{"run": "cg09_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent alternated clicks between y=544 and y=643 repeatedly without progress until hitting the 20-request limit."}
+{"run": "cg09_shot_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "cg09_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated the same click sequence (194,436 / 60,521) many times without progress until the 20-request limit."}
+{"run": "cg09_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent clicked the same coordinates (304,381) repeatedly with no progress until hitting the 20-request limit."}
+{"run": "cg09_tree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "cg09_tree_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent repeatedly retyped the search and reloaded the transfer page, never submitted, and hit the 20-request limit."}
+{"run": "cg09_tree_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated typing, clicking and reloading the transfer page without completing the transfer, then hit the 20-request limit."}
+{"run": "cg09_vtree_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent kept reopening the transfer page and retrying steps, hit the 20-request limit without completing the transfer."}
+{"run": "cg09_vtree_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Repeated reloads and failed select retries exhausted the 20-request limit before submitting the transfer."}
+{"run": "cg09_vtree_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent wandered across pages with repeated failed selects and retyping, hitting the 20-request limit without transferring."}
+{"run": "cg09_vtree_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent kept reopening the transfer page and repeating selects, never submitted, and hit the 20-request limit."}
+{"run": "cg09_vtree_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Repeated failed select_option attempts and URL detours; hit the 20-request limit without completing the transfer."}
+{"run": "ck02_routed_desktop_claude-haiku-5-5", "label": "perception miss", "reason": "withheld (held-out task)"}
+{"run": "ck02_routed_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck02_routed_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck02_routed_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck02_routed_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck02_routed_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck02_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck02_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck02_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck02_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck02_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck02_shot_phone_gpt-6-luna-flex", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck02_tree_desktop_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck02_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck02_tree_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck02_tree_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck02_tree_phone_gpt-6-luna-flex", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck02_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck02_vtree_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck02_vtree_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck02_vtree_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck02_vtree_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck03_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck03_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck03_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck03_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck04_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck06_vtree_phone_claude-haiku-5-5", "label": "perception miss", "reason": "withheld (held-out task)"}
+{"run": "ck07_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck07_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "ck09_routed_desktop_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck09_routed_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck09_routed_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck09_routed_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck09_shot_desktop_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck09_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck09_shot_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck09_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck09_tree_desktop_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck09_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck09_tree_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck09_tree_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck09_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck09_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck09_vtree_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "ck09_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l001_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l001_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l001_vtree_desktop_claude-haiku-5-5", "label": "perception miss", "reason": "withheld (held-out task)"}
+{"run": "l001_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l001_vtree_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l001_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l002_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l002_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l002_vtree_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l002_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l003_routed_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l003_routed_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l003_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l003_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l003_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l003_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l003_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l003_tree_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l003_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l003_vtree_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l003_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l004_routed_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l004_routed_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l004_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l004_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l004_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l004_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l004_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l004_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l004_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l005_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Repeated the same dropdown click pairs until the 20-request limit, never reaching an answer."}
+{"run": "l005_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Repeated the same click and type actions about 7 times without progress, then gave up."}
+{"run": "l005_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Repeated alternating clicks at same coordinates (steps 8-16) without progress; hit 20-request limit with no answer."}
+{"run": "l005_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Repeated the same click pair at (194,306) and (101,520) until hitting the 20-request limit."}
+{"run": "l005_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l005_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Alternated scrolls, then repeated the same clicks without progress until the 20-request limit."}
+{"run": "l005_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l005_vtree_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Repeated failing select actions and URL variants until the 20-request limit, no answer given."}
+{"run": "l005_vtree_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l006_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Repeated the same dropdown click pairs without progress until the 20-request limit."}
+{"run": "l006_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Repeated similar clicks on the form without progress; hit the 20-request limit with no answer."}
+{"run": "l006_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Repeated the same dropdown click pairs without progress and hit the 20-request limit with no answer."}
+{"run": "l006_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent kept clicking and scrolling the lookup form, hit the 20-request limit without giving an answer."}
+{"run": "l006_vtree_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Repeated failing select/click actions on e170; exhausted 20 requests with no answer."}
+{"run": "l006_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l007_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l008_routed_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l008_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent alternated between the same two Bank of England pages without progress until the 20-request limit."}
+{"run": "l008_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent alternated scrolling up and down on the same page until the 20-request limit, with no answer."}
+{"run": "l008_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent kept reopening the same Bank Rate pages without progress and hit the 20-request limit with no answer."}
+{"run": "l008_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l008_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l009_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l009_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l009_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l009_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l010_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l010_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l010_vtree_desktop_claude-haiku-5-5", "label": "perception miss", "reason": "withheld (held-out task)"}
+{"run": "l010_vtree_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l011_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent scrolled, pressed keys and clicked without progress, then hit the 20-request limit with no answer."}
+{"run": "l011_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l011_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent kept pressing keys and clicking without progress, hit the 20-request limit with no answer."}
+{"run": "l011_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l011_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l011_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l012_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l012_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l012_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l012_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent kept zooming, pressing keys and clicking without progress, then hit the 20-request limit with no answer."}
+{"run": "l012_vtree_desktop_claude-haiku-5-5", "label": "perception miss", "reason": "The chart values were not in the vtree view, so the agent never saw the data and guessed."}
+{"run": "l012_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l012_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l012_vtree_phone_gemini-3.5-flash-lite", "label": "perception miss", "reason": "Agent answered after only opening the page; the rate data was never in its view."}
+{"run": "l013_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l013_vtree_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l014_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l014_tree_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l015_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l016_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent kept reopening the same pages and repeating clicks, then hit the 20-request limit with no answer."}
+{"run": "l016_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent kept revisiting the same pages without extracting the date and hit the 20-request limit."}
+{"run": "l017_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l017_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l017_shot_phone_gpt-6-luna-flex", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l018_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l018_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l018_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l018_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l018_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l019_tree_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Repeated failing CSV download attempts on the right series page until the 20-request limit."}
+{"run": "l019_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l019_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l019_vtree_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l019_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l021_routed_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l021_routed_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l021_routed_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one search step, suggesting a bot check or access barrier."}
+{"run": "l021_routed_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l021_shot_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l021_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l021_shot_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l021_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l021_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l021_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent kept scrolling the files list without counting or answering, and hit the 20-request limit."}
+{"run": "l021_tree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l021_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l021_tree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l021_tree_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l021_vtree_desktop_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one search step, suggesting a bot challenge on PyPI search."}
+{"run": "l021_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l021_vtree_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l022_routed_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l022_routed_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l022_routed_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l022_routed_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l022_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l022_shot_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l022_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l022_tree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l022_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l022_tree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l022_tree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l022_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l022_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l022_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l023_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": "Agent assumed September 2026 was in the future and answered without opening any results."}
+{"run": "l024_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l024_shot_phone_gemini-3.5-flash-lite", "label": "perception miss", "reason": "Reached the correct D7G7 series page but never read the July 2026 value; answered it was unavailable."}
+{"run": "l024_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Exhausted 20 requests with wasted scrolls and clicks; reached bulletin but never answered."}
+{"run": "l024_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l026_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent repeated clicks near the same coordinates on Main_Page for 20 requests, never progressing."}
+{"run": "l027_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l027_shot_phone_claude-haiku-5-5", "label": "perception miss", "reason": "Agent opened the Heathrow data file but could not read the tiny text on the phone screen."}
+{"run": "l027_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent scrolled 17 times without progress, then reopened the same URL, hitting the 20-request limit."}
+{"run": "l027_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent reached the data file but wasted steps on failed find/zoom keys, hit the 20-request limit with no answer."}
+{"run": "l027_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l027_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l028_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l028_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Used all 20 requests wandering the page; reached Heathrow data file only at step 18, no answer."}
+{"run": "l028_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l028_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": "Reached the Heathrow data file but gave a wrong answer, claiming 2026 data unavailable without reading it."}
+{"run": "l028_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Reached data file at step 14 but exhausted 20 requests on wandering clicks and failed keypresses."}
+{"run": "l030_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l030_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent scrolled repeatedly through a long data table without progress and exhausted its 20 requests."}
+{"run": "l030_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent kept reopening the same EIA pages and scrolling, hit the 20-request limit, and gave no answer."}
+{"run": "l030_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent cycled between landing page and data URL repeatedly, hit 20-request limit without answering."}
+{"run": "l030_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent kept navigating EIA pages and URLs without finding the value, exhausting 20 requests with no answer."}
+{"run": "l030_vtree_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent kept scrolling the same history page, reopened it, and hit the 20-request limit without answering."}
+{"run": "l030_vtree_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Repeated failed XLS download attempts and re-opening same pages until the 20-request limit; no answer."}
+{"run": "l030_vtree_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Wandered between data pages, scrolling and trying API/XLS routes; hit the 20-request limit with no answer."}
+{"run": "l030_vtree_phone_claude-haiku-5-5", "label": "perception miss", "reason": "Agent only saw late Oct\u2013Nov rows in the visible tree and never scrolled to the Sept 14 row."}
+{"run": "l030_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l031_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l031_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l031_vtree_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l032_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l032_vtree_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l034_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent kept clicking and editing the date field without progress and hit the 20-request limit."}
+{"run": "l034_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent kept clicking through the form and date fields without progress, then hit the 20-request limit with no answer."}
+{"run": "l034_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l034_shot_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l034_vtree_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent kept retrying clicks and URL variants without progress and hit the 20-request limit with no answer."}
+{"run": "l035_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l035_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l035_shot_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l035_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l036_routed_desktop_claude-haiku-5-5", "label": "blocked", "reason": "Agent reported Imperva Error 15 denying access to statssa.gov.za and could not retrieve the release."}
+{"run": "l036_routed_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l036_routed_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l036_routed_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l036_shot_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l036_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l036_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l036_shot_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l036_tree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l036_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l036_tree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l036_tree_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l036_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l036_vtree_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered BLOCKED after one search, indicating a site or model stop."}
+{"run": "l037_routed_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l037_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l037_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l037_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l038_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l038_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l039_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l040_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "Agent reached the page but wrongly declared the date a future date instead of finding the rate."}
+{"run": "l040_vtree_phone_gpt-6-luna-flex", "label": "perception miss", "reason": "Reached the correct bulletin but never saw the EUR forex-buying value in its view."}
+{"run": "l049_routed_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l049_routed_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l049_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated the same click, home-link, and go-back cycle until the 20-request limit."}
+{"run": "l049_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l049_shot_desktop_gpt-6-luna-flex", "label": "perception miss", "reason": "Reached the right November 2026 report but misread the value, giving 93.756 instead of 93.765."}
+{"run": "l049_shot_phone_claude-haiku-5-5", "label": "perception miss", "reason": "Agent reached the correct IMF page but could not read the rupee value from the small screenshot."}
+{"run": "l049_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent repeated the same click and URL opens without progress until hitting the 20-request limit."}
+{"run": "l049_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent repeatedly clicked near the same coordinates without progress and exhausted its 20 requests with no answer."}
+{"run": "l049_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l049_tree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l049_tree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l049_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l049_vtree_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Used all 20 requests opening and scrolling IMF report pages without finding the rupee rate; final answer empty."}
+{"run": "l049_vtree_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent kept reopening the same IMF URLs without progress and hit the 20-request limit with no answer."}
+{"run": "l049_vtree_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent kept guessing URLs and re-selecting options without progress, hitting the 20-request limit with no answer."}
+{"run": "l050_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated the same click, wrong-click, go-back cycle until hitting the 20-request limit."}
+{"run": "l050_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Repeated the same click and reopen cycle on the IMF form until the 20-request limit."}
+{"run": "l050_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l050_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent kept alternating between the same IMF URLs and clicks, never found the rate, hit the 20-request limit."}
+{"run": "l050_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent repeatedly clicked near the same coordinates (y\u2248173) without progress and exhausted 20 requests."}
+{"run": "l050_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l050_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l050_vtree_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent cycled between IMF pages without progress and hit the 20-request limit with no answer."}
+{"run": "l050_vtree_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent kept trying different IMF URLs and forms without progress, hitting the 20-request limit with no answer."}
+{"run": "l051_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent kept retrying similar release-search URLs (v26.11.0 repeatedly) without progress until the 20-request limit."}
+{"run": "l051_vtree_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent kept scrolling and trying different search URLs without finding the release, and hit the 20-request limit with no answer."}
+{"run": "l055_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent clicked near the same coordinates 20 times on Main_Page with no progress, hitting the request limit."}
+{"run": "l056_vtree_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l059_routed_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l059_shot_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l059_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Repeated near-identical clicks at (250,245); page never changed; hit 20-request limit with no answer."}
+{"run": "l059_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l059_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l059_vtree_phone_claude-haiku-5-5", "label": "perception miss", "reason": "Reached the October 2026 CPI page but never saw the 12-month trimmed mean 3.8%, only the monthly 0.5%."}
+{"run": "l059_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l060_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent clicked the same coordinates (691,404) repeatedly without progress until hitting the 20-request limit."}
+{"run": "l060_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent clicked the same coordinates (325, 463) fifteen times without progress and hit the 20-request limit."}
+{"run": "l061_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent clicked the same coordinates (687,407) repeatedly without progress until the 20-request limit."}
+{"run": "l061_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Repeated clicks at the same coordinates on the search page until the 20-request limit."}
+{"run": "l064_routed_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l064_routed_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l064_routed_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l064_routed_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l064_routed_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l064_shot_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l064_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l064_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l064_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l064_shot_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l064_tree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l064_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l064_tree_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l064_tree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l064_tree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l064_tree_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l064_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l064_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l064_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l064_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l064_vtree_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l065_routed_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l065_routed_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l065_routed_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l065_shot_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l065_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l065_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l065_shot_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l065_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l065_tree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l065_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l065_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l065_vtree_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l065_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l065_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l065_vtree_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l068_shot_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l068_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Repeated scrolling and failed searches on press page; hit 20-request limit without answer."}
+{"run": "l068_shot_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l068_vtree_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent guessed URLs repeatedly, revisited pages, and exhausted 20 requests without an answer."}
+{"run": "l068_vtree_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Used all 20 requests opening many guessed URLs without finding the final September 2026 inflation rate."}
+{"run": "l068_vtree_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent wandered across Destatis pages without finding the figure and hit the 20-request limit with no answer."}
+{"run": "l069_shot_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l069_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l069_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent wandered across pages, hit repeated chrome-error pages, and exhausted the 20-request limit without answering."}
+{"run": "l069_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Revisited the same pages repeatedly, hit the 20-request limit just as it reached the press release."}
+{"run": "l069_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Cycled between home page and guessed press-release URLs, exhausted 20 requests with no answer."}
+{"run": "l069_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Repeated press-page navigation and scrolling without progress until the 20-request limit; no answer found."}
+{"run": "l069_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l069_vtree_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Guessed press-release URLs repeatedly until the 20-request limit, with no answer."}
+{"run": "l069_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l069_vtree_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent guessed press-release URLs repeatedly until the 20-request limit, never finding the figure."}
+{"run": "l070_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent alternated clicks between two coordinates for 20 steps, stayed on the homepage, and hit the request limit."}
+{"run": "l070_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent alternated the same clicks on one URL, never progressed, and hit the 20-request limit."}
+{"run": "l070_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Repeated alternating clicks on the same spots, URL never changed, hit 20-request limit."}
+{"run": "l070_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l070_vtree_desktop_gemini-3.5-flash-lite", "label": "perception miss", "reason": "Agent never found the 5.5 inflation figure and gave a vague, non-numeric answer."}
+{"run": "l070_vtree_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent kept revisiting the homepage and press releases with failing selects, used all 20 requests, no answer."}
+{"run": "l071_shot_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l071_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l071_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Repeated clicks and navigation between pages without progress; hit the 20-request limit with no answer."}
+{"run": "l071_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l071_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Used all 20 requests with repeated clicks at the same spot and never reached the answer."}
+{"run": "l071_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l071_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l071_vtree_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Used all 20 requests, revisiting the same pages and searches without finding the PPI figure."}
+{"run": "l071_vtree_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent wandered the site for 20 requests without finding the PPI figure and gave no answer."}
+{"run": "l072_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent clicked the same coordinates (534,200) repeatedly from step 6 to 20 without progress, hitting request limit."}
+{"run": "l072_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l072_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Repeated the same click cycle on results map until the 20-request limit, no answer."}
+{"run": "l073_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent repeatedly clicked the same coordinates without progress and exhausted its 20 requests with no answer."}
+{"run": "l073_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Alternated between two clicks toggling the same feature until the 20-request limit, no answer."}
+{"run": "l073_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Hit 20-request limit, repeatedly toggling between map and event page without answering."}
+{"run": "l076_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent reached the right page but scrolled up and down repeatedly until the 20-request limit, never answering."}
+{"run": "l076_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent repeated similar clicks across CPI pages without progress and hit the 20-request limit with no answer."}
+{"run": "l076_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l077_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent kept repeating similar clicks and go_backs on the CPI pages, hit the 20-request limit with no answer."}
+{"run": "l077_vtree_phone_claude-haiku-5-5", "label": "perception miss", "reason": "Agent never saw the CPI division figures on the loaded release page, and gave up without finding the answer."}
+{"run": "l078_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l079_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l079_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l079_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l079_shot_phone_gpt-6-luna-flex", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l080_shot_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l083_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent repeated similar clicks around y=162 on the homepage, never found IPP data, and hit the 20-request limit."}
+{"run": "l084_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l085_shot_desktop_gpt-6-luna-flex", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l085_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l085_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l085_vtree_desktop_gemini-3.5-flash-lite", "label": "perception miss", "reason": "withheld (held-out task)"}
+{"run": "l086_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent kept clicking the same coordinates (y=79) on the dashboard without progress until the request limit."}
+{"run": "l086_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l086_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": "Agent reached relevant pages but wrongly concluded the figure was unpublished and gave no number."}
+{"run": "l087_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent repeatedly clicked near the same coordinates on the CBS homepage without progress until the 20-request limit."}
+{"run": "l088_shot_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l090_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l090_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l090_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l090_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l090_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l090_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l091_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l091_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l091_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l091_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l091_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l091_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l091_vtree_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l092_shot_phone_claude-haiku-5-5", "label": "perception miss", "reason": "Agent only scrolled search results and never found the October 2026 release, then wrongly said it was unavailable."}
+{"run": "l092_vtree_desktop_claude-haiku-5-5", "label": "perception miss", "reason": "Agent never found the unemployment figure despite visiting many relevant pages; it did not recognise the data on the homepage or charts."}
+{"run": "l092_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l092_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l092_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l093_shot_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l093_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l094_shot_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l094_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l095_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l097_routed_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l097_routed_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l097_routed_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l097_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l097_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Repeated clicks, searches and scrolls without progress; hit the 20-request limit with no answer."}
+{"run": "l097_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l097_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l097_tree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l097_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l097_vtree_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent guessed URLs and searched repeatedly without finding the data, hitting the 20-request limit with no answer."}
+{"run": "l097_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l097_vtree_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent wandered around INDEC pages, reopening the homepage repeatedly, and hit the 20-request limit with no answer."}
+{"run": "l100_shot_desktop_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l100_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l100_vtree_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l100_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l101_shot_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l101_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l101_vtree_phone_claude-haiku-5-5", "label": "blocked", "reason": "withheld (held-out task)"}
+{"run": "l103_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l104_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l104_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l104_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l104_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l104_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l104_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l104_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l104_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l104_vtree_desktop_gpt-6-luna-flex", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l104_vtree_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l104_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l104_vtree_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l105_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l105_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l105_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l105_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l105_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l105_shot_phone_gpt-6-luna-flex", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l105_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l105_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l105_vtree_desktop_gpt-6-luna-flex", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l105_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l105_vtree_phone_gpt-6-luna-flex", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l108_tree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l109_shot_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l112_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Repeated search-scroll-search cycles without progress until the 20-request limit; no answer given."}
+{"run": "l112_vtree_phone_claude-haiku-5-5", "label": "perception miss", "reason": "Reached the inflation page, but the chart value wasn't visible in the tree, so the agent never saw it."}
+{"run": "l112_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l113_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent clicked the same coordinates (327,798) about 13 times without progress and hit the 20-request limit."}
+{"run": "l113_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent flailed with repeated clicks and backspaces on the counter-rates page, hit the 20-request limit with no answer."}
+{"run": "l113_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l113_vtree_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Repeated date entry across BOJ rate pages, hit 20-request limit with no answer."}
+{"run": "l113_vtree_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l113_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l114_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Repeated the dropdown/End/Escape sequence stuck on 2024, exhausted 20 requests with no answer."}
+{"run": "l114_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent kept clicking the same coordinates on PublicationList without progress and hit the 20-request limit."}
+{"run": "l114_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent wandered between CYSTAT pages with repeated clicks, hit the 20-request limit, and gave no answer."}
+{"run": "l114_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated the same open, click and go-back sequence on the same pages and hit the 20-request limit with no answer."}
+{"run": "l114_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Repeated the same click six times on CYSTAT-DB without progress, then hit the 20-request limit."}
+{"run": "l114_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l114_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l114_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l114_vtree_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent wandered between pages, two select actions failed, and it hit the 20-request limit without answering."}
+{"run": "l114_vtree_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent wandered across CYSTAT pages without finding the data and exhausted its 20-request limit."}
+{"run": "l115_shot_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l115_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l115_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent repeated similar clicks on PublicationList without progress and exhausted the 20-request limit with no answer."}
+{"run": "l115_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent kept revisiting the same publication list pages and repeating clicks, then hit the 20-request limit without answering."}
+{"run": "l115_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l115_shot_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l115_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l115_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l115_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l116_routed_desktop_claude-haiku-5-5", "label": "blocked", "reason": "Agent's attempt to open the data.snb.ch portal, which holds historical rates, was blocked as outside the site."}
+{"run": "l116_routed_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l116_routed_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l116_routed_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l116_routed_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l116_shot_desktop_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated searches, page visits and clicks without progress and hit the 20-request limit with no answer."}
+{"run": "l116_shot_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l116_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent wandered between pages without progress and hit the 20-request limit with no answer."}
+{"run": "l116_shot_phone_claude-haiku-5-5", "label": "blocked", "reason": "Needed data.snb.ch was refused as outside the allowed site; agent couldn't reach historical rates."}
+{"run": "l116_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l116_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Repeated searches and clicks without progress until the 20-request limit was reached."}
+{"run": "l116_tree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l116_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l116_tree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l116_tree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l116_tree_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l116_vtree_desktop_claude-haiku-5-5", "label": "blocked", "reason": "Historical rates live on data.snb.ch, which was blocked as outside the site."}
+{"run": "l116_vtree_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l116_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l116_vtree_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent kept searching and revisiting pages without progress, hitting the 20-request limit with no answer."}
+{"run": "l116_vtree_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent kept searching and reopening the homepage without progress, and hit the 20-request limit with no answer."}
+{"run": "l117_routed_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l117_routed_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l117_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Repeated same clicks and URL reopenings, hit the 20-request limit without an answer."}
+{"run": "l117_shot_desktop_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent wandered between search and data portal, repeated similar clicks, hit the 20-request limit with no answer."}
+{"run": "l117_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l117_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l117_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent wandered the interest-rates page and search without progress, hit the 20-request limit with no answer."}
+{"run": "l117_tree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l117_tree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l117_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l117_vtree_desktop_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l117_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l117_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l117_vtree_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Agent hit the 20-request limit after many failed clicks and wandering, with no answer."}
+{"run": "l120_shot_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l121_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Repeated clicks and retyped searches on the search page; hit 20-request limit without answering."}
+{"run": "l121_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": ""}
+{"run": "l124_shot_phone_claude-haiku-5-5", "label": "blocked", "reason": "INE site returned 503 Service Unavailable on both attempts, so no data could be accessed."}
+{"run": "l125_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "Agent repeated the same clicks on one publication page without progress and hit the 20-request limit."}
+{"run": "l127_shot_desktop_claude-haiku-5-5", "label": "other", "reason": "Agent searched KSH, found only 2023 data, and gave up with no 2025 figure."}
+{"run": "l127_shot_desktop_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent clicked the same coordinates (796,67) twenty times with no page change, hitting the request limit."}
+{"run": "l127_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Repeated near-identical clicks on homepage search icon; hit 20-request limit without answering."}
+{"run": "l127_vtree_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "Repeated searches and page hops without finding the figure; hit the 20-request limit."}
+{"run": "l128_routed_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l128_routed_desktop_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request in 3 seconds, indicating a refusal or access stop."}
+{"run": "l128_routed_desktop_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating a refusal or access stop."}
+{"run": "l128_routed_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l128_routed_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered BLOCKED after one request in 3 seconds, indicating it was refused or stopped."}
+{"run": "l128_routed_phone_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered BLOCKED after one request with no steps, indicating a refusal or access stop."}
+{"run": "l128_shot_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l128_shot_desktop_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating a refusal or access stop."}
+{"run": "l128_shot_desktop_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered 'BLOCKED' after a single request, indicating it was stopped or refused access."}
+{"run": "l128_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l128_shot_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request and 3 seconds, indicating refusal or access block."}
+{"run": "l128_shot_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l128_tree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l128_tree_desktop_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating a refusal or access block."}
+{"run": "l128_tree_desktop_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps taken, indicating a refusal or stop."}
+{"run": "l128_tree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l128_tree_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating a refusal or access block."}
+{"run": "l128_tree_phone_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating an access refusal or bot check."}
+{"run": "l128_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l128_vtree_desktop_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps taken, indicating a refusal or access block."}
+{"run": "l128_vtree_desktop_gpt-6-luna-flex", "label": "blocked", "reason": "Agent's final answer was BLOCKED after a single request, indicating a refusal or access block."}
+{"run": "l128_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l128_vtree_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request and no steps, so it was stopped or refused."}
+{"run": "l128_vtree_phone_gpt-6-luna-flex", "label": "blocked", "reason": "Agent took no steps and answered 'BLOCKED' after one request, indicating a refusal or access stop."}
+{"run": "l129_routed_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l129_routed_desktop_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after a single request, indicating a refusal or access stop rather than task attempt."}
+{"run": "l129_routed_desktop_gpt-6-luna-flex", "label": "blocked", "reason": "Agent's final answer was 'BLOCKED' after a single request, indicating a refusal or access block."}
+{"run": "l129_routed_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l129_routed_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating a refusal or access stop."}
+{"run": "l129_routed_phone_gpt-6-luna-flex", "label": "blocked", "reason": "Agent's final answer was literally 'BLOCKED' after a single request, indicating an access refusal or stop."}
+{"run": "l129_shot_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l129_shot_desktop_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps taken, indicating refusal or access stop."}
+{"run": "l129_shot_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l129_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l129_shot_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps; indicates refusal or stop."}
+{"run": "l129_shot_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l129_tree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l129_tree_desktop_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request and three seconds, with no navigation steps or data retrieved."}
+{"run": "l129_tree_desktop_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request, indicating a refusal or access stop rather than an attempt."}
+{"run": "l129_tree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l129_tree_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating refusal or stop."}
+{"run": "l129_tree_phone_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating a refusal or access stop."}
+{"run": "l129_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l129_vtree_desktop_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps; stopped by refusal or block."}
+{"run": "l129_vtree_desktop_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request, indicating access refusal or stop rather than a page-reading error."}
+{"run": "l129_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l129_vtree_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating refusal or access stop."}
+{"run": "l129_vtree_phone_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating a refusal or access stop."}
+{"run": "l135_shot_phone_claude-haiku-5-5", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l135_shot_phone_gpt-6-luna-flex", "label": "loop or timeout", "reason": "withheld (held-out task)"}
+{"run": "l135_vtree_phone_claude-haiku-5-5", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l135_vtree_phone_gemini-3.5-flash-lite", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l135_vtree_phone_gpt-6-luna-flex", "label": "other", "reason": "withheld (held-out task)"}
+{"run": "l136_shot_phone_gemini-3.5-flash-lite", "label": "loop or timeout", "reason": "Agent repeatedly clicked near the same coordinates on the homepage without progress and hit the 20-request limit."}
+{"run": "l137_routed_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l137_routed_desktop_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request in 3 seconds, indicating a refusal or access block."}
+{"run": "l137_routed_desktop_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating access refusal or stop."}
+{"run": "l137_routed_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l137_routed_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered BLOCKED after one request with no steps, indicating a refusal or access stop."}
+{"run": "l137_routed_phone_gpt-6-luna-flex", "label": "blocked", "reason": "Agent made one request, took no steps, and answered 'BLOCKED', indicating a refusal or access block."}
+{"run": "l137_shot_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l137_shot_desktop_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request, with no navigation steps taken, indicating refusal or access stop."}
+{"run": "l137_shot_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l137_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l137_shot_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered BLOCKED after one request with no steps, indicating refusal or access stop."}
+{"run": "l137_shot_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l137_tree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l137_tree_desktop_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating an access block or refusal."}
+{"run": "l137_tree_desktop_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l137_tree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l137_tree_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating an access or bot-check stop."}
+{"run": "l137_tree_phone_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request and no steps, indicating a refusal or access stop."}
+{"run": "l137_vtree_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l137_vtree_desktop_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request and no steps, indicating a refusal or access stop."}
+{"run": "l137_vtree_desktop_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered BLOCKED after one request with no steps taken, indicating a refusal or stop."}
+{"run": "l137_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l137_vtree_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating a refusal or access stop."}
+{"run": "l137_vtree_phone_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating a refusal or access block."}
+{"run": "l138_routed_desktop_claude-haiku-5-5", "label": "blocked", "reason": "Agent answered 'BLOCKED' after two requests, without browsing for the data; access stopped."}
+{"run": "l138_routed_desktop_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating access refusal or stop."}
+{"run": "l138_routed_desktop_gpt-6-luna-flex", "label": "blocked", "reason": "Agent's final answer was 'BLOCKED' after one request with no steps, indicating a refusal or access stop."}
+{"run": "l138_routed_phone_claude-haiku-5-5", "label": "blocked", "reason": "Agent opened the site twice, then answered 'BLOCKED' after only 3 requests, apparently refused."}
+{"run": "l138_routed_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps taken, indicating refusal or access block."}
+{"run": "l138_routed_phone_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating refusal or access stop."}
+{"run": "l138_shot_desktop_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l138_shot_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l138_shot_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered BLOCKED after one request with no steps, indicating a refusal or access stop."}
+{"run": "l138_shot_phone_gpt-6-luna-flex", "label": "other", "reason": ""}
+{"run": "l138_tree_desktop_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating an access or refusal stop."}
+{"run": "l138_tree_desktop_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating an access barrier or refusal."}
+{"run": "l138_tree_phone_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps taken, indicating refusal or access stop."}
+{"run": "l138_vtree_phone_claude-haiku-5-5", "label": "other", "reason": ""}
+{"run": "l138_vtree_phone_gemini-3.5-flash-lite", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request and no steps, indicating an access or refusal stop."}
+{"run": "l138_vtree_phone_gpt-6-luna-flex", "label": "blocked", "reason": "Agent answered 'BLOCKED' after one request with no steps, indicating a refusal or access block."}

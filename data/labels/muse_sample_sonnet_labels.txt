@@ -1,0 +1,100 @@
+1 l026_shot_desktop_gemini-3.5-flash-lite loop or timeout
+2 ck02_routed_desktop_gpt-6-luna-flex loop or timeout
+3 l117_routed_desktop_gemini-3.5-flash-lite other
+4 l005_shot_phone_claude-haiku-5-5 loop or timeout
+5 ck02_routed_phone_gpt-6-luna-flex loop or timeout
+6 l070_shot_phone_gemini-3.5-flash-lite loop or timeout
+7 l068_vtree_phone_gpt-6-luna-flex loop or timeout
+8 ck03_shot_phone_gemini-3.5-flash-lite loop or timeout
+9 l117_shot_phone_gpt-6-luna-flex loop or timeout
+10 ck02_vtree_desktop_gpt-6-luna-flex loop or timeout
+11 l128_tree_phone_claude-haiku-5-5 other
+12 ce09_vtree_desktop_claude-haiku-5-5 other
+13 l064_routed_phone_gemini-3.5-flash-lite other
+14 l008_shot_phone_claude-haiku-5-5 loop or timeout
+15 l021_shot_desktop_claude-haiku-5-5 other
+16 ck02_routed_phone_claude-haiku-5-5 other
+17 cg09_vtree_phone_claude-haiku-5-5 loop or timeout
+18 l060_shot_phone_gemini-3.5-flash-lite loop or timeout
+19 cg01_tree_phone_gemini-3.5-flash-lite loop or timeout
+20 l105_vtree_desktop_claude-haiku-5-5 other
+21 ce07_routed_desktop_claude-haiku-5-5 other
+22 l003_vtree_phone_claude-haiku-5-5 loop or timeout
+23 l137_routed_phone_gpt-6-luna-flex blocked
+24 l069_vtree_phone_claude-haiku-5-5 other
+25 l064_tree_desktop_claude-haiku-5-5 other
+26 l137_vtree_desktop_gpt-6-luna-flex blocked
+27 l070_vtree_desktop_claude-haiku-5-5 other
+28 l030_vtree_desktop_gpt-6-luna-flex loop or timeout
+29 l071_shot_phone_gemini-3.5-flash-lite other
+30 l004_tree_desktop_gemini-3.5-flash-lite other
+31 ce09_shot_desktop_claude-haiku-5-5 loop or timeout
+32 l116_shot_phone_gemini-3.5-flash-lite other
+33 l091_shot_desktop_claude-haiku-5-5 loop or timeout
+34 l114_vtree_desktop_claude-haiku-5-5 other
+35 ck02_routed_phone_gemini-3.5-flash-lite other
+36 l036_routed_phone_claude-haiku-5-5 other
+37 l113_vtree_desktop_claude-haiku-5-5 loop or timeout
+38 l021_shot_phone_claude-haiku-5-5 other
+39 l049_tree_phone_gemini-3.5-flash-lite other
+40 l059_vtree_phone_gemini-3.5-flash-lite other
+41 l069_vtree_desktop_claude-haiku-5-5 other
+42 l129_routed_phone_gemini-3.5-flash-lite blocked
+43 l016_shot_phone_gemini-3.5-flash-lite loop or timeout
+44 l097_routed_desktop_gemini-3.5-flash-lite other
+45 l012_shot_phone_gemini-3.5-flash-lite other
+46 l112_vtree_phone_claude-haiku-5-5 perception miss
+47 l027_shot_desktop_gemini-3.5-flash-lite other
+48 l064_shot_desktop_gemini-3.5-flash-lite other
+49 l097_routed_phone_gemini-3.5-flash-lite other
+50 l019_vtree_desktop_gpt-6-luna-flex other
+51 l128_vtree_desktop_claude-haiku-5-5 other
+52 l116_shot_desktop_claude-haiku-5-5 loop or timeout
+53 l015_shot_phone_claude-haiku-5-5 other
+54 l008_routed_desktop_gemini-3.5-flash-lite other
+55 l093_shot_phone_claude-haiku-5-5 other
+56 ce01_shot_phone_gpt-6-luna-flex loop or timeout
+57 l069_vtree_phone_gemini-3.5-flash-lite loop or timeout
+58 ce03_vtree_desktop_gpt-6-luna-flex other
+59 l065_shot_desktop_claude-haiku-5-5 other
+60 l028_shot_phone_gemini-3.5-flash-lite other
+61 l064_vtree_desktop_claude-haiku-5-5 other
+62 cg09_shot_phone_gemini-3.5-flash-lite loop or timeout
+63 l071_shot_desktop_gemini-3.5-flash-lite other
+64 ce07_shot_phone_claude-haiku-5-5 other
+65 l127_vtree_phone_gpt-6-luna-flex loop or timeout
+66 ck02_shot_phone_gemini-3.5-flash-lite loop or timeout
+67 cg01_shot_desktop_gemini-3.5-flash-lite loop or timeout
+68 l040_vtree_phone_gpt-6-luna-flex perception miss
+69 l085_shot_phone_gemini-3.5-flash-lite loop or timeout
+70 l068_shot_phone_claude-haiku-5-5 loop or timeout
+71 l137_routed_phone_gemini-3.5-flash-lite blocked
+72 cg09_vtree_desktop_gpt-6-luna-flex loop or timeout
+73 l022_routed_desktop_gemini-3.5-flash-lite other
+74 l138_shot_phone_gpt-6-luna-flex other
+75 l001_vtree_desktop_claude-haiku-5-5 perception miss
+76 ck07_shot_desktop_claude-haiku-5-5 loop or timeout
+77 l018_vtree_phone_gemini-3.5-flash-lite other
+78 l034_shot_desktop_gpt-6-luna-flex loop or timeout
+79 ce07_vtree_desktop_claude-haiku-5-5 other
+80 l035_vtree_phone_gemini-3.5-flash-lite other
+81 l011_vtree_desktop_gemini-3.5-flash-lite other
+82 l049_routed_phone_gemini-3.5-flash-lite other
+83 l097_vtree_phone_gemini-3.5-flash-lite other
+84 l065_vtree_phone_gpt-6-luna-flex other
+85 ck09_shot_phone_gemini-3.5-flash-lite other
+86 l012_vtree_phone_gemini-3.5-flash-lite perception miss
+87 ce09_vtree_phone_claude-haiku-5-5 other
+88 l113_vtree_phone_claude-haiku-5-5 other
+89 l008_shot_desktop_gemini-3.5-flash-lite loop or timeout
+90 l128_shot_phone_claude-haiku-5-5 other
+91 l138_routed_desktop_claude-haiku-5-5 blocked
+92 l128_routed_phone_gemini-3.5-flash-lite blocked
+93 l138_vtree_phone_claude-haiku-5-5 other
+94 l010_shot_desktop_gemini-3.5-flash-lite loop or timeout
+95 l104_vtree_desktop_gemini-3.5-flash-lite other
+96 ck02_shot_desktop_gemini-3.5-flash-lite loop or timeout
+97 l137_routed_desktop_gemini-3.5-flash-lite blocked
+98 l138_shot_phone_gemini-3.5-flash-lite blocked
+99 l030_vtree_desktop_gemini-3.5-flash-lite loop or timeout
+100 l129_tree_desktop_gpt-6-luna-flex blocked

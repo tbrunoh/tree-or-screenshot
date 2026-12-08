@@ -1,0 +1,100 @@
+1: loop or timeout
+2: loop or timeout
+3: other
+4: loop or timeout
+5: loop or timeout
+6: loop or timeout
+7: loop or timeout
+8: loop or timeout
+9: perception miss
+10: stale view
+11: blocked
+12: loop or timeout
+13: blocked
+14: loop or timeout
+15: other
+16: perception miss
+17: loop or timeout
+18: loop or timeout
+19: loop or timeout
+20: perception miss
+21: blocked
+22: loop or timeout
+23: blocked
+24: perception miss
+25: blocked
+26: blocked
+27: perception miss
+28: loop or timeout
+29: loop or timeout
+30: other
+31: loop or timeout
+32: other
+33: loop or timeout
+34: perception miss
+35: other
+36: blocked
+37: loop or timeout
+38: perception miss
+39: other
+40: blocked
+41: perception miss
+42: blocked
+43: loop or timeout
+44: other
+45: perception miss
+46: perception miss
+47: other
+48: blocked
+49: other
+50: perception miss
+51: blocked
+52: loop or timeout
+53: perception miss
+54: other
+55: perception miss
+56: loop or timeout
+57: loop or timeout
+58: loop or timeout
+59: blocked
+60: other
+61: blocked
+62: loop or timeout
+63: other
+64: other
+65: loop or timeout
+66: loop or timeout
+67: loop or timeout
+68: perception miss
+69: loop or timeout
+70: loop or timeout
+71: blocked
+72: loop or timeout
+73: blocked
+74: blocked
+75: perception miss
+76: loop or timeout
+77: other
+78: loop or timeout
+79: other
+80: blocked
+81: other
+82: perception miss
+83: other
+84: blocked
+85: other
+86: perception miss
+87: other
+88: loop or timeout
+89: loop or timeout
+90: blocked
+91: blocked
+92: blocked
+93: blocked
+94: loop or timeout
+95: blocked
+96: loop or timeout
+97: blocked
+98: blocked
+99: loop or timeout
+100: blocked
