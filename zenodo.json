@@ -1,0 +1,43 @@
+{
+  "title": "What Should a Web Agent See: the Tree, a Screenshot, or Both?",
+  "upload_type": "dataset",
+  "description": "A preregistered study of 5,272 agent runs on 60 public sites and three sandbox apps, comparing four ways of showing a web page to small model agents (Claude Haiku 5.5, GPT-6 Luna and Gemini 3.5 Flash Lite): the full accessibility tree, the visible screen tree, a screenshot, and a routed view. On 827 matched comparisons the full tree completed 90.9% of tasks against 62.8% for screenshots, with no clear difference in cost per completed task (0.91 times, 95% interval 0.59 to 1.38). The routed view completed 91.4% and missed both registered cost targets. On the least accessible third of sites, screenshots cost 2.72 times the tree per completed task, the opposite of the prediction. Instructions hidden in the tree were followed by Gemini 3.5 Flash Lite in 24 of 30 probe runs and by GPT-6 Luna in 6 of 30, by Claude Haiku 5.5 in none, and by no model with a screenshot. One desktop screenshot costs fewer input tokens than the full tree on the weighted median home page for all three vendors. This archive holds the report, the registration and its dated update, run records, failure labels, analysis outputs and code. Prompts, ground truth, answers and step logs of held out tasks are withheld, as registered. Registration: https://osf.io/wfqte",
+  "creators": [
+    {
+      "name": "Bruno, Tom"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "AI agents",
+    "web agents",
+    "computer use",
+    "accessibility tree",
+    "screenshots",
+    "perception routing",
+    "prompt injection",
+    "token cost",
+    "preregistration"
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-07",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://osf.io/wfqte",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://tbrunoh.github.io/tree-or-screenshot/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "10.5281/zenodo.24917821",
+      "relation": "references",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "Personal work by the author, not tied to Google. The author is Product and Ecosystem Leader, AI Ecosystems at Google; see the disclosure in the report."
+}
