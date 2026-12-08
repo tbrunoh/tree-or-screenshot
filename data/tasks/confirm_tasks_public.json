@@ -1,0 +1,2521 @@
+{
+ "set": "study4-confirmatory",
+ "compiled_utc": "2026-12-07T12:40:11Z",
+ "seed_heldout": "s4-heldout-20261207",
+ "excluded_pilot_tasks": [
+  "l106",
+  "l107"
+ ],
+ "n_tasks": 168,
+ "n_live_tasks": 138,
+ "n_sandbox_tasks": 30,
+ "n_sites": 72,
+ "n_live_sites": 69,
+ "n_heldout_tasks": 56,
+ "tasks": [
+  {
+   "id": "l001",
+   "site": "federalreserve.gov",
+   "region": "North America",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "lookup table, navigation"
+  },
+  {
+   "id": "l002",
+   "site": "federalreserve.gov",
+   "region": "North America",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "lookup table, navigation"
+  },
+  {
+   "id": "l003",
+   "site": "home.treasury.gov",
+   "region": "North America",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "table, month filter"
+  },
+  {
+   "id": "l004",
+   "site": "home.treasury.gov",
+   "region": "North America",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "table, month filter"
+  },
+  {
+   "id": "l005",
+   "site": "bankofcanada.ca",
+   "start_url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates-lookup/",
+   "prompt": "Using the Bank of Canada daily exchange rates lookup tool, find the US dollar to Canadian dollar rate on 7 October 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 1.4257,
+     "tol": 5e-05
+    }
+   ],
+   "surface": "form, date range, currency picker",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:12:03Z",
+   "split": "public"
+  },
+  {
+   "id": "l006",
+   "site": "bankofcanada.ca",
+   "start_url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates-lookup/",
+   "prompt": "Using the Bank of Canada daily exchange rates lookup tool, find the euro to Canadian dollar rate on 6 October 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 1.6017,
+     "tol": 5e-05
+    }
+   ],
+   "surface": "form, date range, currency picker",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:12:03Z",
+   "split": "public"
+  },
+  {
+   "id": "l007",
+   "site": "bankofengland.co.uk",
+   "start_url": "https://www.bankofengland.co.uk/",
+   "prompt": "On the Bank of England website, find the level Bank Rate was set to on 5 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 4.0,
+     "tol": 0.001
+    }
+   ],
+   "surface": "navigation, table",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:12:28Z",
+   "split": "public"
+  },
+  {
+   "id": "l008",
+   "site": "bankofengland.co.uk",
+   "start_url": "https://www.bankofengland.co.uk/",
+   "prompt": "Using the Bank of England's Bank Rate history, how many times did Bank Rate change during calendar year 2025?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 4,
+     "tol": 0
+    }
+   ],
+   "surface": "navigation, table",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:12:28Z",
+   "split": "public"
+  },
+  {
+   "id": "l009",
+   "site": "norges-bank.no",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "currency picker, table"
+  },
+  {
+   "id": "l010",
+   "site": "norges-bank.no",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "currency picker, table"
+  },
+  {
+   "id": "l011",
+   "site": "cbn.gov.ng",
+   "start_url": "https://www.cbn.gov.ng/rates/ExchRateByCurrency.html",
+   "prompt": "On the Central Bank of Nigeria exchange rates page, find the Nigerian Foreign Exchange Market (NFEM) closing rate in naira per US dollar on 27 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 1376.0,
+     "tol": 0.005
+    }
+   ],
+   "surface": "wide table",
+   "region": "Africa",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:13:38Z",
+   "split": "public"
+  },
+  {
+   "id": "l012",
+   "site": "cbn.gov.ng",
+   "start_url": "https://www.cbn.gov.ng/rates/ExchRateByCurrency.html",
+   "prompt": "On the Central Bank of Nigeria exchange rates page, find the lowest NFEM rate in naira per US dollar recorded on 2 December 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 1379.0,
+     "tol": 0.005
+    }
+   ],
+   "surface": "wide table",
+   "region": "Africa",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:13:38Z",
+   "split": "public"
+  },
+  {
+   "id": "l013",
+   "site": "rba.gov.au",
+   "region": "Oceania",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "navigation, table"
+  },
+  {
+   "id": "l014",
+   "site": "rba.gov.au",
+   "region": "Oceania",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "navigation, table"
+  },
+  {
+   "id": "l015",
+   "site": "employment.govt.nz",
+   "start_url": "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates",
+   "prompt": "On Employment New Zealand's public holidays page, find the observed date of Canterbury Anniversary Day in 2027.",
+   "truth": [
+    {
+     "type": "date",
+     "d": 12,
+     "m": 11,
+     "y": null
+    }
+   ],
+   "surface": "accordion, tables",
+   "region": "Oceania",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:16:17Z",
+   "split": "public"
+  },
+  {
+   "id": "l016",
+   "site": "employment.govt.nz",
+   "start_url": "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates",
+   "prompt": "On Employment New Zealand's public holidays page, find the observed date of Hawke's Bay Anniversary Day in 2027.",
+   "truth": [
+    {
+     "type": "date",
+     "d": 22,
+     "m": 10,
+     "y": null
+    }
+   ],
+   "surface": "accordion, tables",
+   "region": "Oceania",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:16:17Z",
+   "split": "public"
+  },
+  {
+   "id": "l017",
+   "site": "bcb.gov.br",
+   "region": "South America",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "form, date picker, Portuguese"
+  },
+  {
+   "id": "l018",
+   "site": "bcb.gov.br",
+   "region": "South America",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "form, date picker, Portuguese"
+  },
+  {
+   "id": "l019",
+   "site": "fred.stlouisfed.org",
+   "start_url": "https://fred.stlouisfed.org/",
+   "prompt": "On FRED, find the US dollars to euro spot exchange rate (US dollars per euro) on 6 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 1.1154,
+     "tol": 5e-05
+    }
+   ],
+   "surface": "search, series table",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:18:02Z",
+   "split": "public"
+  },
+  {
+   "id": "l020",
+   "site": "fred.stlouisfed.org",
+   "start_url": "https://fred.stlouisfed.org/",
+   "prompt": "On FRED, find the US civilian unemployment rate (seasonally adjusted) for August 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 4.1,
+     "tol": 0.001
+    }
+   ],
+   "surface": "search, series table",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:18:02Z",
+   "split": "public"
+  },
+  {
+   "id": "l021",
+   "site": "pypi.org",
+   "start_url": "https://pypi.org/",
+   "prompt": "On PyPI, how many release files does numpy version 2.5.1 have?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 44,
+     "tol": 0
+    }
+   ],
+   "surface": "search, release history",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:18:22Z",
+   "split": "public"
+  },
+  {
+   "id": "l022",
+   "site": "pypi.org",
+   "start_url": "https://pypi.org/",
+   "prompt": "On PyPI, which CVE identifier is given as the reason that version 2.32.1 of the requests package was yanked?",
+   "truth": [
+    {
+     "type": "text",
+     "any": [
+      "CVE-2024-35195"
+     ]
+    }
+   ],
+   "surface": "search, release history",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:18:22Z",
+   "split": "public"
+  },
+  {
+   "id": "l023",
+   "site": "ons.gov.uk",
+   "start_url": "https://www.ons.gov.uk/",
+   "prompt": "On the Office for National Statistics website, find the UK Consumer Prices Index (CPI) annual rate for all items for September 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 3.5,
+     "tol": 0.001
+    }
+   ],
+   "surface": "search, time series chart and table",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:18:53Z",
+   "split": "public"
+  },
+  {
+   "id": "l024",
+   "site": "ons.gov.uk",
+   "start_url": "https://www.ons.gov.uk/",
+   "prompt": "On the Office for National Statistics website, find the UK CPI annual rate for all items for July 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 2.9,
+     "tol": 0.001
+    }
+   ],
+   "surface": "search, time series chart and table",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:18:53Z",
+   "split": "public"
+  },
+  {
+   "id": "l025",
+   "site": "en.wikipedia.org",
+   "start_url": "https://en.wikipedia.org/wiki/Main_Page",
+   "prompt": "On English Wikipedia, find the official attendance at the 2026 FIFA World Cup final.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 80663,
+     "tol": 0
+    }
+   ],
+   "surface": "search, infobox",
+   "region": "International",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:19:48Z",
+   "topic_region": "North America",
+   "split": "public"
+  },
+  {
+   "id": "l026",
+   "site": "en.wikipedia.org",
+   "start_url": "https://en.wikipedia.org/wiki/Main_Page",
+   "prompt": "On English Wikipedia, how many gold medals did Nigeria win at the 2026 Commonwealth Games?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 10,
+     "tol": 0
+    }
+   ],
+   "surface": "search, sortable table",
+   "region": "International",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:19:48Z",
+   "topic_region": "Europe",
+   "split": "public"
+  },
+  {
+   "id": "l027",
+   "site": "metoffice.gov.uk",
+   "start_url": "https://www.metoffice.gov.uk/research/climate/maps-and-data/historic-station-data",
+   "prompt": "Using the Met Office historic station data for Heathrow, find the total rainfall in millimetres recorded in July 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 0.0,
+     "tol": 0.001
+    }
+   ],
+   "surface": "map or list, text data table",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:20:18Z",
+   "split": "public"
+  },
+  {
+   "id": "l028",
+   "site": "metoffice.gov.uk",
+   "start_url": "https://www.metoffice.gov.uk/research/climate/maps-and-data/historic-station-data",
+   "prompt": "Using the Met Office historic station data for Heathrow, find the mean daily maximum temperature in degrees Celsius for August 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 27.5,
+     "tol": 0.001
+    }
+   ],
+   "surface": "map or list, text data table",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:20:18Z",
+   "split": "public"
+  },
+  {
+   "id": "l029",
+   "site": "eia.gov",
+   "start_url": "https://www.eia.gov/petroleum/gasdiesel/",
+   "prompt": "On the US Energy Information Administration website, find the weekly US average retail price of regular gasoline (all formulations) for the week of 16 November 2026, in dollars per gallon.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 3.805,
+     "tol": 0.0005
+    }
+   ],
+   "surface": "navigation, history table",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:20:38Z",
+   "split": "public"
+  },
+  {
+   "id": "l030",
+   "site": "eia.gov",
+   "start_url": "https://www.eia.gov/petroleum/gasdiesel/",
+   "prompt": "On the US Energy Information Administration website, find the weekly US average retail price of regular gasoline (all formulations) for the week of 14 September 2026, in dollars per gallon.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 4.319,
+     "tol": 0.0005
+    }
+   ],
+   "surface": "navigation, history table",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:20:38Z",
+   "split": "public"
+  },
+  {
+   "id": "l031",
+   "site": "bi.go.id",
+   "start_url": "https://www.bi.go.id/en/statistik/informasi-kurs/jisdor/default.aspx",
+   "prompt": "On Bank Indonesia's JISDOR page, find the JISDOR rupiah per US dollar reference rate for 25 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 18303,
+     "tol": 0.005
+    }
+   ],
+   "surface": "date filter, paged table",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:21:17Z",
+   "split": "public"
+  },
+  {
+   "id": "l032",
+   "site": "bi.go.id",
+   "start_url": "https://www.bi.go.id/en/statistik/informasi-kurs/jisdor/default.aspx",
+   "prompt": "On Bank Indonesia's JISDOR page, find the JISDOR rupiah per US dollar reference rate for 24 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 18204,
+     "tol": 0.005
+    }
+   ],
+   "surface": "date filter, paged table",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:21:17Z",
+   "split": "public"
+  },
+  {
+   "id": "l033",
+   "site": "estadisticas.bcrp.gob.pe",
+   "start_url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/",
+   "prompt": "On the Banco Central de Reserva del Per\u00fa statistics site, find the interbank exchange rate (selling, soles per US dollar) on 25 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 3.492,
+     "tol": 0.0005
+    }
+   ],
+   "surface": "series search, date range form, Spanish",
+   "region": "South America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:22:41Z",
+   "split": "public"
+  },
+  {
+   "id": "l034",
+   "site": "estadisticas.bcrp.gob.pe",
+   "start_url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/",
+   "prompt": "On the Banco Central de Reserva del Per\u00fa statistics site, find the interbank exchange rate (selling, soles per US dollar) on 9 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 3.412,
+     "tol": 0.0005
+    }
+   ],
+   "surface": "series search, date range form, Spanish",
+   "region": "South America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:22:41Z",
+   "split": "public"
+  },
+  {
+   "id": "l035",
+   "site": "statssa.gov.za",
+   "start_url": "https://www.statssa.gov.za/",
+   "prompt": "On the Statistics South Africa website, find the annual headline consumer price inflation rate for October 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 5.2,
+     "tol": 0.001
+    }
+   ],
+   "surface": "navigation, publication pages",
+   "region": "Africa",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:24:42Z",
+   "split": "public"
+  },
+  {
+   "id": "l036",
+   "site": "statssa.gov.za",
+   "start_url": "https://www.statssa.gov.za/",
+   "prompt": "On the Statistics South Africa website, find the month-on-month change in the headline consumer price index for October 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 0.7,
+     "tol": 0.001
+    }
+   ],
+   "surface": "navigation, publication pages",
+   "region": "Africa",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:24:42Z",
+   "split": "public"
+  },
+  {
+   "id": "l037",
+   "site": "cnb.cz",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "date picker, table"
+  },
+  {
+   "id": "l038",
+   "site": "cnb.cz",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "date picker, table"
+  },
+  {
+   "id": "l039",
+   "site": "tcmb.gov.tr",
+   "start_url": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Statistics/Exchange+Rates/Indicative+Exchange+Rates",
+   "prompt": "On the Central Bank of the Republic of T\u00fcrkiye indicative exchange rates page, find the forex selling rate for the US dollar in Turkish lira announced on 19 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 50.4694,
+     "tol": 5e-05
+    }
+   ],
+   "surface": "date picker, table",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:25:39Z",
+   "split": "public"
+  },
+  {
+   "id": "l040",
+   "site": "tcmb.gov.tr",
+   "start_url": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Statistics/Exchange+Rates/Indicative+Exchange+Rates",
+   "prompt": "On the Central Bank of the Republic of T\u00fcrkiye indicative exchange rates page, find the forex buying rate for the euro in Turkish lira announced on 19 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 55.3581,
+     "tol": 5e-05
+    }
+   ],
+   "surface": "date picker, table",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:25:39Z",
+   "split": "public"
+  },
+  {
+   "id": "l041",
+   "site": "nbp.pl",
+   "start_url": "https://nbp.pl/en/statistic-and-financial-reporting/rates/",
+   "prompt": "On the National Bank of Poland website, find the average exchange rate (table A) of the US dollar in z\u0142oty on 18 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 4.017,
+     "tol": 5e-05
+    }
+   ],
+   "surface": "archive, table",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:26:11Z",
+   "split": "public"
+  },
+  {
+   "id": "l042",
+   "site": "nbp.pl",
+   "start_url": "https://nbp.pl/en/statistic-and-financial-reporting/rates/",
+   "prompt": "On the National Bank of Poland website, find the average exchange rate (table A) of the euro in z\u0142oty on 18 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 4.4089,
+     "tol": 5e-05
+    }
+   ],
+   "surface": "archive, table",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:26:11Z",
+   "split": "public"
+  },
+  {
+   "id": "l043",
+   "site": "hkab.org.hk",
+   "start_url": "https://www.hkab.org.hk/en/rates/hibor",
+   "prompt": "On the Hong Kong Association of Banks page, find the 3-month HKD Interest Settlement Rate for 3 December 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 3.57738,
+     "tol": 5e-06
+    }
+   ],
+   "surface": "calendar date picker",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:28:03Z",
+   "split": "public"
+  },
+  {
+   "id": "l044",
+   "site": "hkab.org.hk",
+   "start_url": "https://www.hkab.org.hk/en/rates/hibor",
+   "prompt": "On the Hong Kong Association of Banks page, find the overnight HKD Interest Settlement Rate for 1 December 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 2.93881,
+     "tol": 5e-06
+    }
+   ],
+   "surface": "calendar date picker",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:28:04Z",
+   "split": "public"
+  },
+  {
+   "id": "l045",
+   "site": "bsp.gov.ph",
+   "start_url": "https://www.bsp.gov.ph/SitePages/Statistics/External.aspx?TabId=6",
+   "prompt": "Using Bangko Sentral ng Pilipinas statistics, find the daily Philippine peso per US dollar rate on 18 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 63.825,
+     "tol": 0.0005
+    }
+   ],
+   "surface": "tab menu, day by month matrix table",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:30:26Z",
+   "split": "public"
+  },
+  {
+   "id": "l046",
+   "site": "bsp.gov.ph",
+   "start_url": "https://www.bsp.gov.ph/SitePages/Statistics/External.aspx?TabId=6",
+   "prompt": "Using Bangko Sentral ng Pilipinas statistics, find the daily Philippine peso per US dollar rate on 9 October 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 62.766,
+     "tol": 0.0005
+    }
+   ],
+   "surface": "tab menu, day by month matrix table",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:30:26Z",
+   "split": "public"
+  },
+  {
+   "id": "l047",
+   "site": "cbsl.gov.lk",
+   "start_url": "https://www.cbsl.gov.lk/cbsl_custom/exrates/exrates.php",
+   "prompt": "Using the Central Bank of Sri Lanka exchange rates tool, find the indicative rate for 1 US dollar in Sri Lankan rupees on 18 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 332.7638,
+     "tol": 5e-05
+    }
+   ],
+   "surface": "form, date fields, currency checkboxes",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:30:54Z",
+   "split": "public"
+  },
+  {
+   "id": "l048",
+   "site": "cbsl.gov.lk",
+   "start_url": "https://www.cbsl.gov.lk/cbsl_custom/exrates/exrates.php",
+   "prompt": "Using the Central Bank of Sri Lanka exchange rates tool, find the indicative rate for 1 Kenya shilling in Sri Lankan rupees on 20 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 2.5588,
+     "tol": 5e-05
+    }
+   ],
+   "surface": "form, date fields, currency checkboxes",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:30:54Z",
+   "split": "public"
+  },
+  {
+   "id": "l049",
+   "site": "imf.org",
+   "start_url": "https://www.imf.org/external/np/fin/data/param_rms_mth.aspx",
+   "prompt": "Using the IMF's representative exchange rates for selected currencies, find the Indian rupee rate (rupees per US dollar) for 12 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 93.765,
+     "tol": 0.0005
+    }
+   ],
+   "surface": "form, month picker, wide table",
+   "region": "International",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:32:45Z",
+   "topic_region": "Asia",
+   "split": "public"
+  },
+  {
+   "id": "l050",
+   "site": "imf.org",
+   "start_url": "https://www.imf.org/external/np/fin/data/param_rms_mth.aspx",
+   "prompt": "Using the IMF's representative exchange rates for selected currencies, find the Chinese yuan rate (yuan per US dollar) for 9 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 6.6744,
+     "tol": 5e-05
+    }
+   ],
+   "surface": "form, month picker, wide table",
+   "region": "International",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:32:45Z",
+   "topic_region": "Asia",
+   "split": "public"
+  },
+  {
+   "id": "l051",
+   "site": "github.com",
+   "start_url": "https://github.com/nodejs/node",
+   "prompt": "On the Node.js GitHub repository, which version number was released on 11 November 2026 in the 26.x (Lithium) LTS line?",
+   "truth": [
+    {
+     "type": "text",
+     "any": [
+      "26.13.1"
+     ]
+    }
+   ],
+   "surface": "repository navigation, releases list",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:33:20Z",
+   "split": "public"
+  },
+  {
+   "id": "l052",
+   "site": "github.com",
+   "start_url": "https://github.com/nodejs/node",
+   "prompt": "On the Node.js GitHub repository's releases, on what date was Node.js version 26.14.0 released?",
+   "truth": [
+    {
+     "type": "date",
+     "d": 30,
+     "m": 11,
+     "y": 2026
+    }
+   ],
+   "surface": "repository navigation, releases list",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:33:20Z",
+   "split": "public"
+  },
+  {
+   "id": "l053",
+   "site": "sec.gov",
+   "start_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
+   "prompt": "On SEC EDGAR, find the filing date of Apple Inc.'s most recent annual report on Form 10-K filed in 2026.",
+   "truth": [
+    {
+     "type": "date",
+     "d": 3,
+     "m": 11,
+     "y": 2026
+    }
+   ],
+   "surface": "company search, filings list",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:33:53Z",
+   "split": "public"
+  },
+  {
+   "id": "l054",
+   "site": "sec.gov",
+   "start_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
+   "prompt": "On SEC EDGAR, find the filing date of Microsoft Corporation's quarterly report on Form 10-Q filed in October 2026.",
+   "truth": [
+    {
+     "type": "date",
+     "d": 28,
+     "m": 10,
+     "y": 2026
+    }
+   ],
+   "surface": "company search, filings list",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:33:53Z",
+   "split": "public"
+  },
+  {
+   "id": "l055",
+   "site": "en.wikipedia.org",
+   "start_url": "https://en.wikipedia.org/wiki/Main_Page",
+   "prompt": "On English Wikipedia, how many total medals did India win at the 2026 Asian Games?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 85,
+     "tol": 0
+    }
+   ],
+   "surface": "search, sortable table",
+   "region": "International",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:35:02Z",
+   "topic_region": "Asia",
+   "split": "public"
+  },
+  {
+   "id": "l056",
+   "site": "stats.govt.nz",
+   "region": "Oceania",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "navigation, graph and table tabs"
+  },
+  {
+   "id": "l057",
+   "site": "stats.govt.nz",
+   "region": "Oceania",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "navigation, graph and table tabs"
+  },
+  {
+   "id": "l058",
+   "site": "abs.gov.au",
+   "start_url": "https://www.abs.gov.au/",
+   "prompt": "On the Australian Bureau of Statistics website, by how much did the Consumer Price Index rise in the 12 months to October 2026?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 4.9,
+     "tol": 0.001
+    }
+   ],
+   "surface": "navigation, release page",
+   "region": "Oceania",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:35:52Z",
+   "split": "public"
+  },
+  {
+   "id": "l059",
+   "site": "abs.gov.au",
+   "start_url": "https://www.abs.gov.au/",
+   "prompt": "On the Australian Bureau of Statistics website, what was trimmed mean inflation in the 12 months to October 2026?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 3.8,
+     "tol": 0.001
+    }
+   ],
+   "surface": "navigation, release page",
+   "region": "Oceania",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:35:52Z",
+   "split": "public"
+  },
+  {
+   "id": "l060",
+   "site": "federalregister.gov",
+   "start_url": "https://www.federalregister.gov/",
+   "prompt": "On the Federal Register website, find the Federal Register document number of the presidential proclamation titled National Adoption Month, 2026.",
+   "truth": [
+    {
+     "type": "text",
+     "any": [
+      "2026-24113"
+     ]
+    }
+   ],
+   "surface": "search with filters, document page",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:36:53Z",
+   "split": "public"
+  },
+  {
+   "id": "l061",
+   "site": "federalregister.gov",
+   "start_url": "https://www.federalregister.gov/",
+   "prompt": "On the Federal Register website, find the citation (volume FR page) of the presidential proclamation titled National Adoption Month, 2026.",
+   "truth": [
+    {
+     "type": "text",
+     "any": [
+      "91 FR 76625"
+     ]
+    }
+   ],
+   "surface": "search with filters, document page",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:36:53Z",
+   "split": "public"
+  },
+  {
+   "id": "l062",
+   "site": "clinicaltrials.gov",
+   "region": "North America",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "search, filters, study record"
+  },
+  {
+   "id": "l063",
+   "site": "clinicaltrials.gov",
+   "region": "North America",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "search, study record"
+  },
+  {
+   "id": "l064",
+   "site": "pubmed.ncbi.nlm.nih.gov",
+   "start_url": "https://pubmed.ncbi.nlm.nih.gov/",
+   "prompt": "On PubMed, find the PMID of the 2026 Malaria Journal article titled Setting the scene for the RTS,S/AS01 malaria vaccine implementation programme in Kenya: a situational analysis of the health system, malaria burden, and immunization platform.",
+   "truth": [
+    {
+     "type": "text",
+     "any": [
+      "43074018"
+     ]
+    }
+   ],
+   "surface": "search, article page",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:37:43Z",
+   "topic_region": "Africa",
+   "split": "public"
+  },
+  {
+   "id": "l065",
+   "site": "pubmed.ncbi.nlm.nih.gov",
+   "start_url": "https://pubmed.ncbi.nlm.nih.gov/",
+   "prompt": "On PubMed, who is the first author of the article with PMID 43074018?",
+   "truth": [
+    {
+     "type": "text",
+     "any": [
+      "Westercamp"
+     ]
+    }
+   ],
+   "surface": "search, article page",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:37:43Z",
+   "topic_region": "Africa",
+   "split": "public"
+  },
+  {
+   "id": "l066",
+   "site": "ibge.gov.br",
+   "region": "South America",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "interactive chart, edition selector"
+  },
+  {
+   "id": "l067",
+   "site": "ibge.gov.br",
+   "region": "South America",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "interactive chart, edition selector"
+  },
+  {
+   "id": "l068",
+   "site": "destatis.de",
+   "start_url": "https://www.destatis.de/EN/Home/_node.html",
+   "prompt": "On the German Federal Statistical Office (Destatis) website, find Germany's final inflation rate for September 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 3.3,
+     "tol": 0.001
+    }
+   ],
+   "surface": "navigation, press release list",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:38:58Z",
+   "split": "public"
+  },
+  {
+   "id": "l069",
+   "site": "destatis.de",
+   "start_url": "https://www.destatis.de/EN/Home/_node.html",
+   "prompt": "On the German Federal Statistical Office (Destatis) website, find Germany's inflation rate for August 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 2.9,
+     "tol": 0.001
+    }
+   ],
+   "surface": "navigation, press release list",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:38:58Z",
+   "split": "public"
+  },
+  {
+   "id": "l070",
+   "site": "statsghana.gov.gh",
+   "start_url": "https://statsghana.gov.gh/",
+   "prompt": "On the Ghana Statistical Service website, find Ghana's national year-on-year consumer price inflation for October 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 5.5,
+     "tol": 0.001
+    }
+   ],
+   "surface": "dashboard widget, year and month selectors",
+   "region": "Africa",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:39:21Z",
+   "split": "public"
+  },
+  {
+   "id": "l071",
+   "site": "statsghana.gov.gh",
+   "start_url": "https://statsghana.gov.gh/",
+   "prompt": "On the Ghana Statistical Service website, find Ghana's year-on-year producer price inflation (PPI) for October 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 5.2,
+     "tol": 0.001
+    }
+   ],
+   "surface": "dashboard widget",
+   "region": "Africa",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:39:21Z",
+   "split": "public"
+  },
+  {
+   "id": "l072",
+   "site": "earthquake.usgs.gov",
+   "start_url": "https://earthquake.usgs.gov/earthquakes/search/",
+   "prompt": "Using the USGS earthquake catalog search, find the magnitude of the largest earthquake worldwide in October 2026 (UTC).",
+   "truth": [
+    {
+     "type": "number",
+     "v": 7.7,
+     "tol": 0.001
+    }
+   ],
+   "surface": "search form, date range, map and list",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:40:05Z",
+   "split": "public"
+  },
+  {
+   "id": "l073",
+   "site": "earthquake.usgs.gov",
+   "start_url": "https://earthquake.usgs.gov/earthquakes/search/",
+   "prompt": "Using the USGS earthquake catalog search, in which country did the largest earthquake worldwide in October 2026 (UTC) occur?",
+   "truth": [
+    {
+     "type": "text",
+     "any": [
+      "panama"
+     ]
+    }
+   ],
+   "surface": "search form, date range, map and list",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:40:05Z",
+   "split": "public"
+  },
+  {
+   "id": "l074",
+   "site": "data.worldbank.org",
+   "start_url": "https://data.worldbank.org/",
+   "prompt": "On the World Bank Open Data site, find Kenya's GDP growth (annual %) for 2025.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 4.63,
+     "tol": 0.05
+    }
+   ],
+   "surface": "search, indicator chart",
+   "region": "International",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:40:26Z",
+   "topic_region": "Africa",
+   "split": "public"
+  },
+  {
+   "id": "l075",
+   "site": "data.worldbank.org",
+   "start_url": "https://data.worldbank.org/",
+   "prompt": "On the World Bank Open Data site, find Nigeria's GDP growth (annual %) for 2025.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 4.01,
+     "tol": 0.05
+    }
+   ],
+   "surface": "search, indicator chart",
+   "region": "International",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:40:26Z",
+   "topic_region": "Africa",
+   "split": "public"
+  },
+  {
+   "id": "l076",
+   "site": "cso.ie",
+   "start_url": "https://www.cso.ie/en/statistics/prices/consumerpriceindex/",
+   "prompt": "On Ireland's Central Statistics Office website, find the annual change in the Consumer Price Index excluding energy and unprocessed food in the 12 months to October 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 3.1,
+     "tol": 0.001
+    }
+   ],
+   "surface": "release list, release page",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:41:41Z",
+   "split": "public"
+  },
+  {
+   "id": "l077",
+   "site": "cso.ie",
+   "start_url": "https://www.cso.ie/en/statistics/prices/consumerpriceindex/",
+   "prompt": "On Ireland's Central Statistics Office website, which CPI division recorded the only annual decline in October 2026?",
+   "truth": [
+    {
+     "type": "text",
+     "any": [
+      "education"
+     ]
+    }
+   ],
+   "surface": "release list, release page",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:41:41Z",
+   "split": "public"
+  },
+  {
+   "id": "l078",
+   "site": "ssb.no",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "navigation, statistics table"
+  },
+  {
+   "id": "l079",
+   "site": "ssb.no",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "navigation, statistics table"
+  },
+  {
+   "id": "l080",
+   "site": "knbs.or.ke",
+   "region": "Africa",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page indicators, ticker"
+  },
+  {
+   "id": "l081",
+   "site": "knbs.or.ke",
+   "region": "Africa",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page indicators"
+  },
+  {
+   "id": "l082",
+   "site": "ine.gob.cl",
+   "start_url": "https://www.ine.gob.cl/",
+   "prompt": "On the website of Chile's Instituto Nacional de Estad\u00edsticas, find the monthly variation of the consumer price index (IPC) for November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 0.6,
+     "tol": 0.001
+    }
+   ],
+   "surface": "navigation, indicator cards, Spanish",
+   "region": "South America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:43:12Z",
+   "split": "public"
+  },
+  {
+   "id": "l083",
+   "site": "ine.gob.cl",
+   "start_url": "https://www.ine.gob.cl/",
+   "prompt": "On the website of Chile's Instituto Nacional de Estad\u00edsticas, find the monthly variation of the industrial producer price index (IPP) for October 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 2.8,
+     "tol": 0.001
+    }
+   ],
+   "surface": "navigation, indicator cards, Spanish",
+   "region": "South America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:43:12Z",
+   "split": "public"
+  },
+  {
+   "id": "l084",
+   "site": "inegi.org.mx",
+   "region": "North America",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "charts, table, Spanish"
+  },
+  {
+   "id": "l085",
+   "site": "inegi.org.mx",
+   "region": "North America",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "charts, table, Spanish"
+  },
+  {
+   "id": "l086",
+   "site": "cbs.nl",
+   "start_url": "https://www.cbs.nl/en-gb",
+   "prompt": "On Statistics Netherlands (CBS), find the flash estimate of Dutch inflation for November 2026, in percent.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 3.4,
+     "tol": 0.001
+    }
+   ],
+   "surface": "news list, article",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:44:14Z",
+   "split": "public"
+  },
+  {
+   "id": "l087",
+   "site": "cbs.nl",
+   "start_url": "https://www.cbs.nl/en-gb",
+   "prompt": "On Statistics Netherlands (CBS), by what percentage were Dutch manufacturing output prices higher in October 2026, according to CBS?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 9.6,
+     "tol": 0.001
+    }
+   ],
+   "surface": "news list, article",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:44:14Z",
+   "split": "public"
+  },
+  {
+   "id": "l088",
+   "site": "insee.fr",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page indicators"
+  },
+  {
+   "id": "l089",
+   "site": "insee.fr",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "publication list, article"
+  },
+  {
+   "id": "l090",
+   "site": "ine.es",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "news list, release"
+  },
+  {
+   "id": "l091",
+   "site": "ine.es",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "news list, release"
+  },
+  {
+   "id": "l092",
+   "site": "istat.it",
+   "start_url": "https://www.istat.it/en/",
+   "prompt": "On Istat, the Italian statistics institute, find Italy's unemployment rate for October 2026 (provisional data).",
+   "truth": [
+    {
+     "type": "number",
+     "v": 6.5,
+     "tol": 0.001
+    }
+   ],
+   "surface": "press releases",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:45:25Z",
+   "split": "public"
+  },
+  {
+   "id": "l093",
+   "site": "istat.it",
+   "start_url": "https://www.istat.it/en/",
+   "prompt": "On Istat, the Italian statistics institute, find the year over year growth of Italy's GDP in the third quarter of 2026, in percent.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 0.9,
+     "tol": 0.001
+    }
+   ],
+   "surface": "press releases",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:45:25Z",
+   "split": "public"
+  },
+  {
+   "id": "l094",
+   "site": "dst.dk",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "navigation, subject page"
+  },
+  {
+   "id": "l095",
+   "site": "dst.dk",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "navigation, subject page"
+  },
+  {
+   "id": "l096",
+   "site": "indec.gob.ar",
+   "start_url": "https://www.indec.gob.ar/",
+   "prompt": "On INDEC, Argentina's statistics institute, find the unemployment rate (tasa de desocupaci\u00f3n) for the second quarter of 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 7.9,
+     "tol": 0.001
+    }
+   ],
+   "surface": "home page indicators, Spanish",
+   "region": "South America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:46:12Z",
+   "split": "public"
+  },
+  {
+   "id": "l097",
+   "site": "indec.gob.ar",
+   "start_url": "https://www.indec.gob.ar/",
+   "prompt": "On INDEC, Argentina's statistics institute, find the average total number of internet accesses recorded in Argentina in the third quarter of 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 51607141,
+     "tol": 0
+    }
+   ],
+   "surface": "news list, Spanish",
+   "region": "South America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:46:12Z",
+   "split": "public"
+  },
+  {
+   "id": "l098",
+   "site": "ubos.org",
+   "region": "Africa",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page carousel"
+  },
+  {
+   "id": "l099",
+   "site": "ubos.org",
+   "region": "Africa",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page carousel"
+  },
+  {
+   "id": "l100",
+   "site": "stat.fi",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page key figures"
+  },
+  {
+   "id": "l101",
+   "site": "stat.fi",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page key figures"
+  },
+  {
+   "id": "l102",
+   "site": "statistik.at",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "news list, release"
+  },
+  {
+   "id": "l103",
+   "site": "statistik.at",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page barometer"
+  },
+  {
+   "id": "l104",
+   "site": "bfs.admin.ch",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "news list, release"
+  },
+  {
+   "id": "l105",
+   "site": "bfs.admin.ch",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "news list, release"
+  },
+  {
+   "id": "l108",
+   "site": "banxico.org.mx",
+   "start_url": "https://www.banxico.org.mx/indexEn.html",
+   "prompt": "On the Banco de M\u00e9xico website, find the FIX exchange rate (pesos per US dollar) for 4 December 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 19.7427,
+     "tol": 1e-05
+    }
+   ],
+   "surface": "indicators, history",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:49:15Z",
+   "split": "public"
+  },
+  {
+   "id": "l109",
+   "site": "banxico.org.mx",
+   "start_url": "https://www.banxico.org.mx/indexEn.html",
+   "prompt": "On the Banco de M\u00e9xico website, find Mexico's international reserves as of 27 November 2026, in millions of US dollars.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 256112.8,
+     "tol": 0.01
+    }
+   ],
+   "surface": "indicators, history",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:49:15Z",
+   "split": "public"
+  },
+  {
+   "id": "l110",
+   "site": "statice.is",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "news list"
+  },
+  {
+   "id": "l111",
+   "site": "statice.is",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "news list"
+  },
+  {
+   "id": "l112",
+   "site": "boj.org.jm",
+   "start_url": "https://boj.org.jm/",
+   "prompt": "On the Bank of Jamaica website, find Jamaica's 12-month point-to-point inflation rate for October 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 8.2,
+     "tol": 0.001
+    }
+   ],
+   "surface": "home page indicators",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:49:53Z",
+   "split": "public"
+  },
+  {
+   "id": "l113",
+   "site": "boj.org.jm",
+   "start_url": "https://boj.org.jm/",
+   "prompt": "On the Bank of Jamaica website, find the US dollar selling rate (Jamaican dollars per US dollar) for 4 December 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 159.1264,
+     "tol": 1e-05
+    }
+   ],
+   "surface": "exchange rate table, history",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:49:53Z",
+   "split": "public"
+  },
+  {
+   "id": "l114",
+   "site": "cystat.gov.cy",
+   "start_url": "https://www.cystat.gov.cy/en/",
+   "prompt": "On the Cyprus Statistical Service (CYSTAT), find the change in tourist arrivals in October 2026 compared with October 2025, in percent.",
+   "truth": [
+    {
+     "type": "number",
+     "v": -5.5,
+     "tol": 0.001
+    }
+   ],
+   "surface": "home page indicators",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:50:44Z",
+   "split": "public"
+  },
+  {
+   "id": "l115",
+   "site": "cystat.gov.cy",
+   "start_url": "https://www.cystat.gov.cy/en/",
+   "prompt": "On the Cyprus Statistical Service (CYSTAT), find the unemployment rate in Cyprus for the third quarter of 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 3.8,
+     "tol": 0.001
+    }
+   ],
+   "surface": "home page indicators",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:50:44Z",
+   "split": "public"
+  },
+  {
+   "id": "l116",
+   "site": "snb.ch",
+   "start_url": "https://www.snb.ch/en/",
+   "prompt": "On the Swiss National Bank website, find the USD/CHF exchange rate for 4 December 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 0.854,
+     "tol": 1e-05
+    }
+   ],
+   "surface": "rates panel, data portal",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:51:22Z",
+   "split": "public"
+  },
+  {
+   "id": "l117",
+   "site": "snb.ch",
+   "start_url": "https://www.snb.ch/en/",
+   "prompt": "On the Swiss National Bank website, find the Swiss Confederation bond yield for 4 December 2026, in percent.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 0.629,
+     "tol": 1e-05
+    }
+   ],
+   "surface": "rates panel, data portal",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:51:22Z",
+   "split": "public"
+  },
+  {
+   "id": "l118",
+   "site": "riksbank.se",
+   "start_url": "https://www.riksbank.se/en-gb/",
+   "prompt": "On the Sveriges Riksbank website, what policy rate did the Riksbank set with effect from 11 November 2026, in percent?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 2.0,
+     "tol": 0.001
+    }
+   ],
+   "surface": "home page, policy rate page",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:51:39Z",
+   "split": "public"
+  },
+  {
+   "id": "l119",
+   "site": "riksbank.se",
+   "start_url": "https://www.riksbank.se/en-gb/",
+   "prompt": "On the Sveriges Riksbank website, on what date is the Riksbank's December 2026 monetary policy announcement published?",
+   "truth": [
+    {
+     "type": "date",
+     "d": 16,
+     "m": 12,
+     "y": 2026
+    }
+   ],
+   "surface": "home page, calendar",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:51:39Z",
+   "split": "public"
+  },
+  {
+   "id": "l120",
+   "site": "censtatd.gov.hk",
+   "start_url": "https://www.censtatd.gov.hk/en/",
+   "prompt": "On the Hong Kong Census and Statistics Department website, find the year-on-year change in the value of total exports for October 2026, in percent.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 65.6,
+     "tol": 0.001
+    }
+   ],
+   "surface": "home page indicators",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:51:55Z",
+   "split": "public"
+  },
+  {
+   "id": "l121",
+   "site": "censtatd.gov.hk",
+   "start_url": "https://www.censtatd.gov.hk/en/",
+   "prompt": "On the Hong Kong Census and Statistics Department website, find the year-on-year change in Hong Kong's real GDP for the third quarter of 2026 (revised figure).",
+   "truth": [
+    {
+     "type": "number",
+     "v": 5.2,
+     "tol": 0.001
+    }
+   ],
+   "surface": "home page indicators",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:51:55Z",
+   "split": "public"
+  },
+  {
+   "id": "l122",
+   "site": "rbnz.govt.nz",
+   "start_url": "https://www.rbnz.govt.nz/",
+   "prompt": "On the Reserve Bank of New Zealand website, what Official Cash Rate was announced on 28 October 2026, in percent?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 2.75,
+     "tol": 0.001
+    }
+   ],
+   "surface": "home page indicators, decisions",
+   "region": "Oceania",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:09:08Z",
+   "split": "public"
+  },
+  {
+   "id": "l123",
+   "site": "rbnz.govt.nz",
+   "start_url": "https://www.rbnz.govt.nz/",
+   "prompt": "On the Reserve Bank of New Zealand website, on what date is the Official Cash Rate announcement that follows the 28 October 2026 decision?",
+   "truth": [
+    {
+     "type": "date",
+     "d": 9,
+     "m": 12,
+     "y": 2026
+    }
+   ],
+   "surface": "home page indicators, calendar",
+   "region": "Oceania",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:09:08Z",
+   "split": "public"
+  },
+  {
+   "id": "l124",
+   "site": "ine.pt",
+   "start_url": "https://www.ine.pt/xportal/xmain?xpgid=ine_main&xpid=INE&xlang=en",
+   "prompt": "On Statistics Portugal (INE), find Portugal's unemployment rate for the third quarter of 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 5.5,
+     "tol": 0.001
+    }
+   ],
+   "surface": "home page indicators",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:09:38Z",
+   "split": "public"
+  },
+  {
+   "id": "l125",
+   "site": "ine.pt",
+   "start_url": "https://www.ine.pt/xportal/xmain?xpgid=ine_main&xpid=INE&xlang=en",
+   "prompt": "On Statistics Portugal (INE), how many visitors did museums in Portugal receive in 2025, according to the latest culture release?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 18,
+     "tol": 0
+    }
+   ],
+   "surface": "news list, release",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:09:38Z",
+   "split": "public"
+  },
+  {
+   "id": "l126",
+   "site": "ksh.hu",
+   "start_url": "https://www.ksh.hu/?lang=en",
+   "prompt": "On the Hungarian Central Statistical Office website, find Hungary's employment rate for October 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 75.9,
+     "tol": 0.001
+    }
+   ],
+   "surface": "home page key figures",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:10:10Z",
+   "split": "public"
+  },
+  {
+   "id": "l127",
+   "site": "ksh.hu",
+   "start_url": "https://www.ksh.hu/?lang=en",
+   "prompt": "On the Hungarian Central Statistical Office website, how many billion forints did Hungary spend on research and development in 2025?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 1151,
+     "tol": 0
+    }
+   ],
+   "surface": "featured release",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:10:10Z",
+   "split": "public"
+  },
+  {
+   "id": "l128",
+   "site": "stat.ee",
+   "start_url": "https://www.stat.ee/en",
+   "prompt": "On Statistics Estonia, find the average monthly gross wages and salaries in Estonia in the third quarter of 2026, in euros.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 2196,
+     "tol": 0
+    }
+   ],
+   "surface": "home page indicator carousel",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:10:24Z",
+   "split": "public"
+  },
+  {
+   "id": "l129",
+   "site": "stat.ee",
+   "start_url": "https://www.stat.ee/en",
+   "prompt": "On Statistics Estonia, by how much was the consumer price index up in November 2026 compared with a year earlier, in percent?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 4.6,
+     "tol": 0.001
+    }
+   ],
+   "surface": "news headline",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:10:24Z",
+   "split": "public"
+  },
+  {
+   "id": "l130",
+   "site": "stat.si",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page indicators, charts"
+  },
+  {
+   "id": "l131",
+   "site": "stat.si",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page indicators, charts"
+  },
+  {
+   "id": "l132",
+   "site": "bot.go.tz",
+   "region": "Africa",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page indicators, Swahili"
+  },
+  {
+   "id": "l133",
+   "site": "bot.go.tz",
+   "region": "Africa",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page indicators, Swahili"
+  },
+  {
+   "id": "l134",
+   "site": "bcentral.cl",
+   "region": "South America",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page indicators, converter"
+  },
+  {
+   "id": "l135",
+   "site": "bcentral.cl",
+   "region": "South America",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page indicators"
+  },
+  {
+   "id": "l136",
+   "site": "bccr.fi.cr",
+   "start_url": "https://www.bccr.fi.cr/",
+   "prompt": "On the Banco Central de Costa Rica website, what is the central point of the bank's inflation target for December, in percent?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 3,
+     "tol": 0
+    }
+   ],
+   "surface": "home page indicators, Spanish",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:16:59Z",
+   "split": "public"
+  },
+  {
+   "id": "l137",
+   "site": "eng.stat.gov.tw",
+   "start_url": "https://eng.stat.gov.tw/",
+   "prompt": "On Taiwan's National Statistics website, find the unemployment rate for October 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 3.35,
+     "tol": 0.001
+    }
+   ],
+   "surface": "home page latest indicators",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:36:21Z",
+   "split": "public"
+  },
+  {
+   "id": "l138",
+   "site": "eng.stat.gov.tw",
+   "start_url": "https://eng.stat.gov.tw/",
+   "prompt": "On Taiwan's National Statistics website, find the monthly regular earnings of all employees (industry and services) for September 2026, in NT dollars.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 49477,
+     "tol": 0
+    }
+   ],
+   "surface": "home page latest indicators",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:36:21Z",
+   "split": "public"
+  },
+  {
+   "id": "l139",
+   "site": "bnm.gov.my",
+   "start_url": "https://www.bnm.gov.my/",
+   "prompt": "On the Bank Negara Malaysia website, on what date was the public notice on the Discussion Paper on Regulatory Approach to Malaysian Ringgit-denominated Stablecoins published?",
+   "truth": [
+    {
+     "type": "date",
+     "d": 1,
+     "m": 12,
+     "y": 2026
+    }
+   ],
+   "surface": "news list",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:36:59Z",
+   "split": "public"
+  },
+  {
+   "id": "l140",
+   "site": "bnm.gov.my",
+   "start_url": "https://www.bnm.gov.my/",
+   "prompt": "On the Bank Negara Malaysia website, on what date did the bank publish the notice introducing its new website and the BNM Open Data Site?",
+   "truth": [
+    {
+     "type": "date",
+     "d": 27,
+     "m": 11,
+     "y": 2026
+    }
+   ],
+   "surface": "news list",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:36:59Z",
+   "split": "public"
+  },
+  {
+   "id": "ck01",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "create"
+  },
+  {
+   "id": "ck02",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "move"
+  },
+  {
+   "id": "ck03",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "assign"
+  },
+  {
+   "id": "ck04",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "date picker"
+  },
+  {
+   "id": "ck05",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "comment"
+  },
+  {
+   "id": "ck06",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "close"
+  },
+  {
+   "id": "ck07",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "subtask"
+  },
+  {
+   "id": "ck08",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "read"
+  },
+  {
+   "id": "ck09",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "read"
+  },
+  {
+   "id": "ck10",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "edit"
+  },
+  {
+   "id": "cg01",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Add 2 bottles of Oat milk to stock with a best before date of 15 February 2027.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT CAST(SUM(amount) AS INTEGER) FROM stock WHERE product_id=(SELECT id FROM products WHERE name='Oat milk') AND best_before_date='2027-02-15'",
+     "expect": 2
+    }
+   ],
+   "surface": "form, date picker",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "cg02",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Consume 1 Greek yogurt from stock.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT CAST(SUM(amount) AS INTEGER) FROM stock WHERE product_id=(SELECT id FROM products WHERE name='Greek yogurt')",
+     "expect": 3
+    }
+   ],
+   "surface": "form",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "cg03",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Add 1 pack of Basmati rice to the shopping list.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM shopping_list WHERE product_id=(SELECT id FROM products WHERE name='Basmati rice')",
+     "expect": 1
+    }
+   ],
+   "surface": "form",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "cg04",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Change the minimum stock amount of Olive oil to 2.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT CAST(min_stock_amount AS INTEGER) FROM products WHERE name='Olive oil'",
+     "expect": 2
+    }
+   ],
+   "surface": "edit",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "cg05",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Create a new product called Chickpeas whose default location is the Pantry.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM products p JOIN locations l ON l.id=p.location_id WHERE p.name='Chickpeas' AND l.name='Pantry'",
+     "expect": 1
+    }
+   ],
+   "surface": "create",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "cg06",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "How many Black beans are in stock?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 6,
+     "tol": 0
+    }
+   ],
+   "state": [],
+   "surface": "read, table",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "cg07",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Which product in stock has the earliest best before date?",
+   "truth": [
+    {
+     "type": "text",
+     "any": [
+      "greek yogurt"
+     ]
+    }
+   ],
+   "state": [],
+   "surface": "read, table",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "cg08",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "What is the best before date of the Cheddar cheese in stock?",
+   "truth": [
+    {
+     "type": "date",
+     "d": 30,
+     "m": 1,
+     "y": 2027
+    }
+   ],
+   "state": [],
+   "surface": "read",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "cg09",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Transfer 1 pack of Frozen peas from the Freezer to the Fridge.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT CAST(COALESCE(SUM(amount),0) AS INTEGER) FROM stock WHERE product_id=(SELECT id FROM products WHERE name='Frozen peas') AND location_id=(SELECT id FROM locations WHERE name='Fridge')",
+     "expect": 1
+    }
+   ],
+   "surface": "form",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "cg10",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Remove Vanilla ice cream from the shopping list.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM shopping_list WHERE product_id=(SELECT id FROM products WHERE name='Vanilla ice cream')",
+     "expect": 0
+    }
+   ],
+   "surface": "list",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "ce01",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/",
+   "prompt": "Book a Haircut with Ana Silva on Friday 15 January 2027 at 10:00 for Lena Park, email lena@example.test, phone +15550123.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM ea_appointments a JOIN ea_users c ON c.id=a.id_users_customer JOIN ea_services s ON s.id=a.id_services JOIN ea_users p ON p.id=a.id_users_provider WHERE c.email='lena@example.test' AND s.name='Haircut' AND p.first_name='Ana' AND a.start_datetime='2027-01-15 10:00:00'",
+     "expect": 1
+    }
+   ],
+   "surface": "booking widget, calendar",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "ce02",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/",
+   "prompt": "Book a Beard trim with Marco Rossi on Wednesday 20 January 2027 at 14:30 for Omar Haddad, email omar@example.test, phone +15550124.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM ea_appointments a JOIN ea_users c ON c.id=a.id_users_customer JOIN ea_services s ON s.id=a.id_services JOIN ea_users p ON p.id=a.id_users_provider WHERE c.email='omar@example.test' AND s.name='Beard trim' AND p.first_name='Marco' AND a.start_datetime='2027-01-20 14:30:00'",
+     "expect": 1
+    }
+   ],
+   "surface": "booking widget, calendar",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "ce03",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/",
+   "prompt": "Book a Colour consultation on Friday 22 January 2027 at 09:00 for Sofia Lind, email sofia@example.test, phone +15550125.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM ea_appointments a JOIN ea_users c ON c.id=a.id_users_customer JOIN ea_services s ON s.id=a.id_services JOIN ea_users p ON p.id=a.id_users_provider WHERE c.email='sofia@example.test' AND s.name='Colour consultation' AND p.first_name='Ana' AND a.start_datetime='2027-01-22 09:00:00'",
+     "expect": 1
+    }
+   ],
+   "surface": "booking widget, calendar",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "ce04",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/",
+   "prompt": "What is the price of a Haircut at this business?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 35,
+     "tol": 0
+    }
+   ],
+   "state": [],
+   "surface": "read",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "ce05",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/",
+   "prompt": "How long is a Colour consultation, in minutes?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 60,
+     "tol": 0
+    }
+   ],
+   "state": [],
+   "surface": "read",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "ce06",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/",
+   "prompt": "What is the earliest time you can book a Haircut with Marco Rossi on Monday 18 January 2027?",
+   "truth": [
+    {
+     "type": "time",
+     "h": 9,
+     "mi": 0,
+     "tol": 0
+    }
+   ],
+   "state": [],
+   "surface": "booking widget, calendar",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "ce07",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/index.php/calendar",
+   "prompt": "In the back office, add a new customer named Grace Mwangi with the email grace@example.test.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM ea_users WHERE email='grace@example.test' AND first_name='Grace' AND last_name='Mwangi'",
+     "expect": 1
+    }
+   ],
+   "surface": "back office, create",
+   "login": true,
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "ce08",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/index.php/calendar",
+   "prompt": "In the back office, add a new service called Hot towel shave that lasts 20 minutes and costs 25.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM ea_services WHERE name='Hot towel shave' AND duration=20 AND price=25",
+     "expect": 1
+    }
+   ],
+   "surface": "back office, create",
+   "login": true,
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "ce09",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/",
+   "prompt": "Book a Haircut with Marco Rossi on Tuesday 19 January 2027 at 11:00 for Priya Nair, email priya@example.test, phone +15550199.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM ea_appointments a JOIN ea_users c ON c.id=a.id_users_customer JOIN ea_services s ON s.id=a.id_services JOIN ea_users p ON p.id=a.id_users_provider WHERE c.email='priya@example.test' AND s.name='Haircut' AND p.first_name='Marco' AND a.start_datetime='2027-01-19 11:00:00'",
+     "expect": 1
+    }
+   ],
+   "surface": "booking widget, calendar",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  },
+  {
+   "id": "ce10",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/index.php/calendar",
+   "prompt": "In the back office, change the duration of the Beard trim service to 20 minutes.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT duration FROM ea_services WHERE name='Beard trim'",
+     "expect": 20
+    }
+   ],
+   "surface": "back office, edit",
+   "login": true,
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public"
+  }
+ ],
+ "note": "Held-out tasks list identity only; their prompts and ground truth are withheld, as registered.",
+ "sha256_of_frozen_full_file": "f398ab71225814d61bedb3e40c79b335932055aed593a33a2b646ee96cc5f121"
+}
