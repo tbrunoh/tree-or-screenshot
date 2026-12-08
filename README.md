@@ -4,7 +4,9 @@
 
 Across 827 matched comparisons on 60 public sites and three sandbox apps, agents completed 90.9% of tasks with the full accessibility tree against 62.8% with screenshots. Screenshots cost less per run, but there was no clear cost advantage per completed task: the tree cost 0.91 times the screenshot per completed task (95% interval 0.59 to 1.38). The routing strategy tested here completed 91.4% and missed both of its preregistered cost targets. In sandbox probes, two of the three models followed an instruction hidden in the tree: Gemini 3.5 Flash Lite in 24 of 30 runs and GPT-6 Luna in 6 of 30; Claude Haiku 5.5 followed none, and no model followed it with a screenshot.
 
-Original research by [Tom Bruno](https://tbrunoh.github.io/), 7 December 2026. Read the report: [paper/Web-Agent-Tree-or-Screenshot.pdf](paper/Web-Agent-Tree-or-Screenshot.pdf) or the [web version](https://tbrunoh.github.io/tree-or-screenshot/). Preregistered on the Open Science Framework as *When Should an Agent Look? Perception Routing for the Web Without APIs*: [osf.io/wfqte](https://osf.io/wfqte), with the registration, its dated update and its dated correction in [registration/](registration/).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24964532.svg)](https://doi.org/10.5281/zenodo.24964532)
+
+Original research by [Tom Bruno](https://tbrunoh.github.io/), 7 December 2026. Archived at [doi.org/10.5281/zenodo.24964532](https://doi.org/10.5281/zenodo.24964532). Read the report: [paper/Web-Agent-Tree-or-Screenshot.pdf](paper/Web-Agent-Tree-or-Screenshot.pdf) or the [web version](https://tbrunoh.github.io/tree-or-screenshot/). Preregistered on the Open Science Framework as *When Should an Agent Look? Perception Routing for the Web Without APIs*: [osf.io/wfqte](https://osf.io/wfqte), with the registration, its dated update and its dated correction in [registration/](registration/).
 
 ## Findings
 
@@ -46,4 +48,4 @@ This is personal work, not tied to Google. The author is Product and Ecosystem L
 
 ## Licence and citation
 
-Code: Apache License 2.0 (`LICENSE`). Report, figures and data: CC BY 4.0 (`LICENSE-CONTENT.md`). Cite with `CITATION.cff`, or as: Tom Bruno (2026). What Should a Web Agent See: the Tree, a Screenshot, or Both? https://tbrunoh.github.io/tree-or-screenshot/
+Code: Apache License 2.0 (`LICENSE`). Report, figures and data: CC BY 4.0 (`LICENSE-CONTENT.md`). Cite with `CITATION.cff`, or as: Tom Bruno (2026). What Should a Web Agent See: the Tree, a Screenshot, or Both? Zenodo. https://doi.org/10.5281/zenodo.24964532
