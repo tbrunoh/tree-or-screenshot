@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: "What Should a Web Agent See: the Tree, a Screenshot, or Both?"
+type: dataset
+authors:
+  - family-names: Bruno
+    given-names: Tom
+    website: "https://tbrunoh.github.io/"
+date-released: "2026-12-07"
+identifiers:
+  - type: url
+    value: "https://osf.io/wfqte"
+    description: Registration on the Open Science Framework
+url: "https://tbrunoh.github.io/tree-or-screenshot/"
+abstract: "A preregistered study of 5,272 agent runs on 60 public sites and three sandbox apps, comparing four ways of showing a web page to small model agents: the full accessibility tree, the visible screen tree, a screenshot, and a routed view. On 827 matched comparisons the full tree completed 90.9% of tasks against 62.8% for screenshots, with no clear difference in cost per completed task (0.91 times, 95% interval 0.59 to 1.38). Routing matched the tree on completion and missed both registered cost targets. Instructions hidden in the tree were followed by Gemini 3.5 Flash Lite in 24 of 30 probe runs and by GPT-6 Luna in 6 of 30, and by no model with a screenshot. This archive holds the report, the registration, run records, analysis outputs and code. Registration: https://osf.io/wfqte"
+version: 1.0.0
+repository-code: "https://github.com/tbrunoh/tree-or-screenshot"
+license: CC-BY-4.0
+keywords:
+  - AI agents
+  - web agents
+  - computer use
+  - accessibility tree
+  - screenshots
+  - prompt injection
+  - preregistration
