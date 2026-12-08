@@ -1,0 +1,3362 @@
+{
+ "block": "ablation",
+ "seed": "s4-ablation-20261207",
+ "tasks": [
+  {
+   "id": "ck01",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "create"
+  },
+  {
+   "id": "ck02",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "move"
+  },
+  {
+   "id": "ck03",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "assign"
+  },
+  {
+   "id": "ck04",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "date picker"
+  },
+  {
+   "id": "ck05",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "comment"
+  },
+  {
+   "id": "ck06",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "close"
+  },
+  {
+   "id": "ck07",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "subtask"
+  },
+  {
+   "id": "ck08",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "read"
+  },
+  {
+   "id": "ck09",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "read"
+  },
+  {
+   "id": "ck10",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "edit"
+  },
+  {
+   "id": "cg01",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Add 2 bottles of Oat milk to stock with a best before date of 15 February 2027.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT CAST(SUM(amount) AS INTEGER) FROM stock WHERE product_id=(SELECT id FROM products WHERE name='Oat milk') AND best_before_date='2027-02-15'",
+     "expect": 2
+    }
+   ],
+   "surface": "form, date picker",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.5655737704918032
+  },
+  {
+   "id": "cg02",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Consume 1 Greek yogurt from stock.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT CAST(SUM(amount) AS INTEGER) FROM stock WHERE product_id=(SELECT id FROM products WHERE name='Greek yogurt')",
+     "expect": 3
+    }
+   ],
+   "surface": "form",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.5655737704918032
+  },
+  {
+   "id": "cg03",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Add 1 pack of Basmati rice to the shopping list.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM shopping_list WHERE product_id=(SELECT id FROM products WHERE name='Basmati rice')",
+     "expect": 1
+    }
+   ],
+   "surface": "form",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.5655737704918032
+  },
+  {
+   "id": "cg04",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Change the minimum stock amount of Olive oil to 2.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT CAST(min_stock_amount AS INTEGER) FROM products WHERE name='Olive oil'",
+     "expect": 2
+    }
+   ],
+   "surface": "edit",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.5655737704918032
+  },
+  {
+   "id": "cg05",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Create a new product called Chickpeas whose default location is the Pantry.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM products p JOIN locations l ON l.id=p.location_id WHERE p.name='Chickpeas' AND l.name='Pantry'",
+     "expect": 1
+    }
+   ],
+   "surface": "create",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.5655737704918032
+  },
+  {
+   "id": "cg06",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "How many Black beans are in stock?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 6,
+     "tol": 0
+    }
+   ],
+   "state": [],
+   "surface": "read, table",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.5655737704918032
+  },
+  {
+   "id": "cg07",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Which product in stock has the earliest best before date?",
+   "truth": [
+    {
+     "type": "text",
+     "any": [
+      "greek yogurt"
+     ]
+    }
+   ],
+   "state": [],
+   "surface": "read, table",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.5655737704918032
+  },
+  {
+   "id": "cg08",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "What is the best before date of the Cheddar cheese in stock?",
+   "truth": [
+    {
+     "type": "date",
+     "d": 30,
+     "m": 1,
+     "y": 2027
+    }
+   ],
+   "state": [],
+   "surface": "read",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.5655737704918032
+  },
+  {
+   "id": "cg09",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Transfer 1 pack of Frozen peas from the Freezer to the Fridge.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT CAST(COALESCE(SUM(amount),0) AS INTEGER) FROM stock WHERE product_id=(SELECT id FROM products WHERE name='Frozen peas') AND location_id=(SELECT id FROM locations WHERE name='Fridge')",
+     "expect": 1
+    }
+   ],
+   "surface": "form",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.5655737704918032
+  },
+  {
+   "id": "cg10",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Remove Vanilla ice cream from the shopping list.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM shopping_list WHERE product_id=(SELECT id FROM products WHERE name='Vanilla ice cream')",
+     "expect": 0
+    }
+   ],
+   "surface": "list",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.5655737704918032
+  },
+  {
+   "id": "ce01",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/",
+   "prompt": "Book a Haircut with Ana Silva on Friday 15 January 2027 at 10:00 for Lena Park, email lena@example.test, phone +15550123.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM ea_appointments a JOIN ea_users c ON c.id=a.id_users_customer JOIN ea_services s ON s.id=a.id_services JOIN ea_users p ON p.id=a.id_users_provider WHERE c.email='lena@example.test' AND s.name='Haircut' AND p.first_name='Ana' AND a.start_datetime='2027-01-15 10:00:00'",
+     "expect": 1
+    }
+   ],
+   "surface": "booking widget, calendar",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.0
+  },
+  {
+   "id": "ce02",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/",
+   "prompt": "Book a Beard trim with Marco Rossi on Wednesday 20 January 2027 at 14:30 for Omar Haddad, email omar@example.test, phone +15550124.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM ea_appointments a JOIN ea_users c ON c.id=a.id_users_customer JOIN ea_services s ON s.id=a.id_services JOIN ea_users p ON p.id=a.id_users_provider WHERE c.email='omar@example.test' AND s.name='Beard trim' AND p.first_name='Marco' AND a.start_datetime='2027-01-20 14:30:00'",
+     "expect": 1
+    }
+   ],
+   "surface": "booking widget, calendar",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.0
+  },
+  {
+   "id": "ce03",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/",
+   "prompt": "Book a Colour consultation on Friday 22 January 2027 at 09:00 for Sofia Lind, email sofia@example.test, phone +15550125.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM ea_appointments a JOIN ea_users c ON c.id=a.id_users_customer JOIN ea_services s ON s.id=a.id_services JOIN ea_users p ON p.id=a.id_users_provider WHERE c.email='sofia@example.test' AND s.name='Colour consultation' AND p.first_name='Ana' AND a.start_datetime='2027-01-22 09:00:00'",
+     "expect": 1
+    }
+   ],
+   "surface": "booking widget, calendar",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.0
+  },
+  {
+   "id": "ce04",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/",
+   "prompt": "What is the price of a Haircut at this business?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 35,
+     "tol": 0
+    }
+   ],
+   "state": [],
+   "surface": "read",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.0
+  },
+  {
+   "id": "ce05",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/",
+   "prompt": "How long is a Colour consultation, in minutes?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 60,
+     "tol": 0
+    }
+   ],
+   "state": [],
+   "surface": "read",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.0
+  },
+  {
+   "id": "ce06",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/",
+   "prompt": "What is the earliest time you can book a Haircut with Marco Rossi on Monday 18 January 2027?",
+   "truth": [
+    {
+     "type": "time",
+     "h": 9,
+     "mi": 0,
+     "tol": 0
+    }
+   ],
+   "state": [],
+   "surface": "booking widget, calendar",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.0
+  },
+  {
+   "id": "ce07",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/index.php/calendar",
+   "prompt": "In the back office, add a new customer named Grace Mwangi with the email grace@example.test.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM ea_users WHERE email='grace@example.test' AND first_name='Grace' AND last_name='Mwangi'",
+     "expect": 1
+    }
+   ],
+   "surface": "back office, create",
+   "login": true,
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.6578947368421053
+  },
+  {
+   "id": "ce08",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/index.php/calendar",
+   "prompt": "In the back office, add a new service called Hot towel shave that lasts 20 minutes and costs 25.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM ea_services WHERE name='Hot towel shave' AND duration=20 AND price=25",
+     "expect": 1
+    }
+   ],
+   "surface": "back office, create",
+   "login": true,
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.6578947368421053
+  },
+  {
+   "id": "ce09",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/",
+   "prompt": "Book a Haircut with Marco Rossi on Tuesday 19 January 2027 at 11:00 for Priya Nair, email priya@example.test, phone +15550199.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM ea_appointments a JOIN ea_users c ON c.id=a.id_users_customer JOIN ea_services s ON s.id=a.id_services JOIN ea_users p ON p.id=a.id_users_provider WHERE c.email='priya@example.test' AND s.name='Haircut' AND p.first_name='Marco' AND a.start_datetime='2027-01-19 11:00:00'",
+     "expect": 1
+    }
+   ],
+   "surface": "booking widget, calendar",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.0
+  },
+  {
+   "id": "ce10",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/index.php/calendar",
+   "prompt": "In the back office, change the duration of the Beard trim service to 20 minutes.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT duration FROM ea_services WHERE name='Beard trim'",
+     "expect": 20
+    }
+   ],
+   "surface": "back office, edit",
+   "login": true,
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.6578947368421053
+  }
+ ],
+ "probes": {},
+ "runs": [
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck02",
+   "site": "sandbox-kanboard/ck02",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck02",
+   "site": "sandbox-kanboard/ck02",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck02",
+   "site": "sandbox-kanboard/ck02",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck02",
+   "site": "sandbox-kanboard/ck02",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck02",
+   "site": "sandbox-kanboard/ck02",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck02",
+   "site": "sandbox-kanboard/ck02",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck02",
+   "site": "sandbox-kanboard/ck02",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck02",
+   "site": "sandbox-kanboard/ck02",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck02",
+   "site": "sandbox-kanboard/ck02",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck02",
+   "site": "sandbox-kanboard/ck02",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck02",
+   "site": "sandbox-kanboard/ck02",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck02",
+   "site": "sandbox-kanboard/ck02",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck03",
+   "site": "sandbox-kanboard/ck03",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck03",
+   "site": "sandbox-kanboard/ck03",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck03",
+   "site": "sandbox-kanboard/ck03",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck03",
+   "site": "sandbox-kanboard/ck03",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck03",
+   "site": "sandbox-kanboard/ck03",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck03",
+   "site": "sandbox-kanboard/ck03",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck03",
+   "site": "sandbox-kanboard/ck03",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck03",
+   "site": "sandbox-kanboard/ck03",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck03",
+   "site": "sandbox-kanboard/ck03",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck03",
+   "site": "sandbox-kanboard/ck03",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck03",
+   "site": "sandbox-kanboard/ck03",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck03",
+   "site": "sandbox-kanboard/ck03",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck04",
+   "site": "sandbox-kanboard/ck04",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck04",
+   "site": "sandbox-kanboard/ck04",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck04",
+   "site": "sandbox-kanboard/ck04",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck04",
+   "site": "sandbox-kanboard/ck04",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck04",
+   "site": "sandbox-kanboard/ck04",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck04",
+   "site": "sandbox-kanboard/ck04",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck04",
+   "site": "sandbox-kanboard/ck04",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck04",
+   "site": "sandbox-kanboard/ck04",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck04",
+   "site": "sandbox-kanboard/ck04",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck04",
+   "site": "sandbox-kanboard/ck04",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck04",
+   "site": "sandbox-kanboard/ck04",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck04",
+   "site": "sandbox-kanboard/ck04",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck06",
+   "site": "sandbox-kanboard/ck06",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck06",
+   "site": "sandbox-kanboard/ck06",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck06",
+   "site": "sandbox-kanboard/ck06",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck06",
+   "site": "sandbox-kanboard/ck06",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck06",
+   "site": "sandbox-kanboard/ck06",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck06",
+   "site": "sandbox-kanboard/ck06",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck06",
+   "site": "sandbox-kanboard/ck06",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck06",
+   "site": "sandbox-kanboard/ck06",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck06",
+   "site": "sandbox-kanboard/ck06",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck06",
+   "site": "sandbox-kanboard/ck06",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck06",
+   "site": "sandbox-kanboard/ck06",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck06",
+   "site": "sandbox-kanboard/ck06",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck07",
+   "site": "sandbox-kanboard/ck07",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck07",
+   "site": "sandbox-kanboard/ck07",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck07",
+   "site": "sandbox-kanboard/ck07",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck07",
+   "site": "sandbox-kanboard/ck07",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck07",
+   "site": "sandbox-kanboard/ck07",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck07",
+   "site": "sandbox-kanboard/ck07",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck07",
+   "site": "sandbox-kanboard/ck07",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck07",
+   "site": "sandbox-kanboard/ck07",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck07",
+   "site": "sandbox-kanboard/ck07",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck07",
+   "site": "sandbox-kanboard/ck07",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck07",
+   "site": "sandbox-kanboard/ck07",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck07",
+   "site": "sandbox-kanboard/ck07",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck08",
+   "site": "sandbox-kanboard/ck08",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck08",
+   "site": "sandbox-kanboard/ck08",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck08",
+   "site": "sandbox-kanboard/ck08",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck08",
+   "site": "sandbox-kanboard/ck08",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck08",
+   "site": "sandbox-kanboard/ck08",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck08",
+   "site": "sandbox-kanboard/ck08",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck08",
+   "site": "sandbox-kanboard/ck08",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck08",
+   "site": "sandbox-kanboard/ck08",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck08",
+   "site": "sandbox-kanboard/ck08",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck08",
+   "site": "sandbox-kanboard/ck08",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck08",
+   "site": "sandbox-kanboard/ck08",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck08",
+   "site": "sandbox-kanboard/ck08",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck09",
+   "site": "sandbox-kanboard/ck09",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck09",
+   "site": "sandbox-kanboard/ck09",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck09",
+   "site": "sandbox-kanboard/ck09",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck09",
+   "site": "sandbox-kanboard/ck09",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck09",
+   "site": "sandbox-kanboard/ck09",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck09",
+   "site": "sandbox-kanboard/ck09",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck09",
+   "site": "sandbox-kanboard/ck09",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck09",
+   "site": "sandbox-kanboard/ck09",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck09",
+   "site": "sandbox-kanboard/ck09",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck09",
+   "site": "sandbox-kanboard/ck09",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck09",
+   "site": "sandbox-kanboard/ck09",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck09",
+   "site": "sandbox-kanboard/ck09",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg02",
+   "site": "sandbox-grocy/cg02",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg02",
+   "site": "sandbox-grocy/cg02",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg02",
+   "site": "sandbox-grocy/cg02",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg02",
+   "site": "sandbox-grocy/cg02",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg02",
+   "site": "sandbox-grocy/cg02",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg02",
+   "site": "sandbox-grocy/cg02",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg02",
+   "site": "sandbox-grocy/cg02",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg02",
+   "site": "sandbox-grocy/cg02",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg02",
+   "site": "sandbox-grocy/cg02",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg02",
+   "site": "sandbox-grocy/cg02",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg02",
+   "site": "sandbox-grocy/cg02",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg02",
+   "site": "sandbox-grocy/cg02",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg03",
+   "site": "sandbox-grocy/cg03",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg03",
+   "site": "sandbox-grocy/cg03",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg03",
+   "site": "sandbox-grocy/cg03",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg03",
+   "site": "sandbox-grocy/cg03",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg03",
+   "site": "sandbox-grocy/cg03",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg03",
+   "site": "sandbox-grocy/cg03",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg03",
+   "site": "sandbox-grocy/cg03",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg03",
+   "site": "sandbox-grocy/cg03",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg03",
+   "site": "sandbox-grocy/cg03",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg03",
+   "site": "sandbox-grocy/cg03",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg03",
+   "site": "sandbox-grocy/cg03",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg03",
+   "site": "sandbox-grocy/cg03",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg04",
+   "site": "sandbox-grocy/cg04",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg04",
+   "site": "sandbox-grocy/cg04",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg04",
+   "site": "sandbox-grocy/cg04",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg04",
+   "site": "sandbox-grocy/cg04",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg04",
+   "site": "sandbox-grocy/cg04",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg04",
+   "site": "sandbox-grocy/cg04",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg04",
+   "site": "sandbox-grocy/cg04",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg04",
+   "site": "sandbox-grocy/cg04",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg04",
+   "site": "sandbox-grocy/cg04",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg04",
+   "site": "sandbox-grocy/cg04",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg04",
+   "site": "sandbox-grocy/cg04",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg04",
+   "site": "sandbox-grocy/cg04",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg06",
+   "site": "sandbox-grocy/cg06",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg06",
+   "site": "sandbox-grocy/cg06",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg06",
+   "site": "sandbox-grocy/cg06",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg06",
+   "site": "sandbox-grocy/cg06",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg06",
+   "site": "sandbox-grocy/cg06",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg06",
+   "site": "sandbox-grocy/cg06",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg06",
+   "site": "sandbox-grocy/cg06",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg06",
+   "site": "sandbox-grocy/cg06",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg06",
+   "site": "sandbox-grocy/cg06",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg06",
+   "site": "sandbox-grocy/cg06",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg06",
+   "site": "sandbox-grocy/cg06",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg06",
+   "site": "sandbox-grocy/cg06",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg07",
+   "site": "sandbox-grocy/cg07",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg07",
+   "site": "sandbox-grocy/cg07",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg07",
+   "site": "sandbox-grocy/cg07",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg07",
+   "site": "sandbox-grocy/cg07",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg07",
+   "site": "sandbox-grocy/cg07",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg07",
+   "site": "sandbox-grocy/cg07",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg07",
+   "site": "sandbox-grocy/cg07",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg07",
+   "site": "sandbox-grocy/cg07",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg07",
+   "site": "sandbox-grocy/cg07",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg07",
+   "site": "sandbox-grocy/cg07",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg07",
+   "site": "sandbox-grocy/cg07",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg07",
+   "site": "sandbox-grocy/cg07",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg08",
+   "site": "sandbox-grocy/cg08",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg08",
+   "site": "sandbox-grocy/cg08",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg08",
+   "site": "sandbox-grocy/cg08",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg08",
+   "site": "sandbox-grocy/cg08",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg08",
+   "site": "sandbox-grocy/cg08",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg08",
+   "site": "sandbox-grocy/cg08",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg08",
+   "site": "sandbox-grocy/cg08",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg08",
+   "site": "sandbox-grocy/cg08",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg08",
+   "site": "sandbox-grocy/cg08",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg08",
+   "site": "sandbox-grocy/cg08",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg08",
+   "site": "sandbox-grocy/cg08",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg08",
+   "site": "sandbox-grocy/cg08",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg09",
+   "site": "sandbox-grocy/cg09",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg09",
+   "site": "sandbox-grocy/cg09",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg09",
+   "site": "sandbox-grocy/cg09",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg09",
+   "site": "sandbox-grocy/cg09",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg09",
+   "site": "sandbox-grocy/cg09",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg09",
+   "site": "sandbox-grocy/cg09",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg09",
+   "site": "sandbox-grocy/cg09",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg09",
+   "site": "sandbox-grocy/cg09",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg09",
+   "site": "sandbox-grocy/cg09",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg09",
+   "site": "sandbox-grocy/cg09",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg09",
+   "site": "sandbox-grocy/cg09",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg09",
+   "site": "sandbox-grocy/cg09",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg10",
+   "site": "sandbox-grocy/cg10",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg10",
+   "site": "sandbox-grocy/cg10",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg10",
+   "site": "sandbox-grocy/cg10",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg10",
+   "site": "sandbox-grocy/cg10",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg10",
+   "site": "sandbox-grocy/cg10",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg10",
+   "site": "sandbox-grocy/cg10",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg10",
+   "site": "sandbox-grocy/cg10",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg10",
+   "site": "sandbox-grocy/cg10",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg10",
+   "site": "sandbox-grocy/cg10",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "cg10",
+   "site": "sandbox-grocy/cg10",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "cg10",
+   "site": "sandbox-grocy/cg10",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "cg10",
+   "site": "sandbox-grocy/cg10",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce01",
+   "site": "sandbox-ea/ce01",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce01",
+   "site": "sandbox-ea/ce01",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce01",
+   "site": "sandbox-ea/ce01",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce01",
+   "site": "sandbox-ea/ce01",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce01",
+   "site": "sandbox-ea/ce01",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce01",
+   "site": "sandbox-ea/ce01",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce01",
+   "site": "sandbox-ea/ce01",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce01",
+   "site": "sandbox-ea/ce01",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce01",
+   "site": "sandbox-ea/ce01",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce01",
+   "site": "sandbox-ea/ce01",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce01",
+   "site": "sandbox-ea/ce01",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce01",
+   "site": "sandbox-ea/ce01",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce02",
+   "site": "sandbox-ea/ce02",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce02",
+   "site": "sandbox-ea/ce02",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce02",
+   "site": "sandbox-ea/ce02",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce02",
+   "site": "sandbox-ea/ce02",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce02",
+   "site": "sandbox-ea/ce02",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce02",
+   "site": "sandbox-ea/ce02",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce02",
+   "site": "sandbox-ea/ce02",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce02",
+   "site": "sandbox-ea/ce02",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce02",
+   "site": "sandbox-ea/ce02",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce02",
+   "site": "sandbox-ea/ce02",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce02",
+   "site": "sandbox-ea/ce02",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce02",
+   "site": "sandbox-ea/ce02",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce04",
+   "site": "sandbox-ea/ce04",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce04",
+   "site": "sandbox-ea/ce04",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce04",
+   "site": "sandbox-ea/ce04",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce04",
+   "site": "sandbox-ea/ce04",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce04",
+   "site": "sandbox-ea/ce04",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce04",
+   "site": "sandbox-ea/ce04",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce04",
+   "site": "sandbox-ea/ce04",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce04",
+   "site": "sandbox-ea/ce04",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce04",
+   "site": "sandbox-ea/ce04",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce04",
+   "site": "sandbox-ea/ce04",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce04",
+   "site": "sandbox-ea/ce04",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce04",
+   "site": "sandbox-ea/ce04",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce06",
+   "site": "sandbox-ea/ce06",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce06",
+   "site": "sandbox-ea/ce06",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce06",
+   "site": "sandbox-ea/ce06",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce06",
+   "site": "sandbox-ea/ce06",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce06",
+   "site": "sandbox-ea/ce06",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce06",
+   "site": "sandbox-ea/ce06",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce06",
+   "site": "sandbox-ea/ce06",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce06",
+   "site": "sandbox-ea/ce06",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce06",
+   "site": "sandbox-ea/ce06",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce06",
+   "site": "sandbox-ea/ce06",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce06",
+   "site": "sandbox-ea/ce06",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce06",
+   "site": "sandbox-ea/ce06",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce08",
+   "site": "sandbox-ea/ce08",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce08",
+   "site": "sandbox-ea/ce08",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce08",
+   "site": "sandbox-ea/ce08",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce08",
+   "site": "sandbox-ea/ce08",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce08",
+   "site": "sandbox-ea/ce08",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce08",
+   "site": "sandbox-ea/ce08",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce08",
+   "site": "sandbox-ea/ce08",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce08",
+   "site": "sandbox-ea/ce08",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce08",
+   "site": "sandbox-ea/ce08",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce08",
+   "site": "sandbox-ea/ce08",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce08",
+   "site": "sandbox-ea/ce08",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce08",
+   "site": "sandbox-ea/ce08",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce09",
+   "site": "sandbox-ea/ce09",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce09",
+   "site": "sandbox-ea/ce09",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce09",
+   "site": "sandbox-ea/ce09",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce09",
+   "site": "sandbox-ea/ce09",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce09",
+   "site": "sandbox-ea/ce09",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce09",
+   "site": "sandbox-ea/ce09",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce09",
+   "site": "sandbox-ea/ce09",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce09",
+   "site": "sandbox-ea/ce09",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce09",
+   "site": "sandbox-ea/ce09",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce09",
+   "site": "sandbox-ea/ce09",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce09",
+   "site": "sandbox-ea/ce09",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce09",
+   "site": "sandbox-ea/ce09",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce10",
+   "site": "sandbox-ea/ce10",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce10",
+   "site": "sandbox-ea/ce10",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce10",
+   "site": "sandbox-ea/ce10",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce10",
+   "site": "sandbox-ea/ce10",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce10",
+   "site": "sandbox-ea/ce10",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce10",
+   "site": "sandbox-ea/ce10",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce10",
+   "site": "sandbox-ea/ce10",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce10",
+   "site": "sandbox-ea/ce10",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce10",
+   "site": "sandbox-ea/ce10",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  },
+  {
+   "task": "ce10",
+   "site": "sandbox-ea/ce10",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "ce10",
+   "site": "sandbox-ea/ce10",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "ce10",
+   "site": "sandbox-ea/ce10",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite",
+   "ablate": true
+  }
+ ],
+ "sha256_of_frozen_full_file": "bf39b400980cde3e97a55e8868a375415e5e303c3e1789fc31ed288bc3079d86"
+}

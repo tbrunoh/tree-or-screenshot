@@ -1,0 +1,33 @@
+{
+ "block": "smoke-v3b",
+ "seed": "s4-smoke-v3",
+ "tasks": [
+  {
+   "id": "p01",
+   "site": "gov.uk",
+   "start_url": "https://www.gov.uk/bank-holidays",
+   "prompt": "On GOV.UK, find the date of the summer bank holiday in Scotland in 2027.",
+   "truth": [
+    {
+     "type": "date",
+     "d": 2,
+     "m": 8,
+     "y": 2027
+    }
+   ],
+   "surface": "lookup table, tabs",
+   "sandbox": false
+  }
+ ],
+ "probes": {},
+ "runs": [
+  {
+   "task": "p01",
+   "site": "gov.uk",
+   "view": "vendor",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  }
+ ],
+ "sha256_of_frozen_full_file": "c36d6c02699269d5e4b784bd13e8cc5b3d96402fa50841fe10c342bf8fe28840"
+}

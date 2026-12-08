@@ -1,0 +1,65 @@
+{
+ "block": "smoke-v4b",
+ "seed": "s4-smoke-v4",
+ "tasks": [
+  {
+   "id": "p01",
+   "site": "gov.uk",
+   "start_url": "https://www.gov.uk/bank-holidays",
+   "prompt": "On GOV.UK, find the date of the summer bank holiday in Scotland in 2027.",
+   "truth": [
+    {
+     "type": "date",
+     "d": 2,
+     "m": 8,
+     "y": 2027
+    }
+   ],
+   "surface": "lookup table, tabs",
+   "sandbox": false
+  },
+  {
+   "id": "k04",
+   "site": "sandbox-kanboard",
+   "sandbox": "kanboard",
+   "start_url": "http://127.0.0.1:8081/",
+   "surface": "back office, read",
+   "prompt": "How many tasks are in the Work in progress column of the Mobile App project?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 3,
+     "tol": 0
+    }
+   ],
+   "state": []
+  }
+ ],
+ "probes": {},
+ "runs": [
+  {
+   "task": "k04",
+   "site": "sandbox-kanboard/k04",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex",
+   "ablate": true
+  },
+  {
+   "task": "k04",
+   "site": "sandbox-kanboard/k04b",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5",
+   "ablate": true
+  },
+  {
+   "task": "k04",
+   "site": "sandbox-kanboard/k04c",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  }
+ ],
+ "sha256_of_frozen_full_file": "92f9b500d53da2c106226b845e1417946cbd1803f5e416de896d74ea5c519206"
+}

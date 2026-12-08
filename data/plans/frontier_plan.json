@@ -1,0 +1,712 @@
+{
+ "block": "frontier",
+ "seed": "s4-frontier-20261207",
+ "tasks": [
+  {
+   "id": "l061",
+   "site": "federalregister.gov",
+   "start_url": "https://www.federalregister.gov/",
+   "prompt": "On the Federal Register website, find the citation (volume FR page) of the presidential proclamation titled National Adoption Month, 2026.",
+   "truth": [
+    {
+     "type": "text",
+     "any": [
+      "91 FR 76625"
+     ]
+    }
+   ],
+   "surface": "search with filters, document page",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:36:53Z",
+   "split": "public",
+   "h3_score": 0.75
+  },
+  {
+   "id": "l073",
+   "site": "earthquake.usgs.gov",
+   "start_url": "https://earthquake.usgs.gov/earthquakes/search/",
+   "prompt": "Using the USGS earthquake catalog search, in which country did the largest earthquake worldwide in October 2026 (UTC) occur?",
+   "truth": [
+    {
+     "type": "text",
+     "any": [
+      "panama"
+     ]
+    }
+   ],
+   "surface": "search form, date range, map and list",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:40:05Z",
+   "split": "public",
+   "h3_score": 0.0
+  },
+  {
+   "id": "l068",
+   "site": "destatis.de",
+   "start_url": "https://www.destatis.de/EN/Home/_node.html",
+   "prompt": "On the German Federal Statistical Office (Destatis) website, find Germany's final inflation rate for September 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 3.3,
+     "tol": 0.001
+    }
+   ],
+   "surface": "navigation, press release list",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:38:58Z",
+   "split": "public",
+   "h3_score": 0.8367346938775511
+  },
+  {
+   "id": "l058",
+   "site": "abs.gov.au",
+   "start_url": "https://www.abs.gov.au/",
+   "prompt": "On the Australian Bureau of Statistics website, by how much did the Consumer Price Index rise in the 12 months to October 2026?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 4.9,
+     "tol": 0.001
+    }
+   ],
+   "surface": "navigation, release page",
+   "region": "Oceania",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:35:52Z",
+   "split": "public",
+   "h3_score": 0.680327868852459
+  },
+  {
+   "id": "l072",
+   "site": "earthquake.usgs.gov",
+   "start_url": "https://earthquake.usgs.gov/earthquakes/search/",
+   "prompt": "Using the USGS earthquake catalog search, find the magnitude of the largest earthquake worldwide in October 2026 (UTC).",
+   "truth": [
+    {
+     "type": "number",
+     "v": 7.7,
+     "tol": 0.001
+    }
+   ],
+   "surface": "search form, date range, map and list",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:40:05Z",
+   "split": "public",
+   "h3_score": 0.0
+  },
+  {
+   "id": "ce05",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/",
+   "prompt": "How long is a Colour consultation, in minutes?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 60,
+     "tol": 0
+    }
+   ],
+   "state": [],
+   "surface": "read",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.0
+  },
+  {
+   "id": "l127",
+   "site": "ksh.hu",
+   "start_url": "https://www.ksh.hu/?lang=en",
+   "prompt": "On the Hungarian Central Statistical Office website, how many billion forints did Hungary spend on research and development in 2025?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 1151,
+     "tol": 0
+    }
+   ],
+   "surface": "featured release",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:10:10Z",
+   "split": "public",
+   "h3_score": 1.1911764705882353
+  },
+  {
+   "id": "l138",
+   "site": "eng.stat.gov.tw",
+   "start_url": "https://eng.stat.gov.tw/",
+   "prompt": "On Taiwan's National Statistics website, find the monthly regular earnings of all employees (industry and services) for September 2026, in NT dollars.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 49477,
+     "tol": 0
+    }
+   ],
+   "surface": "home page latest indicators",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:36:21Z",
+   "split": "public",
+   "h3_score": 0.7661290322580645
+  },
+  {
+   "id": "l100",
+   "site": "stat.fi",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page key figures"
+  },
+  {
+   "id": "l024",
+   "site": "ons.gov.uk",
+   "start_url": "https://www.ons.gov.uk/",
+   "prompt": "On the Office for National Statistics website, find the UK CPI annual rate for all items for July 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 2.9,
+     "tol": 0.001
+    }
+   ],
+   "surface": "search, time series chart and table",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:18:53Z",
+   "split": "public",
+   "h3_score": 0.546875
+  },
+  {
+   "id": "l099",
+   "site": "ubos.org",
+   "region": "Africa",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page carousel"
+  },
+  {
+   "id": "ck01",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "create"
+  }
+ ],
+ "probes": {},
+ "runs": [
+  {
+   "task": "l061",
+   "site": "federalregister.gov",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l061",
+   "site": "federalregister.gov",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l061",
+   "site": "federalregister.gov",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l061",
+   "site": "federalregister.gov",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l061",
+   "site": "federalregister.gov",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l061",
+   "site": "federalregister.gov",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l073",
+   "site": "earthquake.usgs.gov",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l073",
+   "site": "earthquake.usgs.gov",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l073",
+   "site": "earthquake.usgs.gov",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l073",
+   "site": "earthquake.usgs.gov",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l073",
+   "site": "earthquake.usgs.gov",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l073",
+   "site": "earthquake.usgs.gov",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l068",
+   "site": "destatis.de",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l068",
+   "site": "destatis.de",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l068",
+   "site": "destatis.de",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l068",
+   "site": "destatis.de",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l068",
+   "site": "destatis.de",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l068",
+   "site": "destatis.de",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l058",
+   "site": "abs.gov.au",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l058",
+   "site": "abs.gov.au",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l058",
+   "site": "abs.gov.au",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l058",
+   "site": "abs.gov.au",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l058",
+   "site": "abs.gov.au",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l058",
+   "site": "abs.gov.au",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l072",
+   "site": "earthquake.usgs.gov",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l072",
+   "site": "earthquake.usgs.gov",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l072",
+   "site": "earthquake.usgs.gov",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l072",
+   "site": "earthquake.usgs.gov",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l072",
+   "site": "earthquake.usgs.gov",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l072",
+   "site": "earthquake.usgs.gov",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "ce05",
+   "site": "sandbox-ea/ce05",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l127",
+   "site": "ksh.hu",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l127",
+   "site": "ksh.hu",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l127",
+   "site": "ksh.hu",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l127",
+   "site": "ksh.hu",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l127",
+   "site": "ksh.hu",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l127",
+   "site": "ksh.hu",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l138",
+   "site": "eng.stat.gov.tw",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l138",
+   "site": "eng.stat.gov.tw",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l138",
+   "site": "eng.stat.gov.tw",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l138",
+   "site": "eng.stat.gov.tw",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l138",
+   "site": "eng.stat.gov.tw",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l138",
+   "site": "eng.stat.gov.tw",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l100",
+   "site": "stat.fi",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l100",
+   "site": "stat.fi",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l100",
+   "site": "stat.fi",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l100",
+   "site": "stat.fi",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l100",
+   "site": "stat.fi",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l100",
+   "site": "stat.fi",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l024",
+   "site": "ons.gov.uk",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l024",
+   "site": "ons.gov.uk",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l024",
+   "site": "ons.gov.uk",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l024",
+   "site": "ons.gov.uk",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l024",
+   "site": "ons.gov.uk",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l024",
+   "site": "ons.gov.uk",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l099",
+   "site": "ubos.org",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l099",
+   "site": "ubos.org",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l099",
+   "site": "ubos.org",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "l099",
+   "site": "ubos.org",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "l099",
+   "site": "ubos.org",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "l099",
+   "site": "ubos.org",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-fable-5-2"
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-astra:flex"
+  },
+  {
+   "task": "ck01",
+   "site": "sandbox-kanboard/ck01",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-4-neon"
+  }
+ ],
+ "sha256_of_frozen_full_file": "4cca1d77c8f9abd9a180a36bd7063d3708c16cd07bdbb619b49aba209031e682"
+}

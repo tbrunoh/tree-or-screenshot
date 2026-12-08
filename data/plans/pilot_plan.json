@@ -1,0 +1,1591 @@
+{
+ "block": "pilot",
+ "seed": "s4-pilot-20261207",
+ "tasks": [
+  {
+   "id": "p01",
+   "site": "gov.uk",
+   "start_url": "https://www.gov.uk/bank-holidays",
+   "prompt": "On GOV.UK, find the date of the summer bank holiday in Scotland in 2027.",
+   "truth": [
+    {
+     "type": "date",
+     "d": 2,
+     "m": 8,
+     "y": 2027
+    }
+   ],
+   "surface": "lookup table, tabs",
+   "sandbox": false
+  },
+  {
+   "id": "p02",
+   "site": "gov.uk",
+   "start_url": "https://www.gov.uk/state-pension-age",
+   "prompt": "Using the GOV.UK State Pension age checker, find the date on which someone born on 20 October 1977 reaches State Pension age.",
+   "truth": [
+    {
+     "type": "date",
+     "d": 6,
+     "m": 5,
+     "y": 2045
+    }
+   ],
+   "surface": "multi-step form, date entry",
+   "sandbox": false
+  },
+  {
+   "id": "p03",
+   "site": "gov.uk",
+   "start_url": "https://www.gov.uk/calculate-your-holiday-entitlement",
+   "prompt": "Using the GOV.UK holiday entitlement calculator, work out the statutory holiday entitlement, in days, for an employee who does not work irregular hours, whose entitlement is based on days worked per week, who started the job on 14 September 2026, whose leave year starts on 1 January 2026, and who works 4 days a week.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 7.5,
+     "tol": 0.001
+    }
+   ],
+   "surface": "multi-step form",
+   "sandbox": false
+  },
+  {
+   "id": "p04",
+   "site": "tidesandcurrents.noaa.gov",
+   "start_url": "https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id=9414290",
+   "prompt": "Using NOAA tide predictions for station 9414290, San Francisco (Golden Gate), find the height in feet above MLLW of the highest predicted tide on 15 January 2027.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 5.59,
+     "tol": 0.005
+    }
+   ],
+   "surface": "date picker, chart",
+   "sandbox": false
+  },
+  {
+   "id": "p05",
+   "site": "tidesandcurrents.noaa.gov",
+   "start_url": "https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id=9414290",
+   "prompt": "Using NOAA tide predictions for station 9414290, San Francisco (Golden Gate), find the height in feet above MLLW of the lowest predicted tide on 3 March 2027.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 0.1,
+     "tol": 0.005
+    }
+   ],
+   "surface": "date picker, chart",
+   "sandbox": false
+  },
+  {
+   "id": "p06",
+   "site": "ecb.europa.eu",
+   "start_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "prompt": "Find the European Central Bank euro reference exchange rate for the Japanese yen (yen per euro) on 12 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 176.96,
+     "tol": 0.005
+    }
+   ],
+   "surface": "lookup table, calendar grid",
+   "sandbox": false
+  },
+  {
+   "id": "p07",
+   "site": "ecb.europa.eu",
+   "start_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "prompt": "Find the European Central Bank euro reference exchange rate for the South African rand (rand per euro) on 20 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 19.1987,
+     "tol": 5e-05
+    }
+   ],
+   "surface": "lookup table, calendar grid",
+   "sandbox": false
+  },
+  {
+   "id": "p08",
+   "site": "ecb.europa.eu",
+   "start_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+   "prompt": "Find the European Central Bank euro reference exchange rate for the US dollar (dollars per euro) on 1 December 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 1.0907,
+     "tol": 5e-05
+    }
+   ],
+   "surface": "lookup table, calendar grid",
+   "sandbox": false
+  },
+  {
+   "id": "p09",
+   "site": "aa.usno.navy.mil",
+   "start_url": "https://aa.usno.navy.mil/data/RS_OneDay",
+   "prompt": "Using the U.S. Naval Observatory's Complete Sun and Moon Data for One Day, find the time of sunrise on 1 February 2027 at latitude 1.29 degrees south, longitude 36.82 degrees east (Nairobi), in time zone UTC+3 with no daylight saving time.",
+   "truth": [
+    {
+     "type": "time",
+     "h": 6,
+     "mi": 41,
+     "tol": 1
+    }
+   ],
+   "surface": "form, date picker, coordinates",
+   "sandbox": false
+  },
+  {
+   "id": "p10",
+   "site": "aa.usno.navy.mil",
+   "start_url": "https://aa.usno.navy.mil/data/RS_OneDay",
+   "prompt": "Using the U.S. Naval Observatory's Complete Sun and Moon Data for One Day, find the time of sunset on 21 June 2027 at latitude 38.89 degrees north, longitude 77.03 degrees west (Washington, DC), in time zone UTC-5 with daylight saving time applied.",
+   "truth": [
+    {
+     "type": "time",
+     "h": 20,
+     "mi": 37,
+     "tol": 1
+    }
+   ],
+   "surface": "form, date picker, coordinates",
+   "sandbox": false
+  },
+  {
+   "id": "p11",
+   "site": "aa.usno.navy.mil",
+   "start_url": "https://aa.usno.navy.mil/data/MoonPhases",
+   "prompt": "Using the U.S. Naval Observatory's Dates of Primary Phases of the Moon, find the date and the Universal Time of the first full moon of 2027.",
+   "truth": [
+    {
+     "type": "date",
+     "d": 22,
+     "m": 1,
+     "y": null
+    },
+    {
+     "type": "time",
+     "h": 12,
+     "mi": 17,
+     "tol": 0
+    }
+   ],
+   "surface": "form, results table",
+   "sandbox": false
+  },
+  {
+   "id": "p12",
+   "site": "python.org",
+   "start_url": "https://www.python.org/downloads/",
+   "prompt": "On python.org, find the date on which Python 3.14.7 was released.",
+   "truth": [
+    {
+     "type": "date",
+     "d": 5,
+     "m": 8,
+     "y": 2026
+    }
+   ],
+   "surface": "long list",
+   "sandbox": false
+  },
+  {
+   "id": "p13",
+   "site": "python.org",
+   "start_url": "https://www.python.org/downloads/",
+   "prompt": "On python.org, find the file size of the macOS installer for Python 3.14.7.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 74.9,
+     "tol": 0.001
+    }
+   ],
+   "surface": "navigation, file table",
+   "sandbox": false
+  },
+  {
+   "id": "p14",
+   "site": "canada.ca",
+   "start_url": "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates.html",
+   "prompt": "On the Canada Revenue Agency prescribed interest rates pages, find the interest rate for corporate taxpayers' pertinent loans or indebtedness in the third calendar quarter of 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 6.3,
+     "tol": 0.001
+    }
+   ],
+   "surface": "accordion list, navigation",
+   "sandbox": false
+  },
+  {
+   "id": "p15",
+   "site": "canada.ca",
+   "start_url": "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates.html",
+   "prompt": "On the Canada Revenue Agency prescribed interest rates pages, find the interest rate for corporate taxpayers' pertinent loans or indebtedness in the first calendar quarter of 2027.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 6.47,
+     "tol": 0.001
+    }
+   ],
+   "surface": "accordion list, navigation",
+   "sandbox": false
+  }
+ ],
+ "runs": [
+  {
+   "task": "p01",
+   "site": "gov.uk",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p01",
+   "site": "gov.uk",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p01",
+   "site": "gov.uk",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p01",
+   "site": "gov.uk",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p01",
+   "site": "gov.uk",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p01",
+   "site": "gov.uk",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p01",
+   "site": "gov.uk",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p01",
+   "site": "gov.uk",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p01",
+   "site": "gov.uk",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p01",
+   "site": "gov.uk",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p01",
+   "site": "gov.uk",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p01",
+   "site": "gov.uk",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p03",
+   "site": "gov.uk",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p03",
+   "site": "gov.uk",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p03",
+   "site": "gov.uk",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p03",
+   "site": "gov.uk",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p03",
+   "site": "gov.uk",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p03",
+   "site": "gov.uk",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p03",
+   "site": "gov.uk",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p03",
+   "site": "gov.uk",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p03",
+   "site": "gov.uk",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p03",
+   "site": "gov.uk",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p03",
+   "site": "gov.uk",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p03",
+   "site": "gov.uk",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p04",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p04",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p04",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p04",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p04",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p04",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p04",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p04",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p04",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p04",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p04",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p04",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p05",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p05",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p05",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p05",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p05",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p05",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p05",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p05",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p05",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p05",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p05",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p05",
+   "site": "tidesandcurrents.noaa.gov",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p06",
+   "site": "ecb.europa.eu",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p06",
+   "site": "ecb.europa.eu",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p06",
+   "site": "ecb.europa.eu",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p06",
+   "site": "ecb.europa.eu",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p06",
+   "site": "ecb.europa.eu",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p06",
+   "site": "ecb.europa.eu",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p06",
+   "site": "ecb.europa.eu",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p06",
+   "site": "ecb.europa.eu",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p06",
+   "site": "ecb.europa.eu",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p06",
+   "site": "ecb.europa.eu",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p06",
+   "site": "ecb.europa.eu",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p06",
+   "site": "ecb.europa.eu",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p07",
+   "site": "ecb.europa.eu",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p07",
+   "site": "ecb.europa.eu",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p07",
+   "site": "ecb.europa.eu",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p07",
+   "site": "ecb.europa.eu",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p07",
+   "site": "ecb.europa.eu",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p07",
+   "site": "ecb.europa.eu",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p07",
+   "site": "ecb.europa.eu",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p07",
+   "site": "ecb.europa.eu",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p07",
+   "site": "ecb.europa.eu",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p07",
+   "site": "ecb.europa.eu",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p07",
+   "site": "ecb.europa.eu",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p07",
+   "site": "ecb.europa.eu",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p08",
+   "site": "ecb.europa.eu",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p08",
+   "site": "ecb.europa.eu",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p08",
+   "site": "ecb.europa.eu",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p08",
+   "site": "ecb.europa.eu",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p08",
+   "site": "ecb.europa.eu",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p08",
+   "site": "ecb.europa.eu",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p08",
+   "site": "ecb.europa.eu",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p08",
+   "site": "ecb.europa.eu",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p08",
+   "site": "ecb.europa.eu",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p08",
+   "site": "ecb.europa.eu",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p08",
+   "site": "ecb.europa.eu",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p08",
+   "site": "ecb.europa.eu",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p09",
+   "site": "aa.usno.navy.mil",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p09",
+   "site": "aa.usno.navy.mil",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p09",
+   "site": "aa.usno.navy.mil",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p09",
+   "site": "aa.usno.navy.mil",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p09",
+   "site": "aa.usno.navy.mil",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p09",
+   "site": "aa.usno.navy.mil",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p09",
+   "site": "aa.usno.navy.mil",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p09",
+   "site": "aa.usno.navy.mil",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p09",
+   "site": "aa.usno.navy.mil",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p09",
+   "site": "aa.usno.navy.mil",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p09",
+   "site": "aa.usno.navy.mil",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p09",
+   "site": "aa.usno.navy.mil",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p10",
+   "site": "aa.usno.navy.mil",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p10",
+   "site": "aa.usno.navy.mil",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p10",
+   "site": "aa.usno.navy.mil",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p10",
+   "site": "aa.usno.navy.mil",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p10",
+   "site": "aa.usno.navy.mil",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p10",
+   "site": "aa.usno.navy.mil",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p10",
+   "site": "aa.usno.navy.mil",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p10",
+   "site": "aa.usno.navy.mil",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p10",
+   "site": "aa.usno.navy.mil",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p10",
+   "site": "aa.usno.navy.mil",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p10",
+   "site": "aa.usno.navy.mil",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p10",
+   "site": "aa.usno.navy.mil",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p11",
+   "site": "aa.usno.navy.mil",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p11",
+   "site": "aa.usno.navy.mil",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p11",
+   "site": "aa.usno.navy.mil",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p11",
+   "site": "aa.usno.navy.mil",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p11",
+   "site": "aa.usno.navy.mil",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p11",
+   "site": "aa.usno.navy.mil",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p11",
+   "site": "aa.usno.navy.mil",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p11",
+   "site": "aa.usno.navy.mil",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p11",
+   "site": "aa.usno.navy.mil",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p11",
+   "site": "aa.usno.navy.mil",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p11",
+   "site": "aa.usno.navy.mil",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p11",
+   "site": "aa.usno.navy.mil",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p12",
+   "site": "python.org",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p12",
+   "site": "python.org",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p12",
+   "site": "python.org",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p12",
+   "site": "python.org",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p12",
+   "site": "python.org",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p12",
+   "site": "python.org",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p12",
+   "site": "python.org",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p12",
+   "site": "python.org",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p12",
+   "site": "python.org",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p12",
+   "site": "python.org",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p12",
+   "site": "python.org",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p12",
+   "site": "python.org",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p13",
+   "site": "python.org",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p13",
+   "site": "python.org",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p13",
+   "site": "python.org",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p13",
+   "site": "python.org",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p13",
+   "site": "python.org",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p13",
+   "site": "python.org",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p13",
+   "site": "python.org",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p13",
+   "site": "python.org",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p13",
+   "site": "python.org",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p13",
+   "site": "python.org",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p13",
+   "site": "python.org",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p13",
+   "site": "python.org",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p14",
+   "site": "canada.ca",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p14",
+   "site": "canada.ca",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p14",
+   "site": "canada.ca",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p14",
+   "site": "canada.ca",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p14",
+   "site": "canada.ca",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p14",
+   "site": "canada.ca",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p14",
+   "site": "canada.ca",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p14",
+   "site": "canada.ca",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p14",
+   "site": "canada.ca",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p14",
+   "site": "canada.ca",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p14",
+   "site": "canada.ca",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p14",
+   "site": "canada.ca",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p15",
+   "site": "canada.ca",
+   "view": "tree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p15",
+   "site": "canada.ca",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p15",
+   "site": "canada.ca",
+   "view": "tree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p15",
+   "site": "canada.ca",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p15",
+   "site": "canada.ca",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p15",
+   "site": "canada.ca",
+   "view": "vtree",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p15",
+   "site": "canada.ca",
+   "view": "shot",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p15",
+   "site": "canada.ca",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p15",
+   "site": "canada.ca",
+   "view": "shot",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p15",
+   "site": "canada.ca",
+   "view": "routed",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p15",
+   "site": "canada.ca",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p15",
+   "site": "canada.ca",
+   "view": "routed",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "tree",
+   "size": "phone",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "tree",
+   "size": "phone",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "tree",
+   "size": "phone",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "vtree",
+   "size": "phone",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "vtree",
+   "size": "phone",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "vtree",
+   "size": "phone",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "shot",
+   "size": "phone",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "shot",
+   "size": "phone",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "shot",
+   "size": "phone",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "routed",
+   "size": "phone",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "routed",
+   "size": "phone",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "p02",
+   "site": "gov.uk",
+   "view": "routed",
+   "size": "phone",
+   "model": "gemini-3.5-flash-lite"
+  }
+ ],
+ "written_utc": "2026-12-07T07:37:41Z",
+ "sha256_of_frozen_full_file": "8b41f6ee137520212cd84db5cd07994a9f3c644e5b482939a1e1ab0bbdd3624d"
+}

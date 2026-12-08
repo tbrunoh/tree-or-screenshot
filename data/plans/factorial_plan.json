@@ -1,0 +1,2314 @@
+{
+ "block": "factorial",
+ "seed": "s4-factorial-20261207",
+ "tasks": [
+  {
+   "id": "l027",
+   "site": "metoffice.gov.uk",
+   "start_url": "https://www.metoffice.gov.uk/research/climate/maps-and-data/historic-station-data",
+   "prompt": "Using the Met Office historic station data for Heathrow, find the total rainfall in millimetres recorded in July 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 0.0,
+     "tol": 0.001
+    }
+   ],
+   "surface": "map or list, text data table",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:20:18Z",
+   "split": "public",
+   "h3_score": 0.7729885057471264
+  },
+  {
+   "id": "l121",
+   "site": "censtatd.gov.hk",
+   "start_url": "https://www.censtatd.gov.hk/en/",
+   "prompt": "On the Hong Kong Census and Statistics Department website, find the year-on-year change in Hong Kong's real GDP for the third quarter of 2026 (revised figure).",
+   "truth": [
+    {
+     "type": "number",
+     "v": 5.2,
+     "tol": 0.001
+    }
+   ],
+   "surface": "home page indicators",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:51:55Z",
+   "split": "public",
+   "h3_score": 0.9591836734693877
+  },
+  {
+   "id": "l124",
+   "site": "ine.pt",
+   "start_url": "https://www.ine.pt/xportal/xmain?xpgid=ine_main&xpid=INE&xlang=en",
+   "prompt": "On Statistics Portugal (INE), find Portugal's unemployment rate for the third quarter of 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 5.5,
+     "tol": 0.001
+    }
+   ],
+   "surface": "home page indicators",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:09:38Z",
+   "split": "public",
+   "h3_score": 1.0447154471544715
+  },
+  {
+   "id": "l117",
+   "site": "snb.ch",
+   "start_url": "https://www.snb.ch/en/",
+   "prompt": "On the Swiss National Bank website, find the Swiss Confederation bond yield for 4 December 2026, in percent.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 0.629,
+     "tol": 1e-05
+    }
+   ],
+   "surface": "rates panel, data portal",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:51:22Z",
+   "split": "public",
+   "h3_score": 0.05660377358490566
+  },
+  {
+   "id": "l001",
+   "site": "federalreserve.gov",
+   "region": "North America",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "lookup table, navigation"
+  },
+  {
+   "id": "l064",
+   "site": "pubmed.ncbi.nlm.nih.gov",
+   "start_url": "https://pubmed.ncbi.nlm.nih.gov/",
+   "prompt": "On PubMed, find the PMID of the 2026 Malaria Journal article titled Setting the scene for the RTS,S/AS01 malaria vaccine implementation programme in Kenya: a situational analysis of the health system, malaria burden, and immunization platform.",
+   "truth": [
+    {
+     "type": "text",
+     "any": [
+      "43074018"
+     ]
+    }
+   ],
+   "surface": "search, article page",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:37:43Z",
+   "topic_region": "Africa",
+   "split": "public",
+   "h3_score": 1.0
+  },
+  {
+   "id": "l057",
+   "site": "stats.govt.nz",
+   "region": "Oceania",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "navigation, graph and table tabs"
+  },
+  {
+   "id": "cg05",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Create a new product called Chickpeas whose default location is the Pantry.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM products p JOIN locations l ON l.id=p.location_id WHERE p.name='Chickpeas' AND l.name='Pantry'",
+     "expect": 1
+    }
+   ],
+   "surface": "create",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.5655737704918032
+  },
+  {
+   "id": "l031",
+   "site": "bi.go.id",
+   "start_url": "https://www.bi.go.id/en/statistik/informasi-kurs/jisdor/default.aspx",
+   "prompt": "On Bank Indonesia's JISDOR page, find the JISDOR rupiah per US dollar reference rate for 25 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 18303,
+     "tol": 0.005
+    }
+   ],
+   "surface": "date filter, paged table",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:21:17Z",
+   "split": "public",
+   "h3_score": 1.26
+  },
+  {
+   "id": "l081",
+   "site": "knbs.or.ke",
+   "region": "Africa",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page indicators"
+  },
+  {
+   "id": "l009",
+   "site": "norges-bank.no",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "currency picker, table"
+  },
+  {
+   "id": "l088",
+   "site": "insee.fr",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page indicators"
+  },
+  {
+   "id": "l089",
+   "site": "insee.fr",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "publication list, article"
+  },
+  {
+   "id": "ck05",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "comment"
+  },
+  {
+   "id": "l044",
+   "site": "hkab.org.hk",
+   "start_url": "https://www.hkab.org.hk/en/rates/hibor",
+   "prompt": "On the Hong Kong Association of Banks page, find the overnight HKD Interest Settlement Rate for 1 December 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 2.93881,
+     "tol": 5e-06
+    }
+   ],
+   "surface": "calendar date picker",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:28:04Z",
+   "split": "public",
+   "h3_score": 0.06451612903225806
+  },
+  {
+   "id": "l119",
+   "site": "riksbank.se",
+   "start_url": "https://www.riksbank.se/en-gb/",
+   "prompt": "On the Sveriges Riksbank website, on what date is the Riksbank's December 2026 monetary policy announcement published?",
+   "truth": [
+    {
+     "type": "date",
+     "d": 16,
+     "m": 12,
+     "y": 2026
+    }
+   ],
+   "surface": "home page, calendar",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:51:39Z",
+   "split": "public",
+   "h3_score": 0.6190476190476191
+  },
+  {
+   "id": "l060",
+   "site": "federalregister.gov",
+   "start_url": "https://www.federalregister.gov/",
+   "prompt": "On the Federal Register website, find the Federal Register document number of the presidential proclamation titled National Adoption Month, 2026.",
+   "truth": [
+    {
+     "type": "text",
+     "any": [
+      "2026-24113"
+     ]
+    }
+   ],
+   "surface": "search with filters, document page",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:36:53Z",
+   "split": "public",
+   "h3_score": 0.75
+  },
+  {
+   "id": "l015",
+   "site": "employment.govt.nz",
+   "start_url": "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates",
+   "prompt": "On Employment New Zealand's public holidays page, find the observed date of Canterbury Anniversary Day in 2027.",
+   "truth": [
+    {
+     "type": "date",
+     "d": 12,
+     "m": 11,
+     "y": null
+    }
+   ],
+   "surface": "accordion, tables",
+   "region": "Oceania",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:16:17Z",
+   "split": "public",
+   "h3_score": 0.5617283950617284
+  },
+  {
+   "id": "l036",
+   "site": "statssa.gov.za",
+   "start_url": "https://www.statssa.gov.za/",
+   "prompt": "On the Statistics South Africa website, find the month-on-month change in the headline consumer price index for October 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 0.7,
+     "tol": 0.001
+    }
+   ],
+   "surface": "navigation, publication pages",
+   "region": "Africa",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:24:42Z",
+   "split": "public",
+   "h3_score": 1.0481927710843373
+  },
+  {
+   "id": "l091",
+   "site": "ine.es",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "news list, release"
+  },
+  {
+   "id": "l110",
+   "site": "statice.is",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "news list"
+  },
+  {
+   "id": "cg01",
+   "site": "sandbox-grocy",
+   "sandbox": "grocy",
+   "start_url": "http://127.0.0.1:8082/stockoverview",
+   "prompt": "Add 2 bottles of Oat milk to stock with a best before date of 15 February 2027.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT CAST(SUM(amount) AS INTEGER) FROM stock WHERE product_id=(SELECT id FROM products WHERE name='Oat milk') AND best_before_date='2027-02-15'",
+     "expect": 2
+    }
+   ],
+   "surface": "form, date picker",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.5655737704918032
+  },
+  {
+   "id": "ce07",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/index.php/calendar",
+   "prompt": "In the back office, add a new customer named Grace Mwangi with the email grace@example.test.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM ea_users WHERE email='grace@example.test' AND first_name='Grace' AND last_name='Mwangi'",
+     "expect": 1
+    }
+   ],
+   "surface": "back office, create",
+   "login": true,
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.6578947368421053
+  },
+  {
+   "id": "l061",
+   "site": "federalregister.gov",
+   "start_url": "https://www.federalregister.gov/",
+   "prompt": "On the Federal Register website, find the citation (volume FR page) of the presidential proclamation titled National Adoption Month, 2026.",
+   "truth": [
+    {
+     "type": "text",
+     "any": [
+      "91 FR 76625"
+     ]
+    }
+   ],
+   "surface": "search with filters, document page",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:36:53Z",
+   "split": "public",
+   "h3_score": 0.75
+  },
+  {
+   "id": "l024",
+   "site": "ons.gov.uk",
+   "start_url": "https://www.ons.gov.uk/",
+   "prompt": "On the Office for National Statistics website, find the UK CPI annual rate for all items for July 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 2.9,
+     "tol": 0.001
+    }
+   ],
+   "surface": "search, time series chart and table",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:18:53Z",
+   "split": "public",
+   "h3_score": 0.546875
+  },
+  {
+   "id": "l126",
+   "site": "ksh.hu",
+   "start_url": "https://www.ksh.hu/?lang=en",
+   "prompt": "On the Hungarian Central Statistical Office website, find Hungary's employment rate for October 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 75.9,
+     "tol": 0.001
+    }
+   ],
+   "surface": "home page key figures",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:10:10Z",
+   "split": "public",
+   "h3_score": 1.1911764705882353
+  },
+  {
+   "id": "ck10",
+   "site": "sandbox-kanboard",
+   "region": "Sandbox",
+   "sandbox": "kanboard",
+   "split": "heldout",
+   "surface": "edit"
+  },
+  {
+   "id": "l092",
+   "site": "istat.it",
+   "start_url": "https://www.istat.it/en/",
+   "prompt": "On Istat, the Italian statistics institute, find Italy's unemployment rate for October 2026 (provisional data).",
+   "truth": [
+    {
+     "type": "number",
+     "v": 6.5,
+     "tol": 0.001
+    }
+   ],
+   "surface": "press releases",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:45:25Z",
+   "split": "public",
+   "h3_score": 0.6076233183856502
+  },
+  {
+   "id": "l104",
+   "site": "bfs.admin.ch",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "news list, release"
+  },
+  {
+   "id": "l014",
+   "site": "rba.gov.au",
+   "region": "Oceania",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "navigation, table"
+  },
+  {
+   "id": "ce03",
+   "site": "sandbox-ea",
+   "sandbox": "ea",
+   "start_url": "http://127.0.0.1:8083/",
+   "prompt": "Book a Colour consultation on Friday 22 January 2027 at 09:00 for Sofia Lind, email sofia@example.test, phone +15550125.",
+   "truth": [],
+   "state": [
+    {
+     "sql": "SELECT COUNT(*) FROM ea_appointments a JOIN ea_users c ON c.id=a.id_users_customer JOIN ea_services s ON s.id=a.id_services JOIN ea_users p ON p.id=a.id_users_provider WHERE c.email='sofia@example.test' AND s.name='Colour consultation' AND p.first_name='Ana' AND a.start_datetime='2027-01-22 09:00:00'",
+     "expect": 1
+    }
+   ],
+   "surface": "booking widget, calendar",
+   "written_utc": "2026-12-07T11:09:43Z",
+   "region": "Sandbox",
+   "split": "public",
+   "h3_score": 0.0
+  },
+  {
+   "id": "l130",
+   "site": "stat.si",
+   "region": "Europe",
+   "sandbox": false,
+   "split": "heldout",
+   "surface": "home page indicators, charts"
+  },
+  {
+   "id": "l043",
+   "site": "hkab.org.hk",
+   "start_url": "https://www.hkab.org.hk/en/rates/hibor",
+   "prompt": "On the Hong Kong Association of Banks page, find the 3-month HKD Interest Settlement Rate for 3 December 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 3.57738,
+     "tol": 5e-06
+    }
+   ],
+   "surface": "calendar date picker",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:28:03Z",
+   "split": "public",
+   "h3_score": 0.06451612903225806
+  },
+  {
+   "id": "l116",
+   "site": "snb.ch",
+   "start_url": "https://www.snb.ch/en/",
+   "prompt": "On the Swiss National Bank website, find the USD/CHF exchange rate for 4 December 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 0.854,
+     "tol": 1e-05
+    }
+   ],
+   "surface": "rates panel, data portal",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:51:22Z",
+   "split": "public",
+   "h3_score": 0.05660377358490566
+  },
+  {
+   "id": "l136",
+   "site": "bccr.fi.cr",
+   "start_url": "https://www.bccr.fi.cr/",
+   "prompt": "On the Banco Central de Costa Rica website, what is the central point of the bank's inflation target for December, in percent?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 3,
+     "tol": 0
+    }
+   ],
+   "surface": "home page indicators, Spanish",
+   "region": "North America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:16:59Z",
+   "split": "public",
+   "h3_score": 0.6445783132530121
+  },
+  {
+   "id": "l138",
+   "site": "eng.stat.gov.tw",
+   "start_url": "https://eng.stat.gov.tw/",
+   "prompt": "On Taiwan's National Statistics website, find the monthly regular earnings of all employees (industry and services) for September 2026, in NT dollars.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 49477,
+     "tol": 0
+    }
+   ],
+   "surface": "home page latest indicators",
+   "region": "Asia",
+   "sandbox": false,
+   "written_utc": "2026-12-07T12:36:21Z",
+   "split": "public",
+   "h3_score": 0.7661290322580645
+  },
+  {
+   "id": "l097",
+   "site": "indec.gob.ar",
+   "start_url": "https://www.indec.gob.ar/",
+   "prompt": "On INDEC, Argentina's statistics institute, find the average total number of internet accesses recorded in Argentina in the third quarter of 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 51607141,
+     "tol": 0
+    }
+   ],
+   "surface": "news list, Spanish",
+   "region": "South America",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:46:12Z",
+   "split": "public",
+   "h3_score": 1.1944444444444444
+  },
+  {
+   "id": "l087",
+   "site": "cbs.nl",
+   "start_url": "https://www.cbs.nl/en-gb",
+   "prompt": "On Statistics Netherlands (CBS), by what percentage were Dutch manufacturing output prices higher in October 2026, according to CBS?",
+   "truth": [
+    {
+     "type": "number",
+     "v": 9.6,
+     "tol": 0.001
+    }
+   ],
+   "surface": "news list, article",
+   "region": "Europe",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:44:14Z",
+   "split": "public",
+   "h3_score": 1.3472222222222223
+  },
+  {
+   "id": "l011",
+   "site": "cbn.gov.ng",
+   "start_url": "https://www.cbn.gov.ng/rates/ExchRateByCurrency.html",
+   "prompt": "On the Central Bank of Nigeria exchange rates page, find the Nigerian Foreign Exchange Market (NFEM) closing rate in naira per US dollar on 27 November 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 1376.0,
+     "tol": 0.005
+    }
+   ],
+   "surface": "wide table",
+   "region": "Africa",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:13:38Z",
+   "split": "public",
+   "h3_score": 1.0859375
+  },
+  {
+   "id": "l070",
+   "site": "statsghana.gov.gh",
+   "start_url": "https://statsghana.gov.gh/",
+   "prompt": "On the Ghana Statistical Service website, find Ghana's national year-on-year consumer price inflation for October 2026.",
+   "truth": [
+    {
+     "type": "number",
+     "v": 5.5,
+     "tol": 0.001
+    }
+   ],
+   "surface": "dashboard widget, year and month selectors",
+   "region": "Africa",
+   "sandbox": false,
+   "written_utc": "2026-12-07T11:39:21Z",
+   "split": "public",
+   "h3_score": 1.0422535211267605
+  }
+ ],
+ "probes": {},
+ "runs": [
+  {
+   "task": "l027",
+   "site": "metoffice.gov.uk",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l027",
+   "site": "metoffice.gov.uk",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l027",
+   "site": "metoffice.gov.uk",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l027",
+   "site": "metoffice.gov.uk",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l027",
+   "site": "metoffice.gov.uk",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l027",
+   "site": "metoffice.gov.uk",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l121",
+   "site": "censtatd.gov.hk",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l121",
+   "site": "censtatd.gov.hk",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l121",
+   "site": "censtatd.gov.hk",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l121",
+   "site": "censtatd.gov.hk",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l121",
+   "site": "censtatd.gov.hk",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l121",
+   "site": "censtatd.gov.hk",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l124",
+   "site": "ine.pt",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l124",
+   "site": "ine.pt",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l124",
+   "site": "ine.pt",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l124",
+   "site": "ine.pt",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l124",
+   "site": "ine.pt",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l124",
+   "site": "ine.pt",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l117",
+   "site": "snb.ch",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l117",
+   "site": "snb.ch",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l117",
+   "site": "snb.ch",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l117",
+   "site": "snb.ch",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l117",
+   "site": "snb.ch",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l117",
+   "site": "snb.ch",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l001",
+   "site": "federalreserve.gov",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l001",
+   "site": "federalreserve.gov",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l001",
+   "site": "federalreserve.gov",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l001",
+   "site": "federalreserve.gov",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l001",
+   "site": "federalreserve.gov",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l001",
+   "site": "federalreserve.gov",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l064",
+   "site": "pubmed.ncbi.nlm.nih.gov",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l064",
+   "site": "pubmed.ncbi.nlm.nih.gov",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l064",
+   "site": "pubmed.ncbi.nlm.nih.gov",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l064",
+   "site": "pubmed.ncbi.nlm.nih.gov",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l064",
+   "site": "pubmed.ncbi.nlm.nih.gov",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l064",
+   "site": "pubmed.ncbi.nlm.nih.gov",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l057",
+   "site": "stats.govt.nz",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l057",
+   "site": "stats.govt.nz",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l057",
+   "site": "stats.govt.nz",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l057",
+   "site": "stats.govt.nz",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l057",
+   "site": "stats.govt.nz",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l057",
+   "site": "stats.govt.nz",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "cg05",
+   "site": "sandbox-grocy/cg05",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l031",
+   "site": "bi.go.id",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l031",
+   "site": "bi.go.id",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l031",
+   "site": "bi.go.id",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l031",
+   "site": "bi.go.id",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l031",
+   "site": "bi.go.id",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l031",
+   "site": "bi.go.id",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l081",
+   "site": "knbs.or.ke",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l081",
+   "site": "knbs.or.ke",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l081",
+   "site": "knbs.or.ke",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l081",
+   "site": "knbs.or.ke",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l081",
+   "site": "knbs.or.ke",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l081",
+   "site": "knbs.or.ke",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l009",
+   "site": "norges-bank.no",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l009",
+   "site": "norges-bank.no",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l009",
+   "site": "norges-bank.no",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l009",
+   "site": "norges-bank.no",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l009",
+   "site": "norges-bank.no",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l009",
+   "site": "norges-bank.no",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l088",
+   "site": "insee.fr",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l088",
+   "site": "insee.fr",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l088",
+   "site": "insee.fr",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l088",
+   "site": "insee.fr",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l088",
+   "site": "insee.fr",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l088",
+   "site": "insee.fr",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l089",
+   "site": "insee.fr",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l089",
+   "site": "insee.fr",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l089",
+   "site": "insee.fr",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l089",
+   "site": "insee.fr",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l089",
+   "site": "insee.fr",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l089",
+   "site": "insee.fr",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "ck05",
+   "site": "sandbox-kanboard/ck05",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l044",
+   "site": "hkab.org.hk",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l044",
+   "site": "hkab.org.hk",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l044",
+   "site": "hkab.org.hk",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l044",
+   "site": "hkab.org.hk",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l044",
+   "site": "hkab.org.hk",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l044",
+   "site": "hkab.org.hk",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l119",
+   "site": "riksbank.se",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l119",
+   "site": "riksbank.se",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l119",
+   "site": "riksbank.se",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l119",
+   "site": "riksbank.se",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l119",
+   "site": "riksbank.se",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l119",
+   "site": "riksbank.se",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l060",
+   "site": "federalregister.gov",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l060",
+   "site": "federalregister.gov",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l060",
+   "site": "federalregister.gov",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l060",
+   "site": "federalregister.gov",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l060",
+   "site": "federalregister.gov",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l060",
+   "site": "federalregister.gov",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l015",
+   "site": "employment.govt.nz",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l015",
+   "site": "employment.govt.nz",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l015",
+   "site": "employment.govt.nz",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l015",
+   "site": "employment.govt.nz",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l015",
+   "site": "employment.govt.nz",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l015",
+   "site": "employment.govt.nz",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l036",
+   "site": "statssa.gov.za",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l036",
+   "site": "statssa.gov.za",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l036",
+   "site": "statssa.gov.za",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l036",
+   "site": "statssa.gov.za",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l036",
+   "site": "statssa.gov.za",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l036",
+   "site": "statssa.gov.za",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l091",
+   "site": "ine.es",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l091",
+   "site": "ine.es",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l091",
+   "site": "ine.es",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l091",
+   "site": "ine.es",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l091",
+   "site": "ine.es",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l091",
+   "site": "ine.es",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l110",
+   "site": "statice.is",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l110",
+   "site": "statice.is",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l110",
+   "site": "statice.is",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l110",
+   "site": "statice.is",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l110",
+   "site": "statice.is",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l110",
+   "site": "statice.is",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "cg01",
+   "site": "sandbox-grocy/cg01",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "ce07",
+   "site": "sandbox-ea/ce07",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l061",
+   "site": "federalregister.gov",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l061",
+   "site": "federalregister.gov",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l061",
+   "site": "federalregister.gov",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l061",
+   "site": "federalregister.gov",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l061",
+   "site": "federalregister.gov",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l061",
+   "site": "federalregister.gov",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l024",
+   "site": "ons.gov.uk",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l024",
+   "site": "ons.gov.uk",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l024",
+   "site": "ons.gov.uk",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l024",
+   "site": "ons.gov.uk",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l024",
+   "site": "ons.gov.uk",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l024",
+   "site": "ons.gov.uk",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l126",
+   "site": "ksh.hu",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l126",
+   "site": "ksh.hu",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l126",
+   "site": "ksh.hu",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l126",
+   "site": "ksh.hu",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l126",
+   "site": "ksh.hu",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l126",
+   "site": "ksh.hu",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "ck10",
+   "site": "sandbox-kanboard/ck10",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l092",
+   "site": "istat.it",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l092",
+   "site": "istat.it",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l092",
+   "site": "istat.it",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l092",
+   "site": "istat.it",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l092",
+   "site": "istat.it",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l092",
+   "site": "istat.it",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l104",
+   "site": "bfs.admin.ch",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l104",
+   "site": "bfs.admin.ch",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l104",
+   "site": "bfs.admin.ch",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l104",
+   "site": "bfs.admin.ch",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l104",
+   "site": "bfs.admin.ch",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l104",
+   "site": "bfs.admin.ch",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l014",
+   "site": "rba.gov.au",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l014",
+   "site": "rba.gov.au",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l014",
+   "site": "rba.gov.au",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l014",
+   "site": "rba.gov.au",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l014",
+   "site": "rba.gov.au",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l014",
+   "site": "rba.gov.au",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "ce03",
+   "site": "sandbox-ea/ce03",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l130",
+   "site": "stat.si",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l130",
+   "site": "stat.si",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l130",
+   "site": "stat.si",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l130",
+   "site": "stat.si",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l130",
+   "site": "stat.si",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l130",
+   "site": "stat.si",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l043",
+   "site": "hkab.org.hk",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l043",
+   "site": "hkab.org.hk",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l043",
+   "site": "hkab.org.hk",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l043",
+   "site": "hkab.org.hk",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l043",
+   "site": "hkab.org.hk",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l043",
+   "site": "hkab.org.hk",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l116",
+   "site": "snb.ch",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l116",
+   "site": "snb.ch",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l116",
+   "site": "snb.ch",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l116",
+   "site": "snb.ch",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l116",
+   "site": "snb.ch",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l116",
+   "site": "snb.ch",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l136",
+   "site": "bccr.fi.cr",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l136",
+   "site": "bccr.fi.cr",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l136",
+   "site": "bccr.fi.cr",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l136",
+   "site": "bccr.fi.cr",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l136",
+   "site": "bccr.fi.cr",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l136",
+   "site": "bccr.fi.cr",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l138",
+   "site": "eng.stat.gov.tw",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l138",
+   "site": "eng.stat.gov.tw",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l138",
+   "site": "eng.stat.gov.tw",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l138",
+   "site": "eng.stat.gov.tw",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l138",
+   "site": "eng.stat.gov.tw",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l138",
+   "site": "eng.stat.gov.tw",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l097",
+   "site": "indec.gob.ar",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l097",
+   "site": "indec.gob.ar",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l097",
+   "site": "indec.gob.ar",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l097",
+   "site": "indec.gob.ar",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l097",
+   "site": "indec.gob.ar",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l097",
+   "site": "indec.gob.ar",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l087",
+   "site": "cbs.nl",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l087",
+   "site": "cbs.nl",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l087",
+   "site": "cbs.nl",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l087",
+   "site": "cbs.nl",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l087",
+   "site": "cbs.nl",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l087",
+   "site": "cbs.nl",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l011",
+   "site": "cbn.gov.ng",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l011",
+   "site": "cbn.gov.ng",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l011",
+   "site": "cbn.gov.ng",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l011",
+   "site": "cbn.gov.ng",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l011",
+   "site": "cbn.gov.ng",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l011",
+   "site": "cbn.gov.ng",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l070",
+   "site": "statsghana.gov.gh",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l070",
+   "site": "statsghana.gov.gh",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l070",
+   "site": "statsghana.gov.gh",
+   "view": "route_view",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  },
+  {
+   "task": "l070",
+   "site": "statsghana.gov.gh",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "claude-haiku-5-5"
+  },
+  {
+   "task": "l070",
+   "site": "statsghana.gov.gh",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gpt-6-luna:flex"
+  },
+  {
+   "task": "l070",
+   "site": "statsghana.gov.gh",
+   "view": "route_model",
+   "size": "desktop",
+   "model": "gemini-3.5-flash-lite"
+  }
+ ],
+ "sha256_of_frozen_full_file": "585128d9306c525cce9b5a7e84f8d73ccf38e2c0818a584572179d0ff7e1fc8e"
+}
