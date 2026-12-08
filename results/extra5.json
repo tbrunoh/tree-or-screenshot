@@ -1,0 +1,107 @@
+{
+ "record_keys": [
+  "ablate",
+  "answer",
+  "attempt",
+  "block",
+  "completed",
+  "cost",
+  "detail",
+  "escalated",
+  "final_url",
+  "input_tokens",
+  "model",
+  "n_requests",
+  "outcome",
+  "output_tokens",
+  "probe",
+  "requests",
+  "resolution",
+  "robots_blocked",
+  "run_name",
+  "scale",
+  "seconds",
+  "site",
+  "size",
+  "started_utc",
+  "state_ok",
+  "steps",
+  "task",
+  "triggers",
+  "view"
+ ],
+ "step_keys": [
+  "action",
+  "image",
+  "obs_o200k",
+  "progress",
+  "result",
+  "url"
+ ],
+ "blocked_by_view": {
+  "vtree": 52,
+  "shot": 47,
+  "routed": 43,
+  "tree": 38
+ },
+ "usable_by_view": {
+  "routed": 866,
+  "shot": 853,
+  "tree": 861,
+  "vtree": 858
+ },
+ "matched_cells": 827,
+ "matched_sites": 63,
+ "tree_minus_shot_completion": [
+  0.2817,
+  [
+   0.2137,
+   0.3564
+  ]
+ ],
+ "tree_over_shot_cpc": [
+  0.909,
+  [
+   0.5941,
+   1.3841
+  ]
+ ],
+ "routed_over_tree_cpc": [
+  1.16,
+  [
+   0.9801,
+   1.4313
+  ]
+ ],
+ "without_l091_l114": {
+  "tree": 0.908,
+  "vtree": 0.7583,
+  "shot": 0.6356,
+  "routed": 0.9129
+ },
+ "without_l091_l114_cells": 815,
+ "escalated_runs": 14,
+ "escalated_by_model": {
+  "claude-haiku-5-5": 6,
+  "gpt-6-luna:flex": 5,
+  "gemini-3.5-flash-lite": 3
+ },
+ "escalated_cost_total": 1.05,
+ "routed_cost_total": 8.831,
+ "request_size_records": 0,
+ "requests_over_100k_records": 0,
+ "over_100k_flag_records": 0,
+ "ine_runs": [
+  48,
+  "2026-12-07T15:42:12Z",
+  "2026-12-07T16:40:43Z"
+ ],
+ "tree_usable": 861,
+ "tree_failures": 79,
+ "frontier_sites": 11,
+ "frontier_tasks": 12,
+ "round1_archived": [
+  12,
+  0.0236
+ ]
+}

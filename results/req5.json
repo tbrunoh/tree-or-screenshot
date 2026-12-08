@@ -1,0 +1,42 @@
+{
+ "core": {
+  "requests": 20695,
+  "max": 517821,
+  "over_100k": 93
+ },
+ "probes": {
+  "requests": 3573,
+  "max": 89142,
+  "over_100k": 0
+ },
+ "factorial": {
+  "requests": 763,
+  "max": 536340,
+  "over_100k": 5
+ },
+ "ablation": {
+  "requests": 3070,
+  "max": 88481,
+  "over_100k": 0
+ },
+ "ladder": {
+  "requests": 1978,
+  "max": 6693,
+  "over_100k": 0
+ },
+ "repeats": {
+  "requests": 2089,
+  "max": 467955,
+  "over_100k": 7
+ },
+ "vendor": {
+  "requests": 540,
+  "max": 13603,
+  "over_100k": 0
+ },
+ "frontier": {
+  "requests": 375,
+  "max": 89928,
+  "over_100k": 0
+ }
+}

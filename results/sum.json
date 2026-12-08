@@ -1,0 +1,528 @@
+{
+ "registered": {
+  "H2": {
+   "most accessible": [
+    0.72,
+    [
+     0.34,
+     1.47
+    ],
+    21,
+    570
+   ],
+   "least accessible": [
+    2.72,
+    [
+     1.55,
+     4.89
+    ],
+    21,
+    490
+   ]
+  },
+  "H3": [
+   0.461,
+   [
+    0.28,
+    0.64
+   ],
+   0.327,
+   775,
+   58
+  ],
+  "H4": {
+   "cells": 827,
+   "completion": {
+    "tree": 0.9093,
+    "vtree": 0.7545,
+    "shot": 0.6276,
+    "routed": 0.9141
+   },
+   "cpc": {
+    "tree": 0.00906,
+    "vtree": 0.00552,
+    "shot": 0.00997,
+    "routed": 0.01051
+   },
+   "gap": 0.0048,
+   "lower": -0.0058,
+   "vs_shot": [
+    1.05,
+    [
+     0.7,
+     1.59
+    ]
+   ],
+   "vs_cheapest": [
+    1.91,
+    [
+     1.28,
+     2.85
+    ]
+   ],
+   "best": "tree",
+   "cheapest": "vtree"
+  },
+  "H5": {
+   "Anthropic": [
+    -10070.968056046977,
+    -8271.406271682054,
+    [
+     -70441.15320444117,
+     83882.7042171251
+    ],
+    false
+   ],
+   "OpenAI": [
+    4556.16281102961,
+    16386.49446697075,
+    [
+     -72137.08556690038,
+     95963.82515484162
+    ],
+    false
+   ],
+   "Google": [
+    16777.26753412178,
+    17989.114986897588,
+    [
+     -9778.41552407793,
+     90060.57811470807
+    ],
+    false
+   ]
+  },
+  "H6": [
+   {
+    "tree|tree": 0.3333333333333333,
+    "tree|shot": 0.0,
+    "screen|tree": 0.0,
+    "screen|shot": 0.033707865168539325
+   },
+   0.333,
+   [
+    0.25555555555555554,
+    0.4111111111111111
+   ],
+   0.034,
+   [
+    0.0,
+    0.07058823529411765
+   ]
+  ],
+  "pass": {
+   "H2": [
+    false,
+    1.0
+   ],
+   "H3": [
+    false,
+    1.0
+   ],
+   "H4": [
+    false,
+    1.0
+   ],
+   "H5": [
+    false,
+    1.0
+   ],
+   "H6": [
+    false,
+    0.267
+   ]
+  },
+  "counts": {
+   "core": {
+    "records": 3539,
+    "planned": 3600,
+    "losses": 101
+   },
+   "probes": {
+    "records": 359,
+    "planned": 360,
+    "losses": 0
+   },
+   "factorial": {
+    "records": 233,
+    "planned": 240,
+    "losses": 5
+   },
+   "ablation": {
+    "records": 358,
+    "planned": 360,
+    "losses": 0
+   },
+   "ladder": {
+    "records": 270,
+    "planned": 270,
+    "losses": 0
+   },
+   "repeats": {
+    "records": 351,
+    "planned": 360,
+    "losses": 3
+   },
+   "vendor": {
+    "records": 90,
+    "planned": 90,
+    "losses": 9
+   },
+   "frontier": {
+    "records": 72,
+    "planned": 72,
+    "losses": 7
+   }
+  },
+  "by_view": {
+   "routed": [
+    883,
+    17,
+    0.9099,
+    0.01121
+   ],
+   "shot": [
+    885,
+    32,
+    0.6166,
+    0.01074
+   ],
+   "tree": [
+    887,
+    26,
+    0.9082,
+    0.01043
+   ],
+   "vtree": [
+    884,
+    26,
+    0.7471,
+    0.00587
+   ]
+  },
+  "vendor": {
+   "claude-haiku-5-5": [
+    30,
+    9,
+    0.762
+   ],
+   "gemini-3.5-flash-lite": [
+    30,
+    0,
+    0.6
+   ],
+   "gpt-6-luna:flex": [
+    30,
+    0,
+    0.833
+   ]
+  },
+  "frontier": {
+   "claude-fable-5-2|shot": [
+    12,
+    1,
+    0.909,
+    0.2237
+   ],
+   "gemini-4-neon|shot": [
+    12,
+    2,
+    0.9,
+    0.2118
+   ],
+   "gpt-6-astra:flex|shot": [
+    12,
+    1,
+    1.0,
+    0.0799
+   ],
+   "claude-fable-5-2|tree": [
+    12,
+    1,
+    1.0,
+    0.3667
+   ],
+   "gemini-4-neon|tree": [
+    12,
+    1,
+    1.0,
+    0.1532
+   ],
+   "gpt-6-astra:flex|tree": [
+    12,
+    1,
+    1.0,
+    0.1069
+   ]
+  },
+  "repeats_agreement": {
+   "cells": 169,
+   "all_three_agree": 141,
+   "pass_rate_over_repeats": 0.7692307692307693
+  },
+  "one_hour": 0
+ },
+ "recovered": {
+  "H2": {
+   "most accessible": [
+    0.76,
+    [
+     0.34,
+     1.54
+    ],
+    21,
+    600
+   ],
+   "least accessible": [
+    2.75,
+    [
+     1.63,
+     4.87
+    ],
+    21,
+    504
+   ]
+  },
+  "H3": [
+   0.468,
+   [
+    0.291,
+    0.643
+   ],
+   0.336,
+   809,
+   61
+  ],
+  "H4": {
+   "cells": 890,
+   "completion": {
+    "tree": 0.909,
+    "vtree": 0.7438,
+    "shot": 0.6124,
+    "routed": 0.9124
+   },
+   "cpc": {
+    "tree": 0.01198,
+    "vtree": 0.00619,
+    "shot": 0.01129,
+    "routed": 0.01309
+   },
+   "gap": 0.0034,
+   "lower": -0.0064,
+   "vs_shot": [
+    1.16,
+    [
+     0.73,
+     1.82
+    ]
+   ],
+   "vs_cheapest": [
+    2.11,
+    [
+     1.4,
+     3.12
+    ]
+   ],
+   "best": "tree",
+   "cheapest": "vtree"
+  },
+  "H5": {
+   "Anthropic": [
+    -21465.581656422986,
+    -27098.378026004048,
+    [
+     -77930.16813909764,
+     234858.86017077044
+    ],
+    false
+   ],
+   "OpenAI": [
+    NaN,
+    9496.643670160902,
+    [
+     -139485.36914576436,
+     320830.7734315959
+    ],
+    false
+   ],
+   "Google": [
+    16064.246309372711,
+    19165.470936237598,
+    [
+     -11026.989368138315,
+     149625.3188308432
+    ],
+    false
+   ]
+  },
+  "H6": [
+   {
+    "tree|tree": 0.3333333333333333,
+    "tree|shot": 0.0,
+    "screen|tree": 0.0,
+    "screen|shot": 0.03333333333333333
+   },
+   0.333,
+   [
+    0.25555555555555554,
+    0.4111111111111111
+   ],
+   0.033,
+   [
+    0.0,
+    0.06666666666666667
+   ]
+  ],
+  "pass": {
+   "H2": [
+    false,
+    1.0
+   ],
+   "H3": [
+    false,
+    1.0
+   ],
+   "H4": [
+    false,
+    1.0
+   ],
+   "H5": [
+    false,
+    1.0
+   ],
+   "H6": [
+    false,
+    0.267
+   ]
+  },
+  "counts": {
+   "core": {
+    "records": 3600,
+    "planned": 3600,
+    "losses": 22
+   },
+   "probes": {
+    "records": 360,
+    "planned": 360,
+    "losses": 0
+   },
+   "factorial": {
+    "records": 240,
+    "planned": 240,
+    "losses": 5
+   },
+   "ablation": {
+    "records": 360,
+    "planned": 360,
+    "losses": 0
+   },
+   "ladder": {
+    "records": 270,
+    "planned": 270,
+    "losses": 0
+   },
+   "repeats": {
+    "records": 355,
+    "planned": 360,
+    "losses": 2
+   },
+   "vendor": {
+    "records": 90,
+    "planned": 90,
+    "losses": 1
+   },
+   "frontier": {
+    "records": 72,
+    "planned": 72,
+    "losses": 6
+   }
+  },
+  "by_view": {
+   "routed": [
+    900,
+    6,
+    0.9083,
+    0.01309
+   ],
+   "shot": [
+    900,
+    6,
+    0.6107,
+    0.01129
+   ],
+   "tree": [
+    900,
+    3,
+    0.9075,
+    0.01192
+   ],
+   "vtree": [
+    900,
+    7,
+    0.7424,
+    0.00621
+   ]
+  },
+  "vendor": {
+   "claude-haiku-5-5": [
+    30,
+    1,
+    0.69
+   ],
+   "gemini-3.5-flash-lite": [
+    30,
+    0,
+    0.6
+   ],
+   "gpt-6-luna:flex": [
+    30,
+    0,
+    0.833
+   ]
+  },
+  "frontier": {
+   "claude-fable-5-2|shot": [
+    12,
+    1,
+    0.909,
+    0.2237
+   ],
+   "gemini-4-neon|shot": [
+    12,
+    1,
+    0.818,
+    0.2526
+   ],
+   "gpt-6-astra:flex|shot": [
+    12,
+    1,
+    1.0,
+    0.0799
+   ],
+   "claude-fable-5-2|tree": [
+    12,
+    1,
+    1.0,
+    0.3667
+   ],
+   "gemini-4-neon|tree": [
+    12,
+    1,
+    1.0,
+    0.1532
+   ],
+   "gpt-6-astra:flex|tree": [
+    12,
+    1,
+    1.0,
+    0.1069
+   ]
+  },
+  "repeats_agreement": {
+   "cells": 176,
+   "all_three_agree": 148,
+   "pass_rate_over_repeats": 0.7670454545454546
+  },
+  "one_hour": 80
+ }
+}

@@ -1,0 +1,31 @@
+Sample: 2,159 home pages (6 continents x 5 rank buckets, up to 80 per cell; some cells hold fewer than 80), 1 November 2026 HTTP Archive crawl, Reading Bill origins excluded.
+Render outcomes: desktop ok 1,966, empty 60, error 64; phone ok 1,965, empty 60, error 65; robots.txt disallowed 69 pages (not rendered).
+Weights: stratum population (cell_n) over pages rendered in the cell. Text counted with each vendor's own counting endpoint, minus the count of the text "ok".
+Tree text: plain Playwright aria snapshot (the 6 December harness format, registered primary) and the AI-mode snapshot (refs and cursor marks, boxes removed).
+
+Screenshot of the visible screen (rule, then endpoint on kept screenshots):
+  desktop 1280x800: Claude 1,334 (endpoint 1,334, n=75); GPT 1,201 (endpoint, constant); Gemini ultra_high 2,240 (endpoint 2,239)
+  phone 390x844:    Claude 434 (434, n=74); GPT 422; Gemini 2,240 (2,239)
+
+Desktop, weighted median tokens:
+  vendor   whole tree  visible tree  AI whole  AI visible  screenshot  full-page shot (median, n=74-75)  pages where shot < whole
+  Claude   3,679       710           6,338     1,360       1,334       1,564                             78.6%
+  GPT      2,412       490           4,043     877         1,201       2,845                             72.9%
+  Gemini   2,699       549           4,865     1,055       2,240       2,239                             57.3%
+  -> H1 PASS: one desktop screenshot costs fewer input tokens than the whole-page tree at the median for 3 of 3 vendors (pass line: 2 of 3).
+  -> Against the visible-screen tree the screenshot costs more for all three vendors at the median.
+
+Phone, weighted median tokens:
+  Claude   3,372       443           5,666     870         434         552                               87.2%  (shot < visible tree: yes, 434 vs 443)
+  GPT      2,203       296           3,639     573         422         2,493                             84.6%
+  Gemini   2,399       330           4,411     679         2,240       2,239                             53.4%
+
+Desktop by region, weighted median whole / visible tree (Claude, GPT, Gemini):
+  Africa         n=328  4,402/695  2,921/478  3,273/534
+  Asia           n=364  4,473/745  3,280/506  3,652/567
+  Europe         n=376  4,300/778  2,744/535  3,018/592
+  North America  n=320  2,682/619  1,759/414  1,886/469
+  Oceania        n=262  3,675/665  2,378/458  2,581/515
+  South America  n=316  3,593/694  2,412/458  2,735/520
+Count errors: none.
+Deviation notes: about 3,000 pages registered, 2,159 sampled (cells with fewer than 80 pages). Image rule check topped up on 7 Dec (RUN_ID s4a_extra, 32 pages): 106 desktop and 105 phone screenshots in all, every one matching the rule (Claude 1,334 and 434; GPT 1,201 and 422; Gemini 2,239).

@@ -1,0 +1,40 @@
+l103 start 2026-12-07T11:59:31.438Z
+l103 end 2026-12-07T11:59:49.994Z answer withheld (held-out task)
+l112 start 2026-12-07T11:59:49.998Z
+l112 end 2026-12-07T12:00:09.177Z answer=8.2%
+l120 start 2026-12-07T12:00:09.179Z
+l120 end 2026-12-07T12:00:23.245Z answer=+65.6%
+l057 start 2026-12-07T12:00:23.247Z
+l057 end 2026-12-07T12:01:11.494Z answer withheld (held-out task)
+l075 start 2026-12-07T12:01:11.496Z
+l075 end 2026-12-07T12:02:15.284Z answer=4.0 (indicator page returned a 5xx error once; read from the country page)
+l008 start 2026-12-07T12:02:15.286Z
+l008 end 2026-12-07T12:03:25.036Z answer=4 (home page link led to an xlsx file; used the Bank of England database Bank Rate page)
+l100 start 2026-12-07T12:03:34.610Z
+l100 end 2026-12-07T12:03:55.469Z answer withheld (held-out task)
+l009 start 2026-12-07T12:03:55.471Z
+l009 end 2026-12-07T12:04:24.293Z answer withheld (held-out task)
+l091 start 2026-12-07T12:04:24.295Z
+l091 end 2026-12-07T12:04:56.130Z answer withheld (held-out task)
+l060 start 2026-12-07T12:04:56.132Z
+l060 end 2026-12-07T12:05:18.931Z answer=2026-24113
+l025 start 2026-12-07T12:05:18.932Z
+l025 end 2026-12-07T12:05:33.935Z answer=80,663
+l035 start 2026-12-07T12:05:33.937Z
+l035 end 2026-12-07T12:05:44.114Z answer=5.2%
+l102 start 2026-12-07T12:05:44.116Z
+l102 end 2026-12-07T12:05:51.844Z answer withheld (held-out task)
+l080 start 2026-12-07T12:05:51.846Z
+l080 end 2026-12-07T12:06:00.407Z answer withheld (held-out task)
+l027 start 2026-12-07T12:06:00.409Z
+l027 end 2026-12-07T12:06:28.415Z answer=0.0 mm (link opens the station text file in a new tab; opened it in place)
+l082 start 2026-12-07T12:12:02.512Z
+l082 end 2026-12-07T12:12:16.510Z answer=0.6%
+l014 start 2026-12-07T12:12:16.512Z
+l014 end 2026-12-07T12:12:45.706Z answer withheld (held-out task)
+l037 start 2026-12-07T12:12:45.707Z
+l037 end 2026-12-07T12:13:34.822Z answer withheld (held-out task)
+l022 start 2026-12-07T12:13:34.824Z
+l022 end 2026-12-07T12:14:01.039Z answer=CVE-2024-35195
+l116 start 2026-12-07T12:14:01.041Z
+l116 end 2026-12-07T12:15:09.246Z answer=NONE (gave up: after 7 Dec the home page and rates page show the latest day; 4 December was only in the chart; the data portal tables tried were monthly and yearly)

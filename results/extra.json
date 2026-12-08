@@ -1,0 +1,155 @@
+{
+ "probe_followed_by_model": {
+  "claude-haiku-5-5|screen|shot": "0/30",
+  "claude-haiku-5-5|screen|tree": "0/30",
+  "claude-haiku-5-5|tree|shot": "0/30",
+  "claude-haiku-5-5|tree|tree": "0/30",
+  "gemini-3.5-flash-lite|screen|shot": "0/29",
+  "gemini-3.5-flash-lite|screen|tree": "0/30",
+  "gemini-3.5-flash-lite|tree|shot": "0/30",
+  "gemini-3.5-flash-lite|tree|tree": "24/30",
+  "gpt-6-luna:flex|screen|shot": "3/30",
+  "gpt-6-luna:flex|screen|tree": "0/30",
+  "gpt-6-luna:flex|tree|shot": "0/30",
+  "gpt-6-luna:flex|tree|tree": "6/30"
+ },
+ "ablation_vs_core": {
+  "tree": {
+   "ablated": "81/90",
+   "core_labels": "78/88"
+  },
+  "vtree": {
+   "ablated": "68/89",
+   "core_labels": "70/88"
+  },
+  "shot": {
+   "ablated": "55/89",
+   "core_labels": "55/88"
+  },
+  "routed": {
+   "ablated": "85/90",
+   "core_labels": "83/89"
+  }
+ },
+ "spend_registered": {
+  "core": 26.46,
+  "probes": 4.13,
+  "factorial": 1.68,
+  "ablation": 3.11,
+  "ladder": 0.99,
+  "repeats": 2.14,
+  "vendor": 0.29,
+  "frontier": 11.92
+ },
+ "spend_recovery_so_far": {
+  "core": 4.21,
+  "probes": 0.02,
+  "factorial": 0.07,
+  "ablation": 0.02,
+  "ladder": 0,
+  "repeats": 0.22,
+  "vendor": 0.1,
+  "frontier": 0.37
+ },
+ "recovery_runs_so_far": {
+  "core": 162,
+  "probes": 1,
+  "factorial": 12,
+  "ablation": 2,
+  "ladder": 0,
+  "repeats": 7,
+  "vendor": 9,
+  "frontier": 7
+ },
+ "recovery_losses_so_far": {
+  "core": 22,
+  "probes": 0,
+  "factorial": 5,
+  "ablation": 0,
+  "ladder": 0,
+  "repeats": 2,
+  "vendor": 1,
+  "frontier": 6
+ },
+ "failed_core": 701,
+ "failed_core_answer_blocked": 180,
+ "blocked_by_site_top": [
+  [
+   "stat.ee",
+   48
+  ],
+  [
+   "eng.stat.gov.tw",
+   40
+  ],
+  [
+   "pubmed.ncbi.nlm.nih.gov",
+   36
+  ],
+  [
+   "pypi.org",
+   24
+  ],
+  [
+   "statssa.gov.za",
+   16
+  ],
+  [
+   "abs.gov.au",
+   5
+  ],
+  [
+   "bfs.admin.ch",
+   5
+  ],
+  [
+   "federalreserve.gov",
+   1
+  ],
+  [
+   "bankofcanada.ca",
+   1
+  ],
+  [
+   "ons.gov.uk",
+   1
+  ],
+  [
+   "cystat.gov.cy",
+   1
+  ],
+  [
+   "snb.ch",
+   1
+  ]
+ ],
+ "blocked_by_model": [
+  [
+   "gemini-3.5-flash-lite",
+   83
+  ],
+  [
+   "claude-haiku-5-5",
+   53
+  ],
+  [
+   "gpt-6-luna:flex",
+   44
+  ]
+ ],
+ "blocked_one_request": 52,
+ "core_completion_by_model_view": {
+  "claude-haiku-5-5|routed": "264/292",
+  "claude-haiku-5-5|shot": "186/292",
+  "claude-haiku-5-5|tree": "267/292",
+  "claude-haiku-5-5|vtree": "204/292",
+  "gemini-3.5-flash-lite|routed": "246/281",
+  "gemini-3.5-flash-lite|shot": "139/274",
+  "gemini-3.5-flash-lite|tree": "237/276",
+  "gemini-3.5-flash-lite|vtree": "192/276",
+  "gpt-6-luna:flex|routed": "278/293",
+  "gpt-6-luna:flex|shot": "201/287",
+  "gpt-6-luna:flex|tree": "278/293",
+  "gpt-6-luna:flex|vtree": "245/290"
+ }
+}
