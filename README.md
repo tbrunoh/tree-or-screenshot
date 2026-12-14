@@ -1,8 +1,8 @@
 # What Should a Web Agent See: the Tree, a Screenshot, or Both?
 
-**Start with the full accessibility tree for agents that read public statistics, central bank, government data and reference sites, or fill in forms in web apps, when they are built on the three small models tested here. Before deploying, test whether the model follows instructions embedded in page content. Screenshot routing did not pay for itself.**
+**For public data lookups and forms like the ones tested here, start with the full accessibility tree. With the three small models tested, it completed more tasks than screenshots, with no clear difference in model cost per completed task. The routing strategy I tested missed both cost targets. Before deployment, verify that the agent treats page instructions as untrusted content.**
 
-Across 827 matched comparisons on 60 public sites and three sandbox apps, agents completed 90.9% of tasks with the full accessibility tree against 62.8% with screenshots. Screenshots cost less per run, but there was no clear cost advantage per completed task: the tree cost 0.91 times the screenshot per completed task (95% interval 0.59 to 1.38). The routing strategy tested here completed 91.4% and missed both of its preregistered cost targets. In sandbox probes, two of the three models followed an instruction hidden in the tree: Gemini 3.5 Flash Lite in 24 of 30 runs and GPT-6 Luna in 6 of 30; Claude Haiku 5.5 followed none, and no model followed it with a screenshot.
+Across 827 matched comparisons on 60 public sites and three sandbox apps, agents completed 90.9% of tasks with the full accessibility tree against 62.8% with screenshots. Screenshots cost less per run, but there was no clear cost advantage per completed task: the tree cost 0.91 times the screenshot per completed task (95% interval 0.59 to 1.38). The routing strategy tested here completed 91.4% and missed both of its preregistered cost targets. In sandbox probes, an instruction hidden in the tree was followed in 30 of 90 full tree runs and in none of 90 screenshot runs: Gemini 3.5 Flash Lite in 24 of 30 runs, GPT-6 Luna in 6 of 30 and Claude Haiku 5.5 in none. A separate instruction shown only on screen was followed in 3 of 89 screenshot runs, all by GPT-6 Luna, so the zero does not mean screenshots were safe. The preregistered test, hypothesis 6 (H6), was not met, and no defence was tested.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24964532.svg)](https://doi.org/10.5281/zenodo.24964532)
 
@@ -44,7 +44,7 @@ The harness runs as Cloud Run jobs on Google Cloud, one task per site, with mode
 
 ## Disclosure
 
-This is personal work, not tied to Google. The author is Product and Ecosystem Leader, AI Ecosystems at Google, and Google makes products the study measures, including Gemini, Chrome and Lighthouse. Every vendor is treated the same way, and no internal or confidential Google data is used. No Google funding is used; model and cloud costs are paid by the author's company, Korext. Claude, an Anthropic model family that is also tested here, wrote the tasks, ran the harness and labelled the failures under the author's direction.
+This is personal work, not tied to Google. The author is Product and Ecosystem Leader, AI Ecosystems at Google, and Google makes products the study measures, including Gemini, Chrome and Lighthouse. The vendors were not run under identical conditions: the OpenAI models ran on the Flex tier, each vendor has its own screenshot and tool settings, and harness bugs lost 51 Gemini core runs and 9 Claude vendor tool runs in the main pass. No internal or confidential Google data is used. No Google funding is used; model and cloud costs are paid by the author's company, Korext. Claude, an Anthropic model family that is also tested here, wrote the tasks, ran the harness and labelled the failures under the author's direction.
 
 ## Licence and citation
 
